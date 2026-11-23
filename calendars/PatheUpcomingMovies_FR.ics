@@ -2,6 +2,35 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//PatheUpcomingMovies//baptistecdr//
 BEGIN:VEVENT
+SUMMARY:Hunger Games: Lever de soleil sur la moisson
+DTSTART:20261118T040000Z
+DTEND:20261118T040000Z
+UID:hunger-games-lever-de-soleil-sur-la-moisson-49227@pathe.ch
+DESCRIPTION:Alors que le jour se lève sur les 50e Hunger Games annuels\, 
+ la peur s'empare des districts de Panem. Cette année\, en l'honneur du Qu
+ arter Quell\, deux fois plus de tributs seront tirés au sort. Dans le Dis
+ trict 12\, Haymitch Abernathy essaie de ne pas trop penser à ses chances.
+  Tout ce qui lui importe est d'être avec la fille qu'il aime. Mais lorsqu
+ e qu'il est appelé\, tous ses rêves s'effondrent. Il est arraché à sa 
+ famille et à son amour\, transporté au Capitole avec les trois autres tr
+ ibuts du District 12 : une jeune amie qui est presque une sœur pour lui\,
+  un parieur compulsif\, et la fille la plus prétentieuse de la ville. Alo
+ rs que les Jeux commencent\, Haymitch comprend qu'il a été piégé pour 
+ échouer. Mais il est prêt à se battre... et faire en sorte que ce comba
+ t résonne bien au-delà de l'arène.
+URL:https://www.pathe.ch/fr/films-evenements/hunger-games-lever-de-soleil-
+ sur-la-moisson-49227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scrooge
+DTSTART:20261111T040000Z
+DTEND:20261111T040000Z
+UID:scrooge-50491@pathe.ch
+DESCRIPTION:En novembre\, Johnny Depp est Scrooge. Pour changer son futur
+ \, il va revivre son passé.
+URL:https://www.pathe.ch/fr/films-evenements/scrooge-50491
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Comment braquer une banque
 DTSTART:20261111T040000Z
 DTEND:20261111T040000Z
@@ -18,26 +47,6 @@ URL:https://www.pathe.ch/fr/films-evenements/comment-braquer-une-banque-51
  793
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Scrooge
-DTSTART:20261111T040000Z
-DTEND:20261111T040000Z
-UID:scrooge-50491@pathe.ch
-DESCRIPTION:En novembre\, Johnny Depp est Scrooge. Pour changer son futur
- \, il va revivre son passé.
-URL:https://www.pathe.ch/fr/films-evenements/scrooge-50491
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Malfaisante
-DTSTART:20261014T040000Z
-DTEND:20261014T040000Z
-UID:malfaisante-54756@pathe.ch
-DESCRIPTION:MALFAISANTE nous entraine dans l’univers de la très jeune B
- ela\, dont le quotidien se détériore de jour en jour en raison de la rel
- ation qu’elle entretient\, au cœur de sa propre maison\, avec une entit
- é malveillante qui ressemble étrangement à sa propre mère.<br/><br/>
-URL:https://www.pathe.ch/fr/films-evenements/malfaisante-54756
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Der perfekte Urlaub
 DTSTART:20261022T040000Z
 DTEND:20261022T040000Z
@@ -45,6 +54,20 @@ UID:der-perfekte-urlaub-51935@pathe.ch
 DESCRIPTION:A chaotic short trip to the south puts their friendship to the
   test - can it survive when all secrets come to light?
 URL:https://www.pathe.ch/fr/films-evenements/der-perfekte-urlaub-51935
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Clayface
+DTSTART:20261021T040000Z
+DTEND:20261021T040000Z
+UID:clayface-40536@pathe.ch
+DESCRIPTION:L'ascension fulgurante de Matt Hagen\, de gamin des rues de Go
+ tham à star hollywoodienne\, est brutalement interrompue lorsqu'un baron 
+ du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant pl
+ us rien à perdre\, Matt se tourne vers un traitement expérimental qui lu
+ i rend miraculeusement son apparence... mais altère profondément sa perc
+ eption de la réalité. Il sombre alors dans une spirale destructrice\, co
+ nsumé par un irrépressible désir de vengeance.
+URL:https://www.pathe.ch/fr/films-evenements/clayface-40536
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Godzilla Minus Zero
@@ -60,19 +83,53 @@ DESCRIPTION:La guerre a détruit le Japon. Godzilla a réduit ses ultimes
 URL:https://www.pathe.ch/fr/films-evenements/godzilla-minus-zero-55017
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wild Horse Nine
-DTSTART:20261104T040000Z
-DTEND:20261104T040000Z
-UID:wild-horse-nine-52032@pathe.ch
-DESCRIPTION:<br/>Peu avant le coup d'État chilien de 1973\, deux agents d
- e la CIA\, Chris (John Malkovich) et Lee (Sam Rockwell)\, sont envoyés de
-  Santiago vers l'île de Pâques par leur supérieur\, MJ (Steve Buscemi).
-  Au milieu des statues emblématiques de l'île\, tandis que ces partenair
- es de longue date sont confrontés à leur sombre passé et aux complots e
- n cours\, Chris noue une relation avec deux étudiantes rebelles (Mariana 
- di Girolamo et Ailín Salas) qui menace de faire basculer dans le chaos le
- ur séjour dans ce paradis isolé…
-URL:https://www.pathe.ch/fr/films-evenements/wild-horse-nine-52032
+SUMMARY:Le Poisson Arc-en-ciel
+DTSTART:20261216T040000Z
+DTEND:20261216T040000Z
+UID:le-poisson-arc-en-ciel-51589@pathe.ch
+DESCRIPTION:Plot unknown
+URL:https://www.pathe.ch/fr/films-evenements/le-poisson-arc-en-ciel-51589
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Malfaisante
+DTSTART:20261014T040000Z
+DTEND:20261014T040000Z
+UID:malfaisante-54756@pathe.ch
+DESCRIPTION:MALFAISANTE nous entraine dans l’univers de la très jeune B
+ ela\, dont le quotidien se détériore de jour en jour en raison de la rel
+ ation qu’elle entretient\, au cœur de sa propre maison\, avec une entit
+ é malveillante qui ressemble étrangement à sa propre mère.<br/><br/>
+URL:https://www.pathe.ch/fr/films-evenements/malfaisante-54756
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Il faut brûler Maman
+DTSTART:20261111T040000Z
+DTEND:20261111T040000Z
+UID:il-faut-bruler-maman-51587@pathe.ch
+DESCRIPTION:Dans une famille de croque-morts\, deux sœurs et un frère se
+  retrouvent pour les funérailles de leur mère. Le personnel étant en gr
+ ève\, ils doivent accomplir le protocole funéraire par eux-mêmes. Comme
+ nt s’accorder pour brûler Maman ?
+URL:https://www.pathe.ch/fr/films-evenements/il-faut-bruler-maman-51587
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Camembert
+DTSTART:20261118T040000Z
+DTEND:20261118T040000Z
+UID:camembert-51588@pathe.ch
+DESCRIPTION:Stan\, trentenaire d’origine modeste\, rencontre pour la pre
+ mière fois la famille de sa petite amie Cléo. Mais le clan Roussel n’e
+ st pas exactement comme les autres : France\, l’impressionnante maîtres
+ se de maison\, est la directrice d’un prestigieux festival de photograph
+ ie. Autour d’elle gravitent un amant tout aussi brillant et cultivé\, u
+ n père professeur de philosophie\, un fils journaliste\, une sœur profes
+ seur aux beaux-arts et un neveu en prépa littéraire.<br/><br/>Stan déco
+ uvre alors la tradition familiale : à chaque anniversaire de France\, on 
+ lance une partie de Trivial Pursuit. Il sait qu’il n’a aucune chance f
+ ace à ces érudits biberonnés à la culture\, mais il n’a pas le choix
+  : toute la famille doit participer\, sans exception. Qu’est-ce qui pour
+ rait mal tourner ? Après tout ce n’est qu’un jeu de société…
+URL:https://www.pathe.ch/fr/films-evenements/camembert-51588
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Heart of the Beast
@@ -91,29 +148,18 @@ DESCRIPTION:Après un terrible crash d’avion\, James Belmont (Brad Pitt)
 URL:https://www.pathe.ch/fr/films-evenements/heart-of-the-beast-52900
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Clayface
-DTSTART:20261021T040000Z
-DTEND:20261021T040000Z
-UID:clayface-40536@pathe.ch
-DESCRIPTION:L'ascension fulgurante de Matt Hagen\, de gamin des rues de Go
- tham à star hollywoodienne\, est brutalement interrompue lorsqu'un baron 
- du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant pl
- us rien à perdre\, Matt se tourne vers un traitement expérimental qui lu
- i rend miraculeusement son apparence... mais altère profondément sa perc
- eption de la réalité. Il sombre alors dans une spirale destructrice\, co
- nsumé par un irrépressible désir de vengeance.
-URL:https://www.pathe.ch/fr/films-evenements/clayface-40536
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Il faut brûler Maman
-DTSTART:20261111T040000Z
-DTEND:20261111T040000Z
-UID:il-faut-bruler-maman-51587@pathe.ch
-DESCRIPTION:Dans une famille de croque-morts\, deux sœurs et un frère se
-  retrouvent pour les funérailles de leur mère. Le personnel étant en gr
- ève\, ils doivent accomplir le protocole funéraire par eux-mêmes. Comme
- nt s’accorder pour brûler Maman ?
-URL:https://www.pathe.ch/fr/films-evenements/il-faut-bruler-maman-51587
+SUMMARY:Lieblingsmenschen
+DTSTART:20261119T040000Z
+DTEND:20261119T040000Z
+UID:lieblingsmenschen-54702@pathe.ch
+DESCRIPTION:Amir\, ein 28-jähriger schwuler Flüchtling aus dem Iran\, tr
+ ifft auf Agnes\, eine lebhafte 101-jährige Berlinerin. Sie beschliessen\,
+  zusammenzuziehen. Was als ungewöhnliche Wohngemeinschaft beginnt\, entwi
+ ckelt sich zu einer tiefen Freundschaft\, die die kulturellen und altersbe
+ dingten Grenzen sprengt. Dabei lernen sie nicht nur voneinander\, sondern 
+ finden auch neue Freude und Lebensmut. Eine wahre Geschichte über unerwar
+ tete Freundschaft und die Wunder\, die das Leben bereithält.
+URL:https://www.pathe.ch/fr/films-evenements/lieblingsmenschen-54702
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Verity
@@ -133,52 +179,66 @@ DESCRIPTION:VERITY est un thriller psychologique envoûtant\, adapté du r
 URL:https://www.pathe.ch/fr/films-evenements/verity-50878
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:L' Odyssée
-DTSTART:20260715T040000Z
-DTEND:20260715T040000Z
-UID:l-odyssee-43278@pathe.ch
-DESCRIPTION:Le prochain film de Christopher Nolan\, L’Odyssée\, est une
-  épopée mythique et spectaculaire tournée à travers le monde avec la t
- oute nouvelle technologie IMAX® sur pellicule. <br/>Le film porte pour la
-  première fois la saga fondatrice d’Homère sur les écrans IMAX® et s
- ortira en salles partout le 15 juillet 2026.<br/><br/>L’Odyssée réunit
-  Matt Damon\, Tom Holland\, Anne Hathaway\, Robert Pattinson et Lupita Nyo
- ng’o\, avec Zendaya et Charlize Theron.
-URL:https://www.pathe.ch/fr/films-evenements/l-odyssee-43278
+SUMMARY:Wild Horse Nine
+DTSTART:20261104T040000Z
+DTEND:20261104T040000Z
+UID:wild-horse-nine-52032@pathe.ch
+DESCRIPTION:<br/>Peu avant le coup d'État chilien de 1973\, deux agents d
+ e la CIA\, Chris (John Malkovich) et Lee (Sam Rockwell)\, sont envoyés de
+  Santiago vers l'île de Pâques par leur supérieur\, MJ (Steve Buscemi).
+  Au milieu des statues emblématiques de l'île\, tandis que ces partenair
+ es de longue date sont confrontés à leur sombre passé et aux complots e
+ n cours\, Chris noue une relation avec deux étudiantes rebelles (Mariana 
+ di Girolamo et Ailín Salas) qui menace de faire basculer dans le chaos le
+ ur séjour dans ce paradis isolé…
+URL:https://www.pathe.ch/fr/films-evenements/wild-horse-nine-52032
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ramayana: l'avènement d'une légende
-DTSTART:20261105T040000Z
-DTEND:20261105T040000Z
-UID:ramayana-l-avenement-d-une-legende-55622@pathe.ch
-DESCRIPTION:Inspiré du légendaire récit épique connu par des milliards
-  de personnes à travers le monde\, RAMAYANA : L'AVÈNEMENT D'UNE LÉGENDE
- \, produit par Namit Malhotra\, raconte l'histoire de Rama\, un prince vou
- é au sacrifice\, de Ravana\, un roi immortel animé par la vengeance\, et
-  de la prophétie qui lie leurs destins.Le film est produit par le célèb
- re cinéaste Namit Malhotra\, dont la société d'effets visuels DNEG\, r
- écompensée aux Oscars®\, a notamment contribué à des films tels que L
- 'ODYSSÉE\, DUNE\, INTERSTELLAR et INCEPTION. Il est réalisé par Nitesh 
- Tiwari\, à qui l'on doit DANGAL\, le film indien ayant réalisé le plus 
- grand succès au box-office mondial\, et porté par une bande originale co
- mposée par les compositeurs oscarisés Hans Zimmer et A. R. Rahman.RAMAYA
- NA : L'AVÈNEMENT D'UNE LÉGENDE sortira dans les salles du monde entier l
- e 6 novembre\, à l'occasion de Diwali.
-URL:https://www.pathe.ch/fr/films-evenements/ramayana-l-avenement-d-une-le
- gende-55622
+SUMMARY:Shaun le mouton : La Bêêête d'Halloween
+DTSTART:20260930T040000Z
+DTEND:20260930T040000Z
+UID:shaun-le-mouton-la-beeete-d-halloween-54679@pathe.ch
+DESCRIPTION:Le personnage culte d'Aardman\, Shaun le Mouton\, est de retou
+ r ! Dans sa nouvelle aventure au cinéma\, le potager du troupeau est dét
+ ruit. Pour sauver la fête d'Halloween\, Shaun se mue en savant fou\, avec
+  des conséquences inattendues et désopilantes.<br/>
+URL:https://www.pathe.ch/fr/films-evenements/shaun-le-mouton-la-beeete-d-h
+ alloween-54679
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Je so' pazzo
-DTSTART:20261112T040000Z
-DTEND:20261112T040000Z
-UID:je-so-pazzo-56882@pathe.ch
-DESCRIPTION:Le film raconte l'histoire de Pino Daniele\, qui a marqué la 
- musique italienne grâce à son mélange de blues\, de jazz et de traditio
- n napolitaine. Il retrace son ascension\, depuis une enfance difficile jus
- qu'au concert légendaire de 1981. Au cours de ce parcours\, Pino est conf
- ronté à des conflits familiaux\, à des crises personnelles et à son d
- ésir de réconciliation avec son père et ses racines.
-URL:https://www.pathe.ch/fr/films-evenements/je-so-pazzo-56882
+SUMMARY:Blood Money
+DTSTART:20261111T040000Z
+DTEND:20261111T040000Z
+UID:blood-money-56222@pathe.ch
+DESCRIPTION:In the Albanian port city of Durrës\, Arion (Noizy)\, a forme
+ r inmate\, is released from prison to fight in illegal bare-knuckle bouts 
+ at the notorious venue «The Circle» on behalf of Ilir (Blerim Destani)\,
+  who is heavily in debt. Club owner Hans (Moritz Bleibtreu) is initially s
+ keptical of Arion. However\, as Arion attracts more and more attention\, H
+ ans recognizes his commercial potential as well. What begins as a way out 
+ of poverty turns into a risky game when Ilir becomes involved in an illega
+ l betting ring. BLOOD MONEY is a gritty martial arts drama about two men t
+ rying to escape their lives.
+URL:https://www.pathe.ch/fr/films-evenements/blood-money-56222
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Festive Fun with Peppa Cinema Experience
+DTSTART:20261114T040000Z
+DTEND:20261114T040000Z
+UID:festive-fun-with-peppa-cinema-experience-56027@pathe.ch
+DESCRIPTION:Join Peppa Pig and her family at the cinema for a festive big-
+ screen experience as they celebrate Evie’s first Christmas! Share in the
+  excitement of Christmas Day as the family of five reflect on<br/>treasure
+ d seasonal memories. From snowy adventures and festive plays to decorating
+  the tree\, this hour-long cinema experience brings together 7 classic fes
+ tive-themed Peppa Pig episodes and 4<br/>brand-new songs that little ones 
+ can dance and sing along to. Filled with laughter\, music and heartwarming
+  moments\, this special cinema experience is the perfect family day out du
+ ring the<br/>Christmas season. So grab your hats\, scarves and gloves and 
+ enjoy the magic of the season along with your favourite piggies at the Fes
+ tive Fun with Peppa Cinema Experience!<br/>
+URL:https://www.pathe.ch/fr/films-evenements/festive-fun-with-peppa-cinema
+ -experience-56027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L'Affaire Marie-Claire
@@ -194,6 +254,50 @@ DESCRIPTION:Novembre 1972\, dans le tribunal bouillonnant de Bobigny\, un
 URL:https://www.pathe.ch/fr/films-evenements/l-affaire-marie-claire-51584
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:L' Odyssée
+DTSTART:20260715T040000Z
+DTEND:20260715T040000Z
+UID:l-odyssee-43278@pathe.ch
+DESCRIPTION:Le prochain film de Christopher Nolan\, L’Odyssée\, est une
+  épopée mythique et spectaculaire tournée à travers le monde avec la t
+ oute nouvelle technologie IMAX® sur pellicule. <br/>Le film porte pour la
+  première fois la saga fondatrice d’Homère sur les écrans IMAX® et s
+ ortira en salles partout le 15 juillet 2026.<br/><br/>L’Odyssée réunit
+  Matt Damon\, Tom Holland\, Anne Hathaway\, Robert Pattinson et Lupita Nyo
+ ng’o\, avec Zendaya et Charlize Theron.
+URL:https://www.pathe.ch/fr/films-evenements/l-odyssee-43278
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wildwood
+DTSTART:20261209T040000Z
+DTEND:20261209T040000Z
+UID:wildwood-54930@pathe.ch
+DESCRIPTION:Des créateurs visionnaires de Coraline et la porte magique vi
+ ent Wildwood\, une nouvelle aventure en stop-motion signée LAIKA.<br/><br
+ />Prue\, une jeune fille courageuse\, part à la recherche de son petit fr
+ ère\, enlevé et retenu dans la forêt interdite peuplée de créatures e
+ nchantées\, d’alliés inattendus et d’adversaires redoutables. Ce qui
+  débute comme une quête intime se transforme rapidement en une aventure 
+ spectaculaire aux enjeux colossaux\, et c’est le destin de tout un monde
+  caché qui dépend désormais de ses choix.
+URL:https://www.pathe.ch/fr/films-evenements/wildwood-54930
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Les Braves
+DTSTART:20261118T040000Z
+DTEND:20261118T040000Z
+UID:les-braves-54482@pathe.ch
+DESCRIPTION:En 1916\, alors que la Première Guerre mondiale fait rage\, P
+ ierre\, un jeune homme réservé\, vient de rejoindre les troupes sur le f
+ ront belge et il veut faire ses preuves. Derrière les lignes\, dans l'éq
+ uipe de ravitaillement\, Francis\, charismatique et toujours plein d'idée
+ s\, organise des spectacles pour maintenir le moral des soldats. Pendant q
+ ue les combats font fureur et que la peur de mourir est constante\, chacun
+  tente d'échapper à la brutalité de la guerre\, ne serait-ce qu'un inst
+ ant\, laissant aussi un peu de place pour l'amour.
+URL:https://www.pathe.ch/fr/films-evenements/les-braves-54482
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Les Misérables
 DTSTART:20261014T040000Z
 DTEND:20261014T040000Z
@@ -207,35 +311,17 @@ DESCRIPTION:Après 19 ans de prison\, Jean Valjean est libéré et commenc
 URL:https://www.pathe.ch/fr/films-evenements/les-miserables-50705
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Santa's Workshop
-DTSTART:20261112T040000Z
-DTEND:20261112T040000Z
-UID:santa-s-workshop-54872@pathe.ch
-DESCRIPTION:Nine-year-old Mari is really looking forward to Christmas. Her
-  journalist dad\, Svein\, on the other hand\, loves his job so much\, he b
- arely notices the festive season. One night\, Mari’s Christmas list vani
- shes – and in its place lies a mysterious mitten. The mitten sends Mari
- \, Svein and her adventurous grandma on an exciting quest to find Santa Cl
- aus. Meanwhile\, Stubby the Wishlist Elf is in a panic — he’s lost his
-  mitten\, which might just lead this curious family straight to the secret
-  location of Santa’s workshop! He must stop them before it’s too late!
- <br/><br/>The family’s journey takes them through winter wonderlands\, s
- avage snowstorms\, encounters with elves – and an unexpected guardian st
- anding between them and Santa! They set out to find Santa — but along th
- e way discover the real meaning of Christmas.
-URL:https://www.pathe.ch/fr/films-evenements/santa-s-workshop-54872
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Shaun le mouton : La Bêêête d'Halloween
-DTSTART:20260930T040000Z
-DTEND:20260930T040000Z
-UID:shaun-le-mouton-la-beeete-d-halloween-54679@pathe.ch
-DESCRIPTION:Le personnage culte d'Aardman\, Shaun le Mouton\, est de retou
- r ! Dans sa nouvelle aventure au cinéma\, le potager du troupeau est dét
- ruit. Pour sauver la fête d'Halloween\, Shaun se mue en savant fou\, avec
-  des conséquences inattendues et désopilantes.<br/>
-URL:https://www.pathe.ch/fr/films-evenements/shaun-le-mouton-la-beeete-d-h
- alloween-54679
+SUMMARY:The Only Living Pickpocket in New York
+DTSTART:20261118T040000Z
+DTEND:20261118T040000Z
+UID:the-only-living-pickpocket-in-new-york-56180@pathe.ch
+DESCRIPTION:Harry est le dernier pickpocket de New York. Les temps sont du
+ rs\, mais un jour la chance tourne : il dérobe une mystérieuse clef USB 
+ qu’il revend à prix d’or. Mais ce précieux butin appartient à une o
+ rganisation criminelle impitoyable prête à tout pour le récupérer. Har
+ ry n’a que quelques heures pour retrouver la clef\, et la restituer.
+URL:https://www.pathe.ch/fr/films-evenements/the-only-living-pickpocket-in
+ -new-york-56180
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Un bon patron
@@ -254,33 +340,20 @@ DESCRIPTION:Un ex-employé viré qui proteste bruyamment et campe devant l
 URL:https://www.pathe.ch/fr/films-evenements/un-bon-patron-51586
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wildwood
-DTSTART:20261209T040000Z
-DTEND:20261209T040000Z
-UID:wildwood-54930@pathe.ch
-DESCRIPTION:Des créateurs visionnaires de Coraline et la porte magique vi
- ent Wildwood\, une nouvelle aventure en stop-motion signée LAIKA.<br/><br
- />Prue\, une jeune fille courageuse\, part à la recherche de son petit fr
- ère\, enlevé et retenu dans la forêt interdite peuplée de créatures e
- nchantées\, d’alliés inattendus et d’adversaires redoutables. Ce qui
-  débute comme une quête intime se transforme rapidement en une aventure 
- spectaculaire aux enjeux colossaux\, et c’est le destin de tout un monde
-  caché qui dépend désormais de ses choix.
-URL:https://www.pathe.ch/fr/films-evenements/wildwood-54930
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le Fantôme de l'Opéra
-DTSTART:20261028T040000Z
-DTEND:20261028T040000Z
-UID:le-fantome-de-l-opera-52065@pathe.ch
-DESCRIPTION:Dans le Paris d'aujourd'hui\, Anastasia\, jeune danseuse\, int
- ègre le prestigieux Opéra de Paris. Alors qu’elle répète l'Orpheus\,
-  un opéra maudit qui aurait été composé par le Fantôme de l'Opéra\, 
- elle tombe amoureuse d'un mystérieux pianiste. A l’approche de la premi
- ère représentation\, entre accidents inexpliqués et révélations troub
- lantes\, Anastasia se trouve plongée dans une histoire d'amour impossible
- \, à la frontière du réel et du fantastique.
-URL:https://www.pathe.ch/fr/films-evenements/le-fantome-de-l-opera-52065
+SUMMARY:15/18
+DTSTART:20261111T040000Z
+DTEND:20261111T040000Z
+UID:15-18-52251@pathe.ch
+DESCRIPTION:Lucia\, 17 ans\, est amenée par la police dans une unité de 
+ soins pédopsychiatriques de l’hôpital public. Ici tous les patients on
+ t entre 15 et 18 ans. Lucia connaît l’endroit\, elle y a fait de nombre
+ ux séjours. Elle retrouve son amie Eloïse\, en hospitalisation longue du
+ rée\, mais aussi Yasmine\, Camilia\, Ulysse\, André… tous ont des path
+ ologies et des parcours différents. Les médecins les soignent\, les éco
+ utent\, reçoivent leurs parents\, tout en gérant un service en surchauff
+ e. Mais un jour\, l’arrivée du mystérieux Enzo menace de tout boulever
+ ser.
+URL:https://www.pathe.ch/fr/films-evenements/15-18-52251
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A Talent for Murder
@@ -344,23 +417,20 @@ URL:https://www.pathe.ch/fr/films-evenements/des-minions-et-des-monstres-4
  0833
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Festive Fun with Peppa Cinema Experience
-DTSTART:20261114T040000Z
-DTEND:20261114T040000Z
-UID:festive-fun-with-peppa-cinema-experience-56027@pathe.ch
-DESCRIPTION:Join Peppa Pig and her family at the cinema for a festive big-
- screen experience as they celebrate Evie’s first Christmas! Share in the
-  excitement of Christmas Day as the family of five reflect on<br/>treasure
- d seasonal memories. From snowy adventures and festive plays to decorating
-  the tree\, this hour-long cinema experience brings together 7 classic fes
- tive-themed Peppa Pig episodes and 4<br/>brand-new songs that little ones 
- can dance and sing along to. Filled with laughter\, music and heartwarming
-  moments\, this special cinema experience is the perfect family day out du
- ring the<br/>Christmas season. So grab your hats\, scarves and gloves and 
- enjoy the magic of the season along with your favourite piggies at the Fes
- tive Fun with Peppa Cinema Experience!<br/>
-URL:https://www.pathe.ch/fr/films-evenements/festive-fun-with-peppa-cinema
- -experience-56027
+SUMMARY:Enjoy Your Stay
+DTSTART:20261118T040000Z
+DTEND:20261118T040000Z
+UID:enjoy-your-stay-54627@pathe.ch
+DESCRIPTION:À Verbier\, au cœur des Alpes\, Luz\, 35 ans\, travaille san
+ s papiers comme femme de ménage dans des chalets de luxe occupés par une
+  riche clientèle internationale. Loin de sa fille restée à Manille\, el
+ le mène une existence précaire\, entre longues journées de travail\, so
+ lidarité communautaire et peur d’être dénoncée. Lorsque son ex-mari 
+ menace d’obtenir la garde de leur fille\, Luz s’engage à rentrer aux 
+ Philippines pour son anniversaire. Mais pour tenir sa promesse\, elle doit
+  réunir rapidement une importante somme d’argent\, au risque de trahir 
+ sa communauté et de franchir ses limites morales.
+URL:https://www.pathe.ch/fr/films-evenements/enjoy-your-stay-54627
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hope
@@ -404,6 +474,20 @@ DESCRIPTION:Lors d’un voyage scolaire à Naples\, un groupe de lycéens
 URL:https://www.pathe.ch/fr/films-evenements/la-gradiva-54590
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Le Fantôme de l'Opéra
+DTSTART:20261028T040000Z
+DTEND:20261028T040000Z
+UID:le-fantome-de-l-opera-52065@pathe.ch
+DESCRIPTION:Dans le Paris d'aujourd'hui\, Anastasia\, jeune danseuse\, int
+ ègre le prestigieux Opéra de Paris. Alors qu’elle répète l'Orpheus\,
+  un opéra maudit qui aurait été composé par le Fantôme de l'Opéra\, 
+ elle tombe amoureuse d'un mystérieux pianiste. A l’approche de la premi
+ ère représentation\, entre accidents inexpliqués et révélations troub
+ lantes\, Anastasia se trouve plongée dans une histoire d'amour impossible
+ \, à la frontière du réel et du fantastique.
+URL:https://www.pathe.ch/fr/films-evenements/le-fantome-de-l-opera-52065
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:L' Île des souvenirs
 DTSTART:20260930T040000Z
 DTEND:20260930T040000Z
@@ -417,49 +501,6 @@ DESCRIPTION:Une amitié précieuse mérite qu’on se batte pour elle.<br/
   se retrouvent une dernière fois avant d’être emportées par le tourbi
  llon de la vie dans : L’ÎLE DES SOUVENIRS. 
 URL:https://www.pathe.ch/fr/films-evenements/l-ile-des-souvenirs-51497
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:15/18
-DTSTART:20261111T040000Z
-DTEND:20261111T040000Z
-UID:15-18-52251@pathe.ch
-DESCRIPTION:Lucia\, 17 ans\, est amenée par la police dans une unité de 
- soins pédopsychiatriques de l’hôpital public. Ici tous les patients on
- t entre 15 et 18 ans. Lucia connaît l’endroit\, elle y a fait de nombre
- ux séjours. Elle retrouve son amie Eloïse\, en hospitalisation longue du
- rée\, mais aussi Yasmine\, Camilia\, Ulysse\, André… tous ont des path
- ologies et des parcours différents. Les médecins les soignent\, les éco
- utent\, reçoivent leurs parents\, tout en gérant un service en surchauff
- e. Mais un jour\, l’arrivée du mystérieux Enzo menace de tout boulever
- ser.
-URL:https://www.pathe.ch/fr/films-evenements/15-18-52251
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Blood Money
-DTSTART:20261111T040000Z
-DTEND:20261111T040000Z
-UID:blood-money-56222@pathe.ch
-DESCRIPTION:In the Albanian port city of Durrës\, Arion (Noizy)\, a forme
- r inmate\, is released from prison to fight in illegal bare-knuckle bouts 
- at the notorious venue «The Circle» on behalf of Ilir (Blerim Destani)\,
-  who is heavily in debt. Club owner Hans (Moritz Bleibtreu) is initially s
- keptical of Arion. However\, as Arion attracts more and more attention\, H
- ans recognizes his commercial potential as well. What begins as a way out 
- of poverty turns into a risky game when Ilir becomes involved in an illega
- l betting ring. BLOOD MONEY is a gritty martial arts drama about two men t
- rying to escape their lives.
-URL:https://www.pathe.ch/fr/films-evenements/blood-money-56222
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le roi du game
-DTSTART:20261021T040000Z
-DTEND:20261021T040000Z
-UID:le-roi-du-game-54367@pathe.ch
-DESCRIPTION:Alexandre est prêt à tout pour renouer avec sa fille. Quitte
-  à infiltrer une équipe de bras cassés dans un univers de jeu médiéva
- l-fantastique. Cette quête improbable pourrait bien le ramener à ses pro
- pres rêves oubliés...
-URL:https://www.pathe.ch/fr/films-evenements/le-roi-du-game-54367
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NAZA
@@ -487,6 +528,92 @@ DESCRIPTION:À 27 ans\, Nicolas n’a presque aucun souvenir de son enfanc
 URL:https://www.pathe.ch/fr/films-evenements/papa-ou-t-es-56162
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ramayana: l'avènement d'une légende
+DTSTART:20261105T040000Z
+DTEND:20261105T040000Z
+UID:ramayana-l-avenement-d-une-legende-55622@pathe.ch
+DESCRIPTION:Inspiré du légendaire récit épique connu par des milliards
+  de personnes à travers le monde\, RAMAYANA : L'AVÈNEMENT D'UNE LÉGENDE
+ \, produit par Namit Malhotra\, raconte l'histoire de Rama\, un prince vou
+ é au sacrifice\, de Ravana\, un roi immortel animé par la vengeance\, et
+  de la prophétie qui lie leurs destins.Le film est produit par le célèb
+ re cinéaste Namit Malhotra\, dont la société d'effets visuels DNEG\, r
+ écompensée aux Oscars®\, a notamment contribué à des films tels que L
+ 'ODYSSÉE\, DUNE\, INTERSTELLAR et INCEPTION. Il est réalisé par Nitesh 
+ Tiwari\, à qui l'on doit DANGAL\, le film indien ayant réalisé le plus 
+ grand succès au box-office mondial\, et porté par une bande originale co
+ mposée par les compositeurs oscarisés Hans Zimmer et A. R. Rahman.RAMAYA
+ NA : L'AVÈNEMENT D'UNE LÉGENDE sortira dans les salles du monde entier l
+ e 6 novembre\, à l'occasion de Diwali.
+URL:https://www.pathe.ch/fr/films-evenements/ramayana-l-avenement-d-une-le
+ gende-55622
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bluey au cinéma : Collection “En Cuisine” 
+DTSTART:20260325T040000Z
+DTEND:20260325T040000Z
+UID:bluey-au-cinema-collection-en-cuisine-51548@pathe.ch
+DESCRIPTION:Bluey au cinéma : Collection “En Cuisine”\, c’est une h
+ eure de pur plaisir pour tous les fans de Bluey ! Cette compilation rassem
+ ble huit épisodes des trois saisons de la série\, tous centrés sur le p
+ laisir de cuisiner. Retrouvez des moments cultes comme Plats à emporter o
+ u Le Restaurant de luxe\, et découvrez les talents culinaires de la famil
+ le Heeler avec L’Omelette et Le Gâteau canard – la cuisine n’a jama
+ is été aussi amusante!
+URL:https://www.pathe.ch/fr/films-evenements/bluey-au-cinema-collection-en
+ -cuisine-51548
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Curly Burly
+DTSTART:20261105T040000Z
+DTEND:20261105T040000Z
+UID:curly-burly-54637@pathe.ch
+DESCRIPTION:Living underground on Bornholm with his family and the other t
+ rolls. Here\, life is full of rules. One rule in particular must never be 
+ broken: You must not go up to the surface\, because humans are dangerous. 
+ So he has to with his sister.
+URL:https://www.pathe.ch/fr/films-evenements/curly-burly-54637
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ducobu et le fantôme de Saint-Potache
+DTSTART:20261007T040000Z
+DTEND:20261007T040000Z
+UID:ducobu-et-le-fantome-de-saint-potache-48322@pathe.ch
+DESCRIPTION:C’est Halloween\, et Ducobu revient pour une aventure pleine
+  de rires et de mystères ! Le professeur Latouche et Mademoiselle Rateau 
+ emménagent dans une maison… hantée par le  fantôme d'Anatole\, le plu
+ s grand cancre de l’histoire de l’école Saint-Potache. Ce fantôme fa
+ rceur va entraîner Ducobu\, Léonie\, leurs parents et Kitrish dans une s
+ érie de péripéties  aussi drôles qu’inattendues. Mais attention : à
+  Halloween\, tout peut arriver…
+URL:https://www.pathe.ch/fr/films-evenements/ducobu-et-le-fantome-de-saint
+ -potache-48322
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Je so' pazzo
+DTSTART:20261112T040000Z
+DTEND:20261112T040000Z
+UID:je-so-pazzo-56882@pathe.ch
+DESCRIPTION:Le film raconte l'histoire de Pino Daniele\, qui a marqué la 
+ musique italienne grâce à son mélange de blues\, de jazz et de traditio
+ n napolitaine. Il retrace son ascension\, depuis une enfance difficile jus
+ qu'au concert légendaire de 1981. Au cours de ce parcours\, Pino est conf
+ ronté à des conflits familiaux\, à des crises personnelles et à son d
+ ésir de réconciliation avec son père et ses racines.
+URL:https://www.pathe.ch/fr/films-evenements/je-so-pazzo-56882
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Le roi du game
+DTSTART:20261021T040000Z
+DTEND:20261021T040000Z
+UID:le-roi-du-game-54367@pathe.ch
+DESCRIPTION:Alexandre est prêt à tout pour renouer avec sa fille. Quitte
+  à infiltrer une équipe de bras cassés dans un univers de jeu médiéva
+ l-fantastique. Cette quête improbable pourrait bien le ramener à ses pro
+ pres rêves oubliés...
+URL:https://www.pathe.ch/fr/films-evenements/le-roi-du-game-54367
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Quelques mots d'amour
 DTSTART:20261104T040000Z
 DTEND:20261104T040000Z
@@ -501,46 +628,23 @@ DESCRIPTION:Sarcelles\, 1995. Erika élève seule ses deux enfants. Sa fil
 URL:https://www.pathe.ch/fr/films-evenements/quelques-mots-d-amour-52750
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sanguine
-DTSTART:20261104T040000Z
-DTEND:20261104T040000Z
-UID:sanguine-54505@pathe.ch
-DESCRIPTION:Tout commence par une banale commande dans un fast-food. Mais 
- très vite la scène glace le sang du public. Le décor est planté et ce 
- n’est qu’un avant-goût : âmes sensibles s’abstenir ! Margot entame
-  avec confiance son internat de médecine aux urgences. Devenir médecin a
-  toujours été son rêve. Les exigences sont élevées et le rythme effr
- éné lui pèse. Alors qu’elle lutte pour ne pas être emportée par le 
- tourbillon du quotidien\, elle est confrontée à plusieurs urgences médi
- cales dont les symptômes énigmatiques laissent supposer une maladie jusq
- u’alors inconnue et qui ne touche que les jeunes. Lorsqu’elle se confi
- e à la médecin-cheffe\, une femme aussi brillante qu’imprévisible\, c
- elle-ci tente d’empêcher les investigations de Margot. Mais où va une 
- société basée sur la performance lorsque le monde du travail doit se pa
- sser de ce personnel jeune et ambitieux\, pilier essentiel de son fonction
- nement ? C’est alors que Margot commence à présenter les mêmes sympt
- ômes.
-URL:https://www.pathe.ch/fr/films-evenements/sanguine-54505
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Spider-Man: Brand New Day
-DTSTART:20260729T040000Z
-DTEND:20260729T040000Z
-UID:spider-man-brand-new-day-43161@pathe.ch
-DESCRIPTION:Après le triomphe planétaire de Spider-Man: No Way Home\, Sp
- ider-Man: Brand New Day ouvre un tout nouveau chapitre pour Peter Parker e
- t son alter ego\, Spider-Man. Quatre ans se sont écoulés depuis les év
- énements de No Way Home\, et Peter\, désormais adulte\, vit entièrement
-  seul\, s’étant volontairement effacé de la vie et des souvenirs de se
- s proches.<br/><br/>Dans un New York qui ne le reconnait plus\, il lutte s
- ans relâche contre la criminalité\, entièrement dévoué à la protecti
- on de sa ville. Mais à mesure que ses responsabilités s’intensifient\,
-  la pression devient de plus en plus pesante et provoque une étrange muta
- tion physique pouvant s’avérer mortelle\, tandis qu’une mystérieuse 
- série de crimes donne lieu à l’une des menaces les plus redoutables qu
- ’il ait jamais affrontées.
-URL:https://www.pathe.ch/fr/films-evenements/spider-man-brand-new-day-4316
- 1
+SUMMARY:Santa's Workshop
+DTSTART:20261112T040000Z
+DTEND:20261112T040000Z
+UID:santa-s-workshop-54872@pathe.ch
+DESCRIPTION:Nine-year-old Mari is really looking forward to Christmas. Her
+  journalist dad\, Svein\, on the other hand\, loves his job so much\, he b
+ arely notices the festive season. One night\, Mari’s Christmas list vani
+ shes – and in its place lies a mysterious mitten. The mitten sends Mari
+ \, Svein and her adventurous grandma on an exciting quest to find Santa Cl
+ aus. Meanwhile\, Stubby the Wishlist Elf is in a panic — he’s lost his
+  mitten\, which might just lead this curious family straight to the secret
+  location of Santa’s workshop! He must stop them before it’s too late!
+ <br/><br/>The family’s journey takes them through winter wonderlands\, s
+ avage snowstorms\, encounters with elves – and an unexpected guardian st
+ anding between them and Santa! They set out to find Santa — but along th
+ e way discover the real meaning of Christmas.
+URL:https://www.pathe.ch/fr/films-evenements/santa-s-workshop-54872
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Une femme aujourd'hui
@@ -556,103 +660,17 @@ DESCRIPTION:C’est l’histoire d’une jeune femme qui se croit émancip
 URL:https://www.pathe.ch/fr/films-evenements/une-femme-aujourd-hui-54593
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Curly Burly
-DTSTART:20261105T040000Z
-DTEND:20261105T040000Z
-UID:curly-burly-54637@pathe.ch
-DESCRIPTION:Living underground on Bornholm with his family and the other t
- rolls. Here\, life is full of rules. One rule in particular must never be 
- broken: You must not go up to the surface\, because humans are dangerous. 
- So he has to with his sister.
-URL:https://www.pathe.ch/fr/films-evenements/curly-burly-54637
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Garance
-DTSTART:20260923T040000Z
-DTEND:20260923T040000Z
-UID:garance-54444@pathe.ch
-DESCRIPTION:Garance est une jeune actrice alcoolique. Huit ans d’un parc
- ours fait de déménagements\, de travail\, de rencontres\, de fêtes et d
- ’angoisses\, de joies et de coups durs… Mais aussi une révolution int
- ime\, amicale et sexuelle\, un chaos aux allures de « grande récré » o
- ù se mêlent autant d’amour que de destruction.
-URL:https://www.pathe.ch/fr/films-evenements/garance-54444
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le corset
-DTSTART:20261014T040000Z
-DTEND:20261014T040000Z
-UID:le-corset-52902@pathe.ch
-DESCRIPTION:Dans une ferme au cœur de la Beauce\, Christophe\, 11 ans\, r
- ègle ses pas sur ceux de son père. Mais à l’école\, à la maison\, s
- ur le tracteur\, Christophe penche... et tombe. Il est obligé de porter u
- n corset pour filer droit. Tandis que la ferme traverse des moments diffic
- iles\, Christophe grandit comme il peut. Il découvre la musique et fait l
- a rencontre de Clara\, avec qui tout semble devenir possible.<br/><br/>
-URL:https://www.pathe.ch/fr/films-evenements/le-corset-52902
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Minotaure
-DTSTART:20261014T040000Z
-DTEND:20261014T040000Z
-UID:minotaure-54520@pathe.ch
-DESCRIPTION:Gleb\, puissant cadre d’une province russe\, mène une exist
- ence sous contrôle\, entre réussite professionnelle et vie conjugale en 
- apparence stable. Mais cet équilibre se fissure lorsqu’il soupçonne so
- n épouse Galina d’infidélité et se lance dans une enquête discrète.
-  Au même moment\, le pays bascule dans le chaos avec le déclenchement du
-  conflit en Ukraine et la pression croissante des autorités\, qui exigent
-  notamment une liste de noms dans le cadre d’une mobilisation partielle.
-  Pris entre crise intime et bouleversement historique\, Gleb voit peu à p
- eu son monde lui échapper.
-URL:https://www.pathe.ch/fr/films-evenements/minotaure-54520
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ni vue\, ni connue
-DTSTART:20261014T040000Z
-DTEND:20261014T040000Z
-UID:ni-vue-ni-connue-52817@pathe.ch
-DESCRIPTION:Corinne Maclou est figurante. Elle enchaîne les tournages ave
- c l’espoir d’être remarquée et de décrocher enfin un vrai rôle. Lo
- rsque son chemin croise celui de Sandrine Kiberlain et qu’une relation c
- ommence à se nouer entre les deux\, Corinne espère concrétiser son rêv
- e. Mais la célèbre actrice va-t-elle vraiment l’aider à se faire une 
- place au sein de la grande famille du cinéma ?
-URL:https://www.pathe.ch/fr/films-evenements/ni-vue-ni-connue-52817
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Resident Evil
-DTSTART:20260916T040000Z
-DTEND:20260916T040000Z
-UID:resident-evil-50490@pathe.ch
-DESCRIPTION:Bryan (Austin Abrams)\, jeune livreur\, accepte une mission en
-  apparence anodine : livrer un colis biomédical. Ce qui ressemble à une 
- journée de travail ordinaire se transforme rapidement en un véritable ca
- uchemar. Une seule nuit\, aucune échappatoire… et une horreur qui englo
- utit tout sur son passage.<br/><br/>Avec ses films\, Zach Cregger (BARBARI
- AN\, WEAPONS) a déjà prouvé qu’il réinvente le cinéma d’horreur c
- omme personne d’autre. RESIDENT EVIL promet une expérience cinématogra
- phique saisissante\, qui vous donnera des frissons et vous fera découvrir
-  l’horreur sous un jour totalement inédit.
-URL:https://www.pathe.ch/fr/films-evenements/resident-evil-50490
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Street Fighter
-DTSTART:20261014T040000Z
-DTEND:20261014T040000Z
-UID:street-fighter-54680@pathe.ch
-DESCRIPTION:En 1993\, Ryu (Andrew Koji) et Ken Masters (Noah Centineo)\, d
- eux Street Fighters autrefois inséparables\, sont replongés dans l’ar
- ène lorsque la mystérieuse Chun-Li (Callina Liang) les recrute pour le p
- rochain World Warrior Tournament : un affrontement brutal où se mêlent p
- oings\, destin et fureur.<br/><br/>Mais derrière cette battle royale se c
- ache une conspiration mortelle qui les oblige à s’affronter\, tout en f
- aisant face aux démons de leur passé…<br/><br/>Et s’ils échouent\, 
- c’est GAME OVER.<br/><br/>Réalisé par Kitao Sakurai\, Street Fighter p
- romet de faire passer les combats d’arcade au grand écran\, avec Hadouk
- ens\, coups de pied circulaires et tous les personnages emblématiques de 
- la saga.
-URL:https://www.pathe.ch/fr/films-evenements/street-fighter-54680
+SUMMARY:Blade Runner 2049
+DTSTART:20260526T040000Z
+DTEND:20260526T040000Z
+UID:blade-runner-2049-45426@pathe.ch
+DESCRIPTION:Trente ans après les événements du premier film\, un nouvea
+ u Blade Runner\, le policier K du LAPD (Ryan Gosling)\, met au jour un sec
+ ret enfoui depuis bien longtemps qui risque de semer le chaos dans une soc
+ iété en plein déclin. Ses découvertes incitent K à se mettre à la re
+ cherche de Rick Deckard (Harrison Ford)\, un ancien Blade Runner du LAPD d
+ isparu depuis trois décennies.
+URL:https://www.pathe.ch/fr/films-evenements/blade-runner-2049-45426
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:111 - Echoes from Halifax
@@ -876,25 +894,6 @@ DESCRIPTION:None
 URL:https://www.pathe.ch/fr/films-evenements/bunker-56331
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Camembert
-DTSTART:20261118T040000Z
-DTEND:20261118T040000Z
-UID:camembert-51588@pathe.ch
-DESCRIPTION:Stan\, trentenaire d’origine modeste\, rencontre pour la pre
- mière fois la famille de sa petite amie Cléo. Mais le clan Roussel n’e
- st pas exactement comme les autres : France\, l’impressionnante maîtres
- se de maison\, est la directrice d’un prestigieux festival de photograph
- ie. Autour d’elle gravitent un amant tout aussi brillant et cultivé\, u
- n père professeur de philosophie\, un fils journaliste\, une sœur profes
- seur aux beaux-arts et un neveu en prépa littéraire.<br/><br/>Stan déco
- uvre alors la tradition familiale : à chaque anniversaire de France\, on 
- lance une partie de Trivial Pursuit. Il sait qu’il n’a aucune chance f
- ace à ces érudits biberonnés à la culture\, mais il n’a pas le choix
-  : toute la famille doit participer\, sans exception. Qu’est-ce qui pour
- rait mal tourner ? Après tout ce n’est qu’un jeu de société…
-URL:https://www.pathe.ch/fr/films-evenements/camembert-51588
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Changer l'eau des fleurs
 DTSTART:20261209T040000Z
 DTEND:20261209T040000Z
@@ -955,7 +954,14 @@ SUMMARY:Demain je tombe amoureux
 DTSTART:20261125T040000Z
 DTEND:20261125T040000Z
 UID:demain-je-tombe-amoureux-51583@pathe.ch
-DESCRIPTION:None
+DESCRIPTION:Le jour de son départ à la retraite\, Émile\, professeur de
+  lettres à Dieppe\, donne à ses jeunes élèves un dernier cours sur la 
+ littérature et l’amour\, les encourageant à devenir les poètes de leu
+ rs propres existences. Une élève l’interroge sur ses propres sentiment
+ s. Émile est-il toujours amoureux de sa femme ? Incapable de répondre\, 
+ il découvre\, une fois rentré chez lui\, que sa femme l’a quitté. Le 
+ voilà contraint d’appliquer à lui-même ses propres préceptes. Deux r
+ encontres et une retrouvaille vont alors l’aider à se réinventer.
 URL:https://www.pathe.ch/fr/films-evenements/demain-je-tombe-amoureux-5158
  3
 END:VEVENT
@@ -1009,12 +1015,71 @@ URL:https://www.pathe.ch/fr/films-evenements/du-fioul-dans-les-arteres-567
  76
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Dune : Deuxième Partie
+DTSTART:20240228T040000Z
+DTEND:20240228T040000Z
+UID:dune-deuxieme-partie-36264@pathe.ch
+DESCRIPTION:La saga continue ! Cinéaste primé\, Denis Villeneuve s’att
+ elle à DUNE : DEUXIÈME PARTIE\, nouveau chapitre du chef d’œuvre de F
+ rank Herbert interprété par un casting international. Produit par Warner
+  Bros. Pictures et Legendary Pictures\, le film est la suite très attendu
+ e de DUNE\, récompensé par six Oscars en 2021. Le nouvel opus réunit de
+ s acteurs déjà à l’affiche de DUNE ainsi que de nouveaux venus\, parm
+ i lesquels Timothée Chalamet (WONKA\, CALL ME BY YOUR NAME)\, nommé à l
+ ’Oscar\, Zendaya (Spider-Man: no way home\, MALCOM & MARIE\, Euphoria)\,
+  Rebecca Ferguson (MISSION: IMPOSSIBLE – DEAD RECKONING)\, Josh Brolin (
+ AVENGERS: END GAME\, HARVEY MILK)\, nommé à l'Oscar\, Austin Butler (ELV
+ IS\, ONCE UPON A TIME… IN HOLLYWOOD)\, nommé à l’Oscar\, Florence Pu
+ gh (BLACK WIDOW\, LES FILLES DU DOCTEUR MARCH)\, nommée à l’Oscar\, Da
+ ve Bautista (la saga LES GARDIENS DE LA GALAXIE\,THOR : LOVE AND THUNDER)
+ \, Christopher Walken (VOYAGE AU BOUT DE L’ENFER\, HAIRSPRAY)\, comédie
+ n oscarisé\, Stephen McKinley Henderson (FENCES\, LADY BIRD)\, Léa Seydo
+ ux (la saga JAMES BOND\, LES CRIMES DU FUTUR)\, Stellan Skarsgård (la sag
+ a MAMMA MIA !\, AVENGERS : L'ÈRE D'ULTRON)\, Charlotte Rampling (45 ANS\,
+  ASSASSIN'S CREED)\, nommée à l'Oscar\, et Javier Bardem (NO COUNTRY FOR
+  OLD MEN\, BEING THE RICARDOS)\, comédien oscarisé. Dans DUNE : DEUXIÈM
+ E PARTIE\, Paul Atreides s’unit à Chani et aux Fremen pour mener la ré
+ volte contre ceux qui ont anéanti sa famille. Hanté par de sombres prém
+ onitions\, il se trouve confronté au plus grand des dilemmes : choisir en
+ tre l’amour de sa vie et le destin de l’univers. Denis Villeneuve a r
+ éalisé le film sur un scénario qu'il a coécrit avec Jon Spaihts\, d'ap
+ rès le roman de Frank Herbert. Le film est produit par Mary Parent\, Cale
+  Boyter\, Villeneuve\, Tanya Lapointe et Patrick McCormick\, tandis que Jo
+ sh Grode\, Herbert W. Gains\, Jon Spaihts\, Thomas Tull\, Brian Herbert\, 
+ Byron Merritt\, et Kim Herbert en sont les producteurs exécutifs. Kevin J
+ . Anderson a été consultant artistique. Villeneuve refait équipe avec s
+ es collaborateurs de DUNE comme le chef-opérateur oscarisé Greig Fraser
+ \, le chef-décorateur oscarisé Patrice Vermette\, le chef-monteur oscari
+ sé Joe Walker\, le superviseur effets visuels oscarisé Paul Lambert\, la
+  chef-costumière Jacqueline West nommée à l'Oscar\, et le compositeur o
+ scarisé Hans Zimmer. DUNE : DEUXIÈME PARTIE a été tourné en décors n
+ aturels à Budapest\, à Abu Dhabi\, en Jordanie et en Italie. Le film ser
+ a distribué par Warner Bros. Pictures 
+URL:https://www.pathe.ch/fr/films-evenements/dune-deuxieme-partie-36264
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Dune Marathon
 DTSTART:20261212T040000Z
 DTEND:20261212T040000Z
 UID:dune-marathon-56961@pathe.ch
 DESCRIPTION:None
 URL:https://www.pathe.ch/fr/films-evenements/dune-marathon-56961
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dune: Part One (Re-issue)
+DTSTART:20240207T040000Z
+DTEND:20240207T040000Z
+UID:dune-part-one-re-issue-14388@pathe.ch
+DESCRIPTION:Récit épique et d'une rare puissance émotionnelle\, DUNE ra
+ conte l'histoire de Paul Atreides\, jeune homme aussi doué que brillant\,
+  voué à connaître un destin hors du commun qui le dépasse totalement. 
+ Car s'il veut préserver l'avenir de sa famille et de son peuple\, il devr
+ a se rendre sur la planète la plus dangereuse de l'univers – la seule 
+ à même de fournir la ressource la plus précieuse au monde\, capable de 
+ décupler la puissance de l'humanité. Tandis que des forces maléfiques s
+ e disputent le contrôle de cette planète\, seuls ceux qui parviennent à
+  dominer leur peur pourront survivre…
+URL:https://www.pathe.ch/fr/films-evenements/dune-part-one-re-issue-14388
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune: Troisième Partie
@@ -1091,22 +1156,6 @@ DESCRIPTION:Emil is spending his summer vacation with his grandmother in B
  ustav\, Dienstag\, Anh\, and Jason\, Emil sets off in pursuit and embarks 
  on a fast-paced detective hunt across Berlin.
 URL:https://www.pathe.ch/fr/films-evenements/emil-and-the-detectives-51206
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Enjoy Your Stay
-DTSTART:20261118T040000Z
-DTEND:20261118T040000Z
-UID:enjoy-your-stay-54627@pathe.ch
-DESCRIPTION: <br/>À Verbier\, au cœur des Alpes\, Luz\, 35 ans\, travail
- le sans papiers comme femme de ménage dans des chalets de luxe occupés p
- ar une riche clientèle internationale. Loin de sa fille restée à Manill
- e\, elle mène une existence précaire\, entre longues journées de travai
- l\, solidarité communautaire et peur d’être dénoncée. Lorsque son ex
- -mari menace d’obtenir la garde de leur fille\, Luz s’engage à rentre
- r aux Philippines pour son anniversaire. Mais pour tenir sa promesse\, ell
- e doit réunir rapidement une importante somme d’argent\, au risque de t
- rahir sa communauté et de franchir ses limites morales.<br/><br/> 
-URL:https://www.pathe.ch/fr/films-evenements/enjoy-your-stay-54627
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eugène Onéguine (NP) 2027 / National de Paris
@@ -1236,28 +1285,6 @@ DESCRIPTION:Lucy et Philip sont heureux\, ils viennent d’emménager avec
 URL:https://www.pathe.ch/fr/films-evenements/gentle-monster-54388
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:George Michael: The Faith Tour
-DTSTART:20261111T040000Z
-DTEND:20261111T040000Z
-UID:george-michael-the-faith-tour-54917@pathe.ch
-DESCRIPTION:George Michael était l’une des stars les plus influentes de
-  sa génération \; sa voix et ses talents d’auteur-compositeur ont déf
- ini une époque. Composé de séquences 35mm redécouvertes totalement in
- édites\, filmé lors de sa performance au Palais Omnisports de Paris Berc
- y en mai 1988\, ce film capture George au sommet de sa puissance créative
-  lors de la tournée de l’album Faith qui a battue tous les records. Res
- tauré et remastérisé par des experts\, GEORGE MICHAEL : THE FAITH TOUR 
- transforme ce moment culturel emblématique en une expérience cinématogr
- aphique spectaculaire. Un court métrage original "Finding Faith" réalis
- é par Mary McCartney ouvre le film\, utilisant des enregistrements audios
-  et des images récemment découverts datant de l’époque de l’album F
- aith - 1986–1988\, créant une rare et intime « capsule temporelle »\,
-  offrant un aperçu saisissant de l’état d’esprit de George à ce mom
- ent charnière de sa vie.
-URL:https://www.pathe.ch/fr/films-evenements/george-michael-the-faith-tour
- -54917
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ghost in the Shell (1996)
 DTSTART:20261001T040000Z
 DTEND:20261001T040000Z
@@ -1275,11 +1302,25 @@ DESCRIPTION:2029\, Newport City. Le Major Motoko Kusanagi\, femme cyborg u
 URL:https://www.pathe.ch/fr/films-evenements/ghost-in-the-shell-1996-55049
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Goodfellas
-DTSTART:20261231T040000Z
-DTEND:20261231T040000Z
-UID:goodfellas-56936@pathe.ch
+SUMMARY:Godzilla x Kong: Supernova
+DTSTART:20270324T040000Z
+DTEND:20270324T040000Z
+UID:godzilla-x-kong-supernova-40530@pathe.ch
 DESCRIPTION:None
+URL:https://www.pathe.ch/fr/films-evenements/godzilla-x-kong-supernova-405
+ 30
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Goodfellas
+DTSTART:20270114T040000Z
+DTEND:20270114T040000Z
+UID:goodfellas-56936@pathe.ch
+DESCRIPTION:Depuis son adolescence à Brooklyn\, Henry Hill rêve de deven
+ ir gangster. Aux côtés de Jimmy Conway et de Tommy DeVito\, il gravit le
+ s échelons du crime organisé new-yorkais et goûte à la vie dont il a t
+ oujours rêvé. Mais à mesure que les affaires deviennent plus risquées 
+ et que la police se rapproche\, Henry découvre que même ses plus proches
+  alliés ne sont plus dignes de confiance.
 URL:https://www.pathe.ch/fr/films-evenements/goodfellas-56936
 END:VEVENT
 BEGIN:VEVENT
@@ -1289,18 +1330,6 @@ DTEND:20261127T040000Z
 UID:hail-mary-56329@pathe.ch
 DESCRIPTION:None
 URL:https://www.pathe.ch/fr/films-evenements/hail-mary-56329
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Histoires parallèles
-DTSTART:20260514T040000Z
-DTEND:20260514T040000Z
-UID:histoires-paralleles-52309@pathe.ch
-DESCRIPTION:En quête d’inspiration pour son nouveau roman\, Sylvie espi
- onne ses voisins d’en face. Quand elle engage le jeune Adam pour l’aid
- er dans son quotidien\, elle ignore que celui-ci va bouleverser sa vie et 
- son travail\, jusqu’à ce que la fiction qu’elle avait imaginée dépa
- sse leur réalité à tous.<br/><br/>
-URL:https://www.pathe.ch/fr/films-evenements/histoires-paralleles-52309
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hokum
@@ -1321,26 +1350,6 @@ DESCRIPTION:Lorsqu'une jeune femme peu sûre d'elle est maudite par une so
  rcier égoïste manquant d'assurance\, et ses compagnons dans leur châtea
  u ambulant.
 URL:https://www.pathe.ch/fr/films-evenements/howl-s-moving-castle-50790
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hunger Games: Lever de soleil sur la moisson
-DTSTART:20261118T040000Z
-DTEND:20261118T040000Z
-UID:hunger-games-lever-de-soleil-sur-la-moisson-49227@pathe.ch
-DESCRIPTION:Alors que le jour se lève sur les 50e Hunger Games annuels\, 
- la peur s'empare des districts de Panem. Cette année\, en l'honneur du Qu
- arter Quell\, deux fois plus de tributs seront tirés au sort. Dans le Dis
- trict 12\, Haymitch Abernathy essaie de ne pas trop penser à ses chances.
-  Tout ce qui lui importe est d'être avec la fille qu'il aime. Mais lorsqu
- e qu'il est appelé\, tous ses rêves s'effondrent. Il est arraché à sa 
- famille et à son amour\, transporté au Capitole avec les trois autres tr
- ibuts du District 12 : une jeune amie qui est presque une sœur pour lui\,
-  un parieur compulsif\, et la fille la plus prétentieuse de la ville. Alo
- rs que les Jeux commencent\, Haymitch comprend qu'il a été piégé pour 
- échouer. Mais il est prêt à se battre... et faire en sorte que ce comba
- t résonne bien au-delà de l'arène.
-URL:https://www.pathe.ch/fr/films-evenements/hunger-games-lever-de-soleil-
- sur-la-moisson-49227
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Indiana Jones - Raiders Of The Lost Ark
@@ -1409,7 +1418,12 @@ SUMMARY:Jupiter
 DTSTART:20270106T040000Z
 DTEND:20270106T040000Z
 UID:jupiter-55624@pathe.ch
-DESCRIPTION:None
+DESCRIPTION:Fraîchement élu\, le président Paul Archambault doit affron
+ ter une crise sans précédent : son homologue russe\, cible d'un attentat
+ \, brandit un ultimatum nucléaire menaçant un allié de la France. Face 
+ au risque d'escalade militaire\, le président réunit son état-major dan
+ s le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter
+ \, Paul va devoir prendre une décision vertigineuse.
 URL:https://www.pathe.ch/fr/films-evenements/jupiter-55624
 END:VEVENT
 BEGIN:VEVENT
@@ -1424,6 +1438,19 @@ DESCRIPTION:Grâce à l'ADN fossilisé dans l'ambre\, John Hammond donne v
 URL:https://www.pathe.ch/fr/films-evenements/jurassic-park-51846
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Juste une illusion
+DTSTART:20260415T040000Z
+DTEND:20260415T040000Z
+UID:juste-une-illusion-49298@pathe.ch
+DESCRIPTION:1985. Vincent\, bientôt 13 ans\, vit en banlieue parisienne d
+ ans une famille de la classe moyenne\, entre un grand frère distant et de
+ s parents en conflit permanent. Alors qu’il n’est déjà plus un enfan
+ t et pas encore un adulte\, le film suit ses réflexions et ses doutes sur
+  l’identité\, l’amitié\, la famille\, ses questions sur la religion
+ \, le désir et l’amour.
+URL:https://www.pathe.ch/fr/films-evenements/juste-une-illusion-49298
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Kaamelott – Deuxième Volet [partie 2]
 DTSTART:20270310T040000Z
 DTEND:20270310T040000Z
@@ -1431,6 +1458,22 @@ UID:kaamelott-deuxieme-volet-partie-2-49345@pathe.ch
 DESCRIPTION:La suite du Kaamelott - Deuxième volet (partie 1).
 URL:https://www.pathe.ch/fr/films-evenements/kaamelott-deuxieme-volet-part
  ie-2-49345
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kiki's Delivery Service
+DTSTART:20261013T040000Z
+DTEND:20261013T040000Z
+UID:kiki-s-delivery-service-55101@pathe.ch
+DESCRIPTION:Chez Kiki\, treize ans\, on est sorcière de mère en fille. M
+ ais pour avoir droit à ce titre\, Kiki doit faire son apprentissage : ell
+ e doit quitter les siens pendant un an et leur prouver qu’elle peut vivr
+ e en toute indépendance dans une ville de son choix. Un beau soir\, accom
+ pagnée de son chat Jiji\, après avoir embrassé ses parents et sa grand-
+ mère\, elle enfourche son balai et met le cap vers le sud « pour voir la
+  mer »… Le lendemain\, elle atterrit dans une sympathique ville côtiè
+ re. C’est là qu’elle va apprendre aux côtés d’Osono\, une gentill
+ e boulangère qui lui propose un emploi de livreuse…
+URL:https://www.pathe.ch/fr/films-evenements/kiki-s-delivery-service-55101
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Kochschule Schwarz
@@ -1462,7 +1505,12 @@ SUMMARY:La Bola Negra
 DTSTART:20261216T040000Z
 DTEND:20261216T040000Z
 UID:la-bola-negra-54506@pathe.ch
-DESCRIPTION:None
+DESCRIPTION:Trois jeunes hommes en Espagne\, trois époques: en 1937\, le 
+ soldat Sebastián garde Rafael\, un prisonnier républicain\, et se sent a
+ ttiré par lui. En 1932\, Carlos se voit refuser l'accès à un casino hup
+ pé en raison de rumeurs concernant son amour pour les hommes. En 2017\, a
+ près la mort de son grand-père qu'il ne connaissait pas\, le dramaturge 
+ Alberto reçoit une enveloppe au contenu mystérieux.
 URL:https://www.pathe.ch/fr/films-evenements/la-bola-negra-54506
 END:VEVENT
 BEGIN:VEVENT
@@ -1483,24 +1531,20 @@ URL:https://www.pathe.ch/fr/films-evenements/l-age-de-glace-le-reveil-du-v
  olcan-49579
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:La mas dulce
+DTSTART:20270324T040000Z
+DTEND:20270324T040000Z
+UID:la-mas-dulce-55123@pathe.ch
+DESCRIPTION:None
+URL:https://www.pathe.ch/fr/films-evenements/la-mas-dulce-55123
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La Notte delle fragole
 DTSTART:20261224T040000Z
 DTEND:20261224T040000Z
 UID:la-notte-delle-fragole-57036@pathe.ch
 DESCRIPTION:None
 URL:https://www.pathe.ch/fr/films-evenements/la-notte-delle-fragole-57036
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La Pat' Patrouille : Le film mission Dino
-DTSTART:20260805T040000Z
-DTEND:20260805T040000Z
-UID:la-pat-patrouille-le-film-mission-dino-38464@pathe.ch
-DESCRIPTION:The Paw Patrol lands on a mysterious dinosaur island after a s
- torm\, where they meet Rex\, a stranded pup. When Humdinger's reckless min
- ing triggers a volcano\, the team faces their biggest rescue mission yet t
- o save the island.
-URL:https://www.pathe.ch/fr/films-evenements/la-pat-patrouille-le-film-mis
- sion-dino-38464
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La vie d'une femme
@@ -1526,30 +1570,16 @@ URL:https://www.pathe.ch/fr/films-evenements/la-vie-d-une-femme-54481
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lawrence of Arabia
-DTSTART:20261231T040000Z
-DTEND:20261231T040000Z
+DTSTART:20270114T040000Z
+DTEND:20270114T040000Z
 UID:lawrence-of-arabia-56937@pathe.ch
-DESCRIPTION:None
+DESCRIPTION:En 1916\, le jeune officier britannique T. E. Lawrence est cha
+ rgé d'enquêter sur les révoltes arabes contre l'occupant turc. Celui qu
+ 'on appellera plus tard "Lawrence d'Arabie" se range alors du côté des i
+ nsurgés et\, dans les dunes éternelles du désert\, organise une guéril
+ la. Personnage brillant mais controversé\, il va mener des batailles aux 
+ côtés de ses alliés et changer la face d'un empire.
 URL:https://www.pathe.ch/fr/films-evenements/lawrence-of-arabia-56937
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:League of Legends Worlds 26 | Finals in Cinema
-DTSTART:20261114T040000Z
-DTEND:20261114T040000Z
-UID:league-of-legends-worlds-26-finals-in-cinema-54761@pathe.ch
-DESCRIPTION:La finale des Worlds de League of Legends est de retour sur gr
- and écran ! Dans cette édition 2026\, 19 équipes du monde entier s'affr
- onteront pour le titre de champions du monde\, qui sera accordé à l'issu
- e de la grande finale diffusée dans les cinémas.<br/>Suivez tous les mat
- chs sur grand écran avec d'autres fans\, vibrez avec la foule et fêtez l
- es victoires tous ensemble. Que vous souteniez une équipe en particulier 
- ou que vous veniez simplement profiter de la crème de la crème de League
-  of Legends\, ne manquez pas cette expérience unique au sein de la commun
- auté.<br/>Rassemblez vos amis\, arborez les couleurs de votre équipe et 
- venez vivre un moment inoubliable. Les places sont limitées\, alors jetez
- -vous sur l'occasion.
-URL:https://www.pathe.ch/fr/films-evenements/league-of-legends-worlds-26-f
- inals-in-cinema-54761
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le Chat chapeauté
@@ -1634,35 +1664,12 @@ URL:https://www.pathe.ch/fr/films-evenements/le-pape-en-france-au-coeur-d-
  un-voyage-historique-56944
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Le Poisson Arc-en-ciel
-DTSTART:20261216T040000Z
-DTEND:20261216T040000Z
-UID:le-poisson-arc-en-ciel-51589@pathe.ch
-DESCRIPTION:Plot unknown
-URL:https://www.pathe.ch/fr/films-evenements/le-poisson-arc-en-ciel-51589
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Le royaume d'Orïsha
 DTSTART:20270127T040000Z
 DTEND:20270127T040000Z
 UID:le-royaume-d-orisha-49905@pathe.ch
 DESCRIPTION:Plot unknown
 URL:https://www.pathe.ch/fr/films-evenements/le-royaume-d-orisha-49905
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Les Braves
-DTSTART:20261118T040000Z
-DTEND:20261118T040000Z
-UID:les-braves-54482@pathe.ch
-DESCRIPTION:En 1916\, alors que la Première Guerre mondiale fait rage\, P
- ierre\, un jeune homme réservé\, vient de rejoindre les troupes sur le f
- ront belge et il veut faire ses preuves. Derrière les lignes\, dans l'éq
- uipe de ravitaillement\, Francis\, charismatique et toujours plein d'idée
- s\, organise des spectacles pour maintenir le moral des soldats. Pendant q
- ue les combats font fureur et que la peur de mourir est constante\, chacun
-  tente d'échapper à la brutalité de la guerre\, ne serait-ce qu'un inst
- ant\, laissant aussi un peu de place pour l'amour.
-URL:https://www.pathe.ch/fr/films-evenements/les-braves-54482
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les fausses confidences (Comédie-Française)
@@ -1749,20 +1756,6 @@ DESCRIPTION:Quand Paul Chardonnet\, riche et charismatique entrepreneur me
 URL:https://www.pathe.ch/fr/films-evenements/l-homme-qui-s-envola-52906
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lieblingsmenschen
-DTSTART:20261119T040000Z
-DTEND:20261119T040000Z
-UID:lieblingsmenschen-54702@pathe.ch
-DESCRIPTION:Amir\, ein 28-jähriger schwuler Flüchtling aus dem Iran\, tr
- ifft auf Agnes\, eine lebhafte 101-jährige Berlinerin. Sie beschliessen\,
-  zusammenzuziehen. Was als ungewöhnliche Wohngemeinschaft beginnt\, entwi
- ckelt sich zu einer tiefen Freundschaft\, die die kulturellen und altersbe
- dingten Grenzen sprengt. Dabei lernen sie nicht nur voneinander\, sondern 
- finden auch neue Freude und Lebensmut. Eine wahre Geschichte über unerwar
- tete Freundschaft und die Wunder\, die das Leben bereithält.
-URL:https://www.pathe.ch/fr/films-evenements/lieblingsmenschen-54702
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Lords of War
 DTSTART:20270113T040000Z
 DTEND:20270113T040000Z
@@ -1800,7 +1793,20 @@ SUMMARY:Malika
 DTSTART:20261209T040000Z
 DTEND:20261209T040000Z
 UID:malika-56775@pathe.ch
-DESCRIPTION:None
+DESCRIPTION:Malika souhaite devenir l'une des plus grandes mezzo-soprano d
+ u monde. Déterminée\, elle parvient à intégrer la prestigieuse École 
+ Nationale de musique de Paris sous la direction d’Anne Dune. Dès lors\,
+  elle va tenter contre vents et marées de se hisser au rang des meilleurs
+  chanteuses lyriques\, avec l’aide d’un professeur atypique et très p
+ eu académique qui la fera progresser en la reconnectant à son corps bles
+ sé. Surnommée “la diva des banlieues” et née en 1956 dans un bidonv
+ ille de Nanterre\, en proche banlieue parisienne\, Malika Bellaribi Le Moa
+ l a en effet surmonté un grave accident à l’âge de trois ans qui lui 
+ a brisé les jambes\, les hanches et le bassin. Elle a découvert le chant
+  durant ses hospitalisations auprès des sœurs de Saint-Vincent-de-Paul. 
+ Le film entend célébrer le combat d’une femme d’origine algérienne 
+ qui\, malgré le racisme et les difficultés\, est devenue une cantatrice 
+ reconnue sur les scènes d’opéra les plus prestigieuses.
 URL:https://www.pathe.ch/fr/films-evenements/malika-56775
 END:VEVENT
 BEGIN:VEVENT
@@ -1908,6 +1914,22 @@ URL:https://www.pathe.ch/fr/films-evenements/michel-sardou-bercy-98-au-cin
  ema-56828
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Minotaure
+DTSTART:20261014T040000Z
+DTEND:20261014T040000Z
+UID:minotaure-54520@pathe.ch
+DESCRIPTION:Gleb\, puissant cadre d’une province russe\, mène une exist
+ ence sous contrôle\, entre réussite professionnelle et vie conjugale en 
+ apparence stable. Mais cet équilibre se fissure lorsqu’il soupçonne so
+ n épouse Galina d’infidélité et se lance dans une enquête discrète.
+  Au même moment\, le pays bascule dans le chaos avec le déclenchement du
+  conflit en Ukraine et la pression croissante des autorités\, qui exigent
+  notamment une liste de noms dans le cadre d’une mobilisation partielle.
+  Pris entre crise intime et bouleversement historique\, Gleb voit peu à p
+ eu son monde lui échapper.
+URL:https://www.pathe.ch/fr/films-evenements/minotaure-54520
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Mumbo Jumbo
 DTSTART:20261029T040000Z
 DTEND:20261029T040000Z
@@ -1916,6 +1938,23 @@ DESCRIPTION:In an adventurous journey Mumbo Jumbo magically grows into a g
  iant size. Now\, with his three friends he has to go on a dangerous journe
  y to find the scary witch Baba Yaga\, and ask her to turn him small again.
 URL:https://www.pathe.ch/fr/films-evenements/mumbo-jumbo-54636
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:My Neighbor Totoro
+DTSTART:20261110T040000Z
+DTEND:20261110T040000Z
+UID:my-neighbor-totoro-55506@pathe.ch
+DESCRIPTION:Deux petites filles\, Mei et Satsuki\, viennent s'installer av
+ ec leur père dans une grande maison à la campagne afin de se rapprocher 
+ de l'hôpital où séjourne leur mère. Elles vont découvrir l'existence 
+ de leurs nouveaux voisins\, invisible aux yeux des autres humains\, des cr
+ éatures merveilleuses\, mais très discrètes : Grand Totoro\, Moyen Toto
+ ro (Chū-Totoro) et Petit Totoro (Chibi-Totoro). Avec son ventre rebondi\,
+  Totoro est un être rare et fascinant\, un esprit de la forêt... Il se n
+ ourrit de glands et de noix. Il peut voler\, se déplacer en « Chat-Bus 
+ ». Il dort le jour\, mais les nuits de pleine lune\, il aime jouer avec d
+ es ocarinas magiques...
+URL:https://www.pathe.ch/fr/films-evenements/my-neighbor-totoro-55506
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Narnia: The Magician's Nephew
@@ -2150,6 +2189,14 @@ DESCRIPTION:Deux frères poursuivent le rêve américain. Mais ils se retr
 URL:https://www.pathe.ch/fr/films-evenements/paper-tiger-54609
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Pilotes des glaciers
+DTSTART:20270120T040000Z
+DTEND:20270120T040000Z
+UID:pilotes-des-glaciers-57062@pathe.ch
+DESCRIPTION:None
+URL:https://www.pathe.ch/fr/films-evenements/pilotes-des-glaciers-57062
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Porco Rosso
 DTSTART:20260806T040000Z
 DTEND:20260806T040000Z
@@ -2158,6 +2205,36 @@ DESCRIPTION:Dans les années 1930 en Italie\, un pilote vétéran de la Pr
  emière Guerre mondiale est condamné à ressembler à un cochon anthropom
  orphe.
 URL:https://www.pathe.ch/fr/films-evenements/porco-rosso-54364
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pourquoi pas nous ?
+DTSTART:20270317T040000Z
+DTEND:20270317T040000Z
+UID:pourquoi-pas-nous-57064@pathe.ch
+DESCRIPTION:None
+URL:https://www.pathe.ch/fr/films-evenements/pourquoi-pas-nous-57064
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pulp Fiction
+DTSTART:20260526T040000Z
+DTEND:20260526T040000Z
+UID:pulp-fiction-50424@pathe.ch
+DESCRIPTION:L'odyssée sanglante et burlesque de petits malfrats dans la j
+ ungle de Hollywood à travers trois histoires qui s'entremêlent.
+URL:https://www.pathe.ch/fr/films-evenements/pulp-fiction-50424
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ray Gunn
+DTSTART:20261202T040000Z
+DTEND:20261202T040000Z
+UID:ray-gunn-57096@pathe.ch
+DESCRIPTION:Ray Gunn est un film d'animation américain de Brad Bird. Dans
+  la ville gigantesque de Metropia\, un futur alternatif vu depuis 1939\, l
+ e détective privé Raymond Gunn (Sam Rockwell) est entraîné dans une af
+ faire impliquant des extraterrestres\, un meurtre et la star multimédia V
+ enus Nova (Scarlett Johansson). Humains et extraterrestres y cohabitent\; 
+ des machines assurent une grande part de l'enquête.<br/><br/><br/>
+URL:https://www.pathe.ch/fr/films-evenements/ray-gunn-57096
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rehearsals for A Revolution
@@ -2246,6 +2323,15 @@ DESCRIPTION:Après le décès de son mari\, Şerife Tavşan entend vivre l
 URL:https://www.pathe.ch/fr/films-evenements/serife-tavsan-55516
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Shaun le mouton\, la ferme en folie
+DTSTART:20270203T040000Z
+DTEND:20270203T040000Z
+UID:shaun-le-mouton-la-ferme-en-folie-57063@pathe.ch
+DESCRIPTION:None
+URL:https://www.pathe.ch/fr/films-evenements/shaun-le-mouton-la-ferme-en-f
+ olie-57063
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sheep in the box
 DTSTART:20261202T040000Z
 DTEND:20261202T040000Z
@@ -2268,6 +2354,18 @@ DTEND:20270318T040000Z
 UID:sonic-the-hedgehog-4-57038@pathe.ch
 DESCRIPTION:None
 URL:https://www.pathe.ch/fr/films-evenements/sonic-the-hedgehog-4-57038
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spirited Away
+DTSTART:20260728T040000Z
+DTEND:20260728T040000Z
+UID:spirited-away-47316@pathe.ch
+DESCRIPTION:Chihiro\, dix ans\, doit déménager. En chemin vers la nouvel
+ le maison\, la famille se perd et se retrouve dans un vieux parc à thème
+ . Chihiro prend peur. Cependant\, ses parents refusent de partir et se ret
+ rouvent transformés en porcs. La fillette va devoir se rendre au Pays des
+  Esprits pour leur porter secours.
+URL:https://www.pathe.ch/fr/films-evenements/spirited-away-47316
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Star Wars (1977)
@@ -2310,9 +2408,20 @@ DESCRIPTION:Plot unknown
 URL:https://www.pathe.ch/fr/films-evenements/tender-loving-care-56318
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Tenku No Shiro Rapyuta (Castle in the Sky)
+DTSTART:20261001T040000Z
+DTEND:20261001T040000Z
+UID:tenku-no-shiro-rapyuta-castle-in-the-sky-51926@pathe.ch
+DESCRIPTION:Un jeune garçon et une fillette au cristal magique doivent se
+  battre contre des pirates et des agents étrangers en quête d'un légend
+ aire château volant.
+URL:https://www.pathe.ch/fr/films-evenements/tenku-no-shiro-rapyuta-castle
+ -in-the-sky-51926
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Comeback King
-DTSTART:20270203T040000Z
-DTEND:20270203T040000Z
+DTSTART:20270210T040000Z
+DTEND:20270210T040000Z
 UID:the-comeback-king-40742@pathe.ch
 DESCRIPTION:A country western star experiences a dramatic downfall and mus
  t navigate their career in free fall.
@@ -2378,19 +2487,6 @@ DTEND:20270317T040000Z
 UID:the-nightingale-36604@pathe.ch
 DESCRIPTION:None
 URL:https://www.pathe.ch/fr/films-evenements/the-nightingale-36604
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Only Living Pickpocket in New York
-DTSTART:20261118T040000Z
-DTEND:20261118T040000Z
-UID:the-only-living-pickpocket-in-new-york-56180@pathe.ch
-DESCRIPTION:Harry est le dernier pickpocket de New York. Les temps sont du
- rs\, mais un jour la chance tourne : il dérobe une mystérieuse clef USB 
- qu’il revend à prix d’or. Mais ce précieux butin appartient à une o
- rganisation criminelle impitoyable prête à tout pour le récupérer. Har
- ry n’a que quelques heures pour retrouver la clef\, et la restituer.
-URL:https://www.pathe.ch/fr/films-evenements/the-only-living-pickpocket-in
- -new-york-56180
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Prestige
@@ -2564,6 +2660,24 @@ URL:https://www.pathe.ch/fr/films-evenements/untitled-wb-nl-event-film-400
  55
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Untitled WBPA/LOCKSMITH Animation Film
+DTSTART:20270324T040000Z
+DTEND:20270324T040000Z
+UID:untitled-wbpa-locksmith-animation-film-40056@pathe.ch
+DESCRIPTION:None
+URL:https://www.pathe.ch/fr/films-evenements/untitled-wbpa-locksmith-anima
+ tion-film-40056
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Un weekend artificiale
+DTSTART:20261126T040000Z
+DTEND:20261126T040000Z
+UID:un-weekend-artificiale-57084@pathe.ch
+DESCRIPTION:Peut-on apprendre à l'intelligence artificielle à être huma
+ ine ?
+URL:https://www.pathe.ch/fr/films-evenements/un-weekend-artificiale-57084
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Vaterland
 DTSTART:20261202T040000Z
 DTEND:20261202T040000Z
@@ -2608,6 +2722,14 @@ DESCRIPTION:Plot unknown
 URL:https://www.pathe.ch/fr/films-evenements/viqueens-55121
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Virages
+DTSTART:20270203T040000Z
+DTEND:20270203T040000Z
+UID:virages-57083@pathe.ch
+DESCRIPTION:None
+URL:https://www.pathe.ch/fr/films-evenements/virages-57083
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Viva
 DTSTART:20270113T040000Z
 DTEND:20270113T040000Z
@@ -2621,10 +2743,15 @@ URL:https://www.pathe.ch/fr/films-evenements/viva-55433
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:We Are All Strangers
-DTSTART:20261230T040000Z
-DTEND:20261230T040000Z
+DTSTART:20261223T040000Z
+DTEND:20261223T040000Z
 UID:we-are-all-strangers-56761@pathe.ch
-DESCRIPTION:Plot unknown
+DESCRIPTION:À Singapour\, un père et son fils voient leur quotidien boul
+ eversé lorsque leurs deux amoureuses s’installent dans leur petit appar
+ tement d’un quartier populaire. Cuisinier à son compte\, le premier s
+ ’échine à subvenir à leurs besoins\, tandis que le second\, encore da
+ ns l’insouciance de la jeunesse\, peine à trouver du travail. Heureusem
+ ent\, il y a l’amour…<br/><br/>
 URL:https://www.pathe.ch/fr/films-evenements/we-are-all-strangers-56761
 END:VEVENT
 BEGIN:VEVENT
