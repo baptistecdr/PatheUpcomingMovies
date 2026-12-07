@@ -112,17 +112,6 @@ DESCRIPTION:Stan\, trentenaire d’origine modeste\, rencontre pour la pre
 URL:https://www.pathe.fr/fr/films-evenements/camembert-51627
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Paper Tiger
-DTSTART:20261125T040000Z
-DTEND:20261125T040000Z
-UID:paper-tiger-52929@pathe.fr
-DESCRIPTION:New York\, Queens\, 1986. Deux frères que tout oppose s’uni
- ssent pour une affaire douteuse liée à la mafia russe. Mais ce qui devai
- t être une opportunité devient un cauchemar\, mettant en péril leur fam
- ille\, leur intégrité\, et leur lien fraternel.
-URL:https://www.pathe.fr/fr/films-evenements/paper-tiger-52929
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Violent Night 2
 DTSTART:20261202T040000Z
 DTEND:20261202T040000Z
@@ -138,6 +127,17 @@ DESCRIPTION:Si vous êtes sages\, vous aurez des cadeaux du Père Noël.<b
  ésoudre à appeler celle qu’on n’appelle qu’en ultime recours et qu
  e personne ne veut avoir à affronter : la Mère Noël.
 URL:https://www.pathe.fr/fr/films-evenements/violent-night-2-48744
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Paper Tiger
+DTSTART:20261125T040000Z
+DTEND:20261125T040000Z
+UID:paper-tiger-52929@pathe.fr
+DESCRIPTION:New York\, Queens\, 1986. Deux frères que tout oppose s’uni
+ ssent pour une affaire douteuse liée à la mafia russe. Mais ce qui devai
+ t être une opportunité devient un cauchemar\, mettant en péril leur fam
+ ille\, leur intégrité\, et leur lien fraternel.
+URL:https://www.pathe.fr/fr/films-evenements/paper-tiger-52929
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Scrooge
@@ -190,21 +190,6 @@ DESCRIPTION:Violoncelliste de talent\, Alex Serian revient à Los Angeles
 URL:https://www.pathe.fr/fr/films-evenements/behemoth-55436
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Karma
-DTSTART:20261021T040000Z
-DTEND:20261021T040000Z
-UID:karma-49700@pathe.fr
-DESCRIPTION:Dans un village au nord de l’Espagne\, Jeanne tente de recon
- struire sa vie avec Daniel\, qui ne connaît rien de son passé trouble. U
- n jour\, Mateo\, le filleul de Jeanne âgé de six ans\, disparaît mysté
- rieusement… Afin d’échapper à la police qui la soupçonne rapidement
- \, Jeanne se réfugie en France dans la communauté où elle est née et q
- u’elle a fuie quelques années auparavant. Daniel ne croit pas à la cul
- pabilité de la femme qu’il aime et va tout faire pour la retrouver avan
- t la police.
-URL:https://www.pathe.fr/fr/films-evenements/karma-49700
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Demain je tombe amoureux
 DTSTART:20261125T040000Z
 DTEND:20261125T040000Z
@@ -217,20 +202,6 @@ DESCRIPTION:Le jour de son départ à la retraite Émile professeur de let
  préceptes. Trois rencontres vont alors l’aider à se réinventer.
 URL:https://www.pathe.fr/fr/films-evenements/demain-je-tombe-amoureux-5204
  3
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Un bon petit soldat
-DTSTART:20261125T040000Z
-DTEND:20261125T040000Z
-UID:un-bon-petit-soldat-52343@pathe.fr
-DESCRIPTION:Nouvellement embauchée dans le département des Ressources Hu
- maines d'une grande compagnie d'assurances\, Carla Moretti doit travailler
-  à réconcilier le bien-être des salariés avec les objectifs de perform
- ance de l'entreprise. Jusqu'à ce qu'elle découvre un cas de management t
- oxique dans un des services dont elle a la responsabilité. Entre compromi
- s et compromissions\, la ligne de crête sur laquelle elle évolue devient
-  de plus en plus étroite.
-URL:https://www.pathe.fr/fr/films-evenements/un-bon-petit-soldat-52343
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Billie\, à la croisée des mondes
@@ -248,6 +219,35 @@ DESCRIPTION:Adolescente impulsive et anticonformiste\, Billie est tout le
  ères…
 URL:https://www.pathe.fr/fr/films-evenements/billie-a-la-croisee-des-monde
  s-49511
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Karma
+DTSTART:20261021T040000Z
+DTEND:20261021T040000Z
+UID:karma-49700@pathe.fr
+DESCRIPTION:Dans un village au nord de l’Espagne\, Jeanne tente de recon
+ struire sa vie avec Daniel\, qui ne connaît rien de son passé trouble. U
+ n jour\, Mateo\, le filleul de Jeanne âgé de six ans\, disparaît mysté
+ rieusement… Afin d’échapper à la police qui la soupçonne rapidement
+ \, Jeanne se réfugie en France dans la communauté où elle est née et q
+ u’elle a fuie quelques années auparavant. Daniel ne croit pas à la cul
+ pabilité de la femme qu’il aime et va tout faire pour la retrouver avan
+ t la police.
+URL:https://www.pathe.fr/fr/films-evenements/karma-49700
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Un bon petit soldat
+DTSTART:20261125T040000Z
+DTEND:20261125T040000Z
+UID:un-bon-petit-soldat-52343@pathe.fr
+DESCRIPTION:Nouvellement embauchée dans le département des Ressources Hu
+ maines d'une grande compagnie d'assurances\, Carla Moretti doit travailler
+  à réconcilier le bien-être des salariés avec les objectifs de perform
+ ance de l'entreprise. Jusqu'à ce qu'elle découvre un cas de management t
+ oxique dans un des services dont elle a la responsabilité. Entre compromi
+ s et compromissions\, la ligne de crête sur laquelle elle évolue devient
+  de plus en plus étroite.
+URL:https://www.pathe.fr/fr/films-evenements/un-bon-petit-soldat-52343
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Moulin
@@ -276,6 +276,34 @@ DESCRIPTION:Le réalisateur du film « À BICYCLETTE ! »\, Mathias Mlekuz
  rcours initiatique tendre et humoristique qui révélera à chacun les sen
  timents profonds qui les unissent.
 URL:https://www.pathe.fr/fr/films-evenements/mon-fils-president-52450
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La Nuit du Trail
+DTSTART:20261207T040000Z
+DTEND:20261207T040000Z
+UID:la-nuit-du-trail-56813@pathe.fr
+DESCRIPTION:La Nuit du Trail\, c’est l’événement qui rassemble les
+  passionnés de sport et de trail\, au cinéma\, autour des plus beaux d
+ ocumentaires de trail du moment.<br/><br/>4 films en avant-première. <br/
+ ><br/>À travers les yeux d’athlètes tels que Mathieu Blanchard\, de Be
+ n Dhiman\, ou d’athlètes amateurs\, découvre 4 histoires de sport et d
+ ’aventure hors du temps.<br/><br/>Une expérience unique\, qui rassemble
+ . Partagez une soirée riche en émotions avec vos proches et voyagez aux 
+ quatre coins du monde pour découvrir des histoires de sport extraordinair
+ es.
+URL:https://www.pathe.fr/fr/films-evenements/la-nuit-du-trail-56813
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La Gradiva
+DTSTART:20261021T040000Z
+DTEND:20261021T040000Z
+UID:la-gradiva-52747@pathe.fr
+DESCRIPTION:Un groupe de lycéens français part en voyage scolaire à Nap
+ les pour découvrir les ruines de Pompéi et ses corps pétrifiés par le 
+ Vésuve. C’est là que le vertige les saisit brutalement. L’un après 
+ l’autre\, ils se laissent submerger par le désir et la colère jusqu’
+ à s’y abandonner complètement.
+URL:https://www.pathe.fr/fr/films-evenements/la-gradiva-52747
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Un peu avant minuit
@@ -338,28 +366,6 @@ URL:https://www.pathe.fr/fr/films-evenements/ma-mini-seance-le-merveilleux
  -hiver-de-tom-le-chat-56039
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:L'Odyssée
-DTSTART:20260715T040000Z
-DTEND:20260715T040000Z
-UID:l-odyssee-43836@pathe.fr
-DESCRIPTION:L’Odyssée est une épopée mythique tournée à travers le 
- monde qui suit le retour d'Ulysse vers Ithaque. Pour la première fois\, l
- a saga fondatrice d'Homère est portée sur les écrans de manière specta
- culaire avec la toute dernière technologie IMAX.
-URL:https://www.pathe.fr/fr/films-evenements/l-odyssee-43836
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Malfaisante
-DTSTART:20261014T040000Z
-DTEND:20261014T040000Z
-UID:malfaisante-49786@pathe.fr
-DESCRIPTION:MALFAISANTE nous entraine dans l’univers de la très jeune B
- ela\, dont le quotidien se détériore de jour en jour en raison de la rel
- ation qu’elle entretient\, au cœur de sa propre maison\, avec une entit
- é malveillante qui ressemble étrangement à sa propre mère.
-URL:https://www.pathe.fr/fr/films-evenements/malfaisante-49786
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Club Kid
 DTSTART:20261104T040000Z
 DTEND:20261104T040000Z
@@ -375,6 +381,31 @@ DESCRIPTION:Peter (Jordan Firstman)\, organisateur de soirées branchées
 URL:https://www.pathe.fr/fr/films-evenements/club-kid-52965
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Malfaisante
+DTSTART:20261014T040000Z
+DTEND:20261014T040000Z
+UID:malfaisante-49786@pathe.fr
+DESCRIPTION:MALFAISANTE nous entraine dans l’univers de la très jeune B
+ ela\, dont le quotidien se détériore de jour en jour en raison de la rel
+ ation qu’elle entretient\, au cœur de sa propre maison\, avec une entit
+ é malveillante qui ressemble étrangement à sa propre mère.
+URL:https://www.pathe.fr/fr/films-evenements/malfaisante-49786
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wild Horse Nine
+DTSTART:20261104T040000Z
+DTEND:20261104T040000Z
+UID:wild-horse-nine-51875@pathe.fr
+DESCRIPTION:Peu avant le coup d'État chilien de 1973\, deux agents de la 
+ CIA\, Chris et Lee\, sont envoyés de Santiago vers l'île de Pâques par 
+ leur supérieur\, MJ. Au milieu des statues emblématiques de l'île\, tan
+ dis que ces partenaires de longue date sont confrontés à leur sombre pas
+ sé et aux complots en cours\, Chris noue une relation avec deux étudiant
+ es rebelles qui menace de faire basculer dans le chaos leur séjour dans c
+ e paradis isolé…
+URL:https://www.pathe.fr/fr/films-evenements/wild-horse-nine-51875
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Comment braquer une banque
 DTSTART:20261111T040000Z
 DTEND:20261111T040000Z
@@ -388,16 +419,15 @@ URL:https://www.pathe.fr/fr/films-evenements/comment-braquer-une-banque-51
  672
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:La Gradiva
-DTSTART:20261021T040000Z
-DTEND:20261021T040000Z
-UID:la-gradiva-52747@pathe.fr
-DESCRIPTION:Un groupe de lycéens français part en voyage scolaire à Nap
- les pour découvrir les ruines de Pompéi et ses corps pétrifiés par le 
- Vésuve. C’est là que le vertige les saisit brutalement. L’un après 
- l’autre\, ils se laissent submerger par le désir et la colère jusqu’
- à s’y abandonner complètement.
-URL:https://www.pathe.fr/fr/films-evenements/la-gradiva-52747
+SUMMARY:L'Odyssée
+DTSTART:20260715T040000Z
+DTEND:20260715T040000Z
+UID:l-odyssee-43836@pathe.fr
+DESCRIPTION:L’Odyssée est une épopée mythique tournée à travers le 
+ monde qui suit le retour d'Ulysse vers Ithaque. Pour la première fois\, l
+ a saga fondatrice d'Homère est portée sur les écrans de manière specta
+ culaire avec la toute dernière technologie IMAX.
+URL:https://www.pathe.fr/fr/films-evenements/l-odyssee-43836
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Clayface
@@ -414,18 +444,18 @@ DESCRIPTION:L'ascension fulgurante de Matt Hagen\, de gamin des rues de Go
 URL:https://www.pathe.fr/fr/films-evenements/clayface-43763
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wild Horse Nine
-DTSTART:20261104T040000Z
-DTEND:20261104T040000Z
-UID:wild-horse-nine-51875@pathe.fr
-DESCRIPTION:Peu avant le coup d'État chilien de 1973\, deux agents de la 
- CIA\, Chris et Lee\, sont envoyés de Santiago vers l'île de Pâques par 
- leur supérieur\, MJ. Au milieu des statues emblématiques de l'île\, tan
- dis que ces partenaires de longue date sont confrontés à leur sombre pas
- sé et aux complots en cours\, Chris noue une relation avec deux étudiant
- es rebelles qui menace de faire basculer dans le chaos leur séjour dans c
- e paradis isolé…
-URL:https://www.pathe.fr/fr/films-evenements/wild-horse-nine-51875
+SUMMARY:Puella Magi Madoka Magica\, le film - La nuit de Walpurgis : Ressu
+ scitée
+DTSTART:20261207T040000Z
+DTEND:20261207T040000Z
+UID:puella-magi-madoka-magica-le-film-la-nuit-de-walpurgis-ressuscitee-560
+ 59@pathe.fr
+DESCRIPTION:Devil Homura a réécrit la réalité\, redonnant ainsi à Mad
+ oka et ses amies une vie normale. Mais une série d'anomalies commence à 
+ perturber leur nouveau monde. Deux filles magiques apparaissent et la sorc
+ ière Walpurgisnacht fait son retour.
+URL:https://www.pathe.fr/fr/films-evenements/puella-magi-madoka-magica-le-
+ film-la-nuit-de-walpurgis-ressuscitee-56059
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L'affaire Marie-Claire
@@ -452,16 +482,6 @@ DESCRIPTION:Japon après la Seconde Guerre mondiale\, Shikishima Koichi\,
  ît des années plus tard\, un groupe de soldats et de vétérans doit s'u
  nir pour vaincre le monstre avant qu'il ne puisse détruire le Japon.
 URL:https://www.pathe.fr/fr/films-evenements/godzilla-minus-zero-54837
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Infirmary
-DTSTART:20261111T040000Z
-DTEND:20261111T040000Z
-UID:infirmary-54921@pathe.fr
-DESCRIPTION:Un gardien a disparu lors de sa première nuit dans un ancien 
- hôpital psychiatrique en 2023. Les images de sa caméra montrent des inci
- dents inexplicables qui continuent de déconcerter les enquêteurs.
-URL:https://www.pathe.fr/fr/films-evenements/infirmary-54921
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les Misérables
@@ -495,34 +515,6 @@ DESCRIPTION:À 27 ans\, Nicolas n’a presque aucun souvenir de son enfanc
 URL:https://www.pathe.fr/fr/films-evenements/papa-ou-t-es-55275
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Congo Boy
-DTSTART:20261125T040000Z
-DTEND:20261125T040000Z
-UID:congo-boy-52914@pathe.fr
-DESCRIPTION:Bangui. Robert a 17 ans et rêve de faire carrière dans la mu
- sique. Mais il n’est pas un Centrafricain comme les autres. Il est un r
- éfugié congolais. Lorsque ses parents sont arrêtés\, il doit s’occup
- er seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petit
- s boulots et révisions du bac\, tout en évitant les milices qui font ré
- gner la terreur dans la ville. Un jour\, il apprend qu’un concours music
- al est organisé. Gagner devient son seul espoir.
-URL:https://www.pathe.fr/fr/films-evenements/congo-boy-52914
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hope
-DTSTART:20261028T040000Z
-DTEND:20261028T040000Z
-UID:hope-54604@pathe.fr
-DESCRIPTION:Les renforts sont partis maîtriser des feux de forêt et tout
- es les communications sont coupées. Au poste de police de Hope\, Bum-seok
-  et Sung-ae se démènent pour défendre leur village à la population vie
- illissante. Pendant ce temps\, Sung-ki et ses amis partent à la poursuite
-  de la bête dans la montagne mais se retrouvent eux-mêmes pris pour cibl
- e. Le malheur émane de l’ignorance. Après des avis divergents\, il se 
- transforme en une catastrophe qui touche l’univers entier.
-URL:https://www.pathe.fr/fr/films-evenements/hope-54604
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Les braves (Coward)
 DTSTART:20261118T040000Z
 DTEND:20261118T040000Z
@@ -534,6 +526,16 @@ DESCRIPTION:1916. Première guerre mondiale. Front belge. Pierre vient de
   combats font rage\, chacun tente d’échapper à la brutalité de la gue
  rre\, ne serait-ce qu'un instant.
 URL:https://www.pathe.fr/fr/films-evenements/les-braves-coward-52927
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Infirmary
+DTSTART:20261111T040000Z
+DTEND:20261111T040000Z
+UID:infirmary-54921@pathe.fr
+DESCRIPTION:Un gardien a disparu lors de sa première nuit dans un ancien 
+ hôpital psychiatrique en 2023. Les images de sa caméra montrent des inci
+ dents inexplicables qui continuent de déconcerter les enquêteurs.
+URL:https://www.pathe.fr/fr/films-evenements/infirmary-54921
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Malika
@@ -548,30 +550,18 @@ DESCRIPTION:L’incroyable histoire vraie de Malika Bellaribi\, la « diva
 URL:https://www.pathe.fr/fr/films-evenements/malika-54513
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tombé du ciel
-DTSTART:20260812T040000Z
-DTEND:20260812T040000Z
-UID:tombe-du-ciel-51288@pathe.fr
-DESCRIPTION:Ilyès mène une vie joyeuse dans la banlieue de Roubaix. Seul
-  problème : le bac. Après avoir échoué deux fois\, c’est sa dernièr
- e chance de l’avoir et de rendre enfin fier ses parents. Mais un incendi
- e survient pendant le bac blanc\, et on l’accuse d’en être à l’ori
- gine… Exclu de son lycée\, il doit quitter son quartier et aller dans l
- e seul établissement qui l’accepte : le pensionnat catholique de Saint-
- Albert-le-Grand\, en Bourgogne. Entre choc des cultures et quête de réde
- mption\, Ilyès va devoir surmonter ses préjugés… Et ceux des autres.
-URL:https://www.pathe.fr/fr/films-evenements/tombe-du-ciel-51288
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Kraken
-DTSTART:20260930T040000Z
-DTEND:20260930T040000Z
-UID:kraken-50712@pathe.fr
-DESCRIPTION:Dans une cité\, une tour abandonnée alimente les rumeurs. Al
- ors que des disparitions étranges s’enchaînent\, 5 jeunes n’ont plus
-  le choix : y entrer à nouveau. Pris dans un piège mortel\, ils vont bie
- ntôt comprendre que s’échapper leur sera impossible…
-URL:https://www.pathe.fr/fr/films-evenements/kraken-50712
+SUMMARY:Congo Boy
+DTSTART:20261125T040000Z
+DTEND:20261125T040000Z
+UID:congo-boy-52914@pathe.fr
+DESCRIPTION:Bangui. Robert a 17 ans et rêve de faire carrière dans la mu
+ sique. Mais il n’est pas un Centrafricain comme les autres. Il est un r
+ éfugié congolais. Lorsque ses parents sont arrêtés\, il doit s’occup
+ er seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petit
+ s boulots et révisions du bac\, tout en évitant les milices qui font ré
+ gner la terreur dans la ville. Un jour\, il apprend qu’un concours music
+ al est organisé. Gagner devient son seul espoir.
+URL:https://www.pathe.fr/fr/films-evenements/congo-boy-52914
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:15/18
@@ -590,6 +580,70 @@ DESCRIPTION:Lucia\, 17 ans\, est amenée par la police dans une unité de
 URL:https://www.pathe.fr/fr/films-evenements/15-18-52123
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Tombé du ciel
+DTSTART:20260812T040000Z
+DTEND:20260812T040000Z
+UID:tombe-du-ciel-51288@pathe.fr
+DESCRIPTION:Ilyès mène une vie joyeuse dans la banlieue de Roubaix. Seul
+  problème : le bac. Après avoir échoué deux fois\, c’est sa dernièr
+ e chance de l’avoir et de rendre enfin fier ses parents. Mais un incendi
+ e survient pendant le bac blanc\, et on l’accuse d’en être à l’ori
+ gine… Exclu de son lycée\, il doit quitter son quartier et aller dans l
+ e seul établissement qui l’accepte : le pensionnat catholique de Saint-
+ Albert-le-Grand\, en Bourgogne. Entre choc des cultures et quête de réde
+ mption\, Ilyès va devoir surmonter ses préjugés… Et ceux des autres.
+URL:https://www.pathe.fr/fr/films-evenements/tombe-du-ciel-51288
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hope
+DTSTART:20261028T040000Z
+DTEND:20261028T040000Z
+UID:hope-54604@pathe.fr
+DESCRIPTION:Les renforts sont partis maîtriser des feux de forêt et tout
+ es les communications sont coupées. Au poste de police de Hope\, Bum-seok
+  et Sung-ae se démènent pour défendre leur village à la population vie
+ illissante. Pendant ce temps\, Sung-ki et ses amis partent à la poursuite
+  de la bête dans la montagne mais se retrouvent eux-mêmes pris pour cibl
+ e. Le malheur émane de l’ignorance. Après des avis divergents\, il se 
+ transforme en une catastrophe qui touche l’univers entier.
+URL:https://www.pathe.fr/fr/films-evenements/hope-54604
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kraken
+DTSTART:20260930T040000Z
+DTEND:20260930T040000Z
+UID:kraken-50712@pathe.fr
+DESCRIPTION:Dans une cité\, une tour abandonnée alimente les rumeurs. Al
+ ors que des disparitions étranges s’enchaînent\, 5 jeunes n’ont plus
+  le choix : y entrer à nouveau. Pris dans un piège mortel\, ils vont bie
+ ntôt comprendre que s’échapper leur sera impossible…
+URL:https://www.pathe.fr/fr/films-evenements/kraken-50712
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:L'âge d'or
+DTSTART:20261111T040000Z
+DTEND:20261111T040000Z
+UID:l-age-d-or-52858@pathe.fr
+DESCRIPTION:La vie hors-norme de Jeanne Lavaur n’appartient qu’à elle
+ -même. Elle traverse le XXème siècle et défie son destin\, depuis son 
+ enfance dans la boucherie de ses parents jusqu’à son rêve de devenir c
+ omtesse. D’une guerre à l’autre\, du Paris des années folles au Bré
+ sil\, son chemin croise l’Histoire et embrasse le monde\, aux côtés de
+  Guillaume de Barante et de l’intrépide Céleste.
+URL:https://www.pathe.fr/fr/films-evenements/l-age-d-or-52858
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Maatrubhumi (Version Hindi)
+DTSTART:20261204T040000Z
+DTEND:20261204T040000Z
+UID:maatrubhumi-version-hindi-57143@pathe.fr
+DESCRIPTION:Vallée de Galwan\, 15 juin 2020. Face à 1 200 soldats chinoi
+ s\, 200 soldats indiens refusent de reculer. L'histoire vraie d'un affront
+ ement héroïque au cœur de l'Himalaya.
+URL:https://www.pathe.fr/fr/films-evenements/maatrubhumi-version-hindi-571
+ 43
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ramayana : L'avènement d'une légende (Version Hindi)
 DTSTART:20261104T040000Z
 DTEND:20261104T040000Z
@@ -604,6 +658,25 @@ DESCRIPTION:Dans l’Inde antique\, le destin du jeune prince Rama bascule
  ps.
 URL:https://www.pathe.fr/fr/films-evenements/ramayana-l-avenement-d-une-le
  gende-version-hindi-56051
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La Bataille de Gaulle - Partie 2 : J’écris ton nom
+DTSTART:20260626T040000Z
+DTEND:20260626T040000Z
+UID:la-bataille-de-gaulle-partie-2-j-ecris-ton-nom-50855@pathe.fr
+DESCRIPTION:Juin 1940. La France s'effondre et signe l’armistice. Au mil
+ ieu du chaos\, un homme refuse de céder. Seul contre tous\, ce général 
+ inconnu s'échappe vers Londres pour sauver ce qu'il reste d'un rêve : la
+  liberté.<br/><br/>Sans armée\, sans appui\, sans espoir. Mais avec une 
+ folle conviction : la France\, sa France\, n'a pas déposé les armes. Il 
+ tente un ultime pari : convaincre le monde que la bataille de France n'est
+  ni terminée\, ni perdue.<br/><br/>La réalité est têtue\, et lui donne
+  tort. Mais peu à peu se lèvent autour de lui en Angleterre\, en France 
+ et en Afrique des résistants de l'ombre\, des lycéens révoltés\, des s
+ oldats déterminés. Leur foi\, leur audace\, leur rage de liberté défie
+ nt l'Histoire qui semblait pourtant écrite d’avance.
+URL:https://www.pathe.fr/fr/films-evenements/la-bataille-de-gaulle-partie-
+ 2-j-ecris-ton-nom-50855
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le sabre des gardiens
@@ -622,22 +695,6 @@ DESCRIPTION:Fin de la dynastie Sui\, vers l’an 600\, en Chine. Dao Ma\,
 URL:https://www.pathe.fr/fr/films-evenements/le-sabre-des-gardiens-55155
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ramayana : L'avènement d'une légende (Tamoule)
-DTSTART:20261106T040000Z
-DTEND:20261106T040000Z
-UID:ramayana-l-avenement-d-une-legende-tamoule-57043@pathe.fr
-DESCRIPTION:Dans l’Inde antique\, le destin du jeune prince Rama bascule
-  lorsqu’il est contraint à l’exil\, peu après son mariage avec la pr
- incesse Sita. Arrachés à leur royaume\, les deux époux entament un pér
- iple légendaire qui les conduira à affronter les épreuves du destin et 
- la menace du redoutable Ravana\, puissant roi des démons. Marquée par l
- ’amour\, le devoir\, la trahison et les rivalités divines\, leur histoi
- re donnera naissance à l’une des plus grandes épopées de tous les tem
- ps.
-URL:https://www.pathe.fr/fr/films-evenements/ramayana-l-avenement-d-une-le
- gende-tamoule-57043
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mochy
 DTSTART:20261014T040000Z
 DTEND:20261014T040000Z
@@ -650,19 +707,6 @@ DESCRIPTION:Mochy est un jeune chien au grand cœur… mais il n’a pas u
 URL:https://www.pathe.fr/fr/films-evenements/mochy-51289
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Gabin
-DTSTART:20261118T040000Z
-DTEND:20261118T040000Z
-UID:gabin-52435@pathe.fr
-DESCRIPTION:Dans le nord de la France\, Gabin\, le petit dernier de la fam
- ille Jourdel\, est destiné à reprendre la boucherie de son père. Tirail
- lé entre loyauté familiale et envies d’échappées\, il a d’autres r
- êves : dresser une vache de concours\, devenir éleveur canin\, sauver la
-  ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeu
- ne garçon\, de ses 8 à ses 18 ans.
-URL:https://www.pathe.fr/fr/films-evenements/gabin-52435
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Primetime
 DTSTART:20260923T040000Z
 DTEND:20260923T040000Z
@@ -670,19 +714,6 @@ UID:primetime-54936@pathe.fr
 DESCRIPTION:En 2006\, Chris Hansen\, le présentateur de l'émission To Ca
  tch a Predator\, entreprend de marquer l’histoire de la télévision.
 URL:https://www.pathe.fr/fr/films-evenements/primetime-54936
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:L'âge d'or
-DTSTART:20261111T040000Z
-DTEND:20261111T040000Z
-UID:l-age-d-or-52858@pathe.fr
-DESCRIPTION:La vie hors-norme de Jeanne Lavaur n’appartient qu’à elle
- -même. Elle traverse le XXème siècle et défie son destin\, depuis son 
- enfance dans la boucherie de ses parents jusqu’à son rêve de devenir c
- omtesse. D’une guerre à l’autre\, du Paris des années folles au Bré
- sil\, son chemin croise l’Histoire et embrasse le monde\, aux côtés de
-  Guillaume de Barante et de l’intrépide Céleste.
-URL:https://www.pathe.fr/fr/films-evenements/l-age-d-or-52858
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Du fioul dans les artères
@@ -697,55 +728,41 @@ URL:https://www.pathe.fr/fr/films-evenements/du-fioul-dans-les-arteres-527
  60
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Deep Sky
-DTSTART:20250820T040000Z
-DTEND:20250820T040000Z
-UID:deep-sky-49114@pathe.fr
-DESCRIPTION:Découvrez l'aventure fascinante du télescope spatial James W
- ebb et la remarquable coopération internationale qui a rendu cet observat
- oire spatial possible. Revivez son lancement spectaculaire à bord de la f
- usée Ariane 5 et embarquez pour un voyage à travers le cosmos et le temp
- s.
-URL:https://www.pathe.fr/fr/films-evenements/deep-sky-49114
+SUMMARY:OM Chapter1 : Udhiram - The Blood Wood (Tamoule)
+DTSTART:20261120T040000Z
+DTEND:20261120T040000Z
+UID:om-chapter1-udhiram-the-blood-wood-tamoule-57011@pathe.fr
+DESCRIPTION:Inspiré de faits réels\, ce thriller haletant suit le combat
+  d’un homme prêt à tout pour sauver 20 bûcherons tamouls injustement 
+ arrêtés en Inde. Face à un système impitoyable\, il risque sa vie pour
+  faire éclater la vérité.
+URL:https://www.pathe.fr/fr/films-evenements/om-chapter1-udhiram-the-blood
+ -wood-tamoule-57011
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:L'Odyssée : Projection IMAX 70mm
-DTSTART:20260715T040000Z
-DTEND:20260715T040000Z
-UID:l-odyssee-projection-imax-70mm-54413@pathe.fr
-DESCRIPTION:L’Odyssée est une épopée mythique tournée à travers le 
- monde qui suit le retour d'Ulysse vers Ithaque. Pour la première fois\, l
- a saga fondatrice d'Homère est portée sur les écrans de manière specta
- culaire avec la toute dernière technologie IMAX.
-URL:https://www.pathe.fr/fr/films-evenements/l-odyssee-projection-imax-70m
- m-54413
+SUMMARY:Train (Version Tamoule)
+DTSTART:20261204T040000Z
+DTEND:20261204T040000Z
+UID:train-version-tamoule-57152@pathe.fr
+DESCRIPTION:À bord d’un train en mouvement\, un voyage ordinaire bascul
+ e dans le chaos lorsque des hommes armés prennent des passagers en otage.
+  Un homme se retrouve au cœur de la situation et tente de sauver les pers
+ onnes retenues\, tandis que les motivations des différents protagonistes 
+ et les dangers qui se cachent dans les wagons se dévoilent. Un thriller d
+ ’action sous haute tension\, où chaque instant compte.
+URL:https://www.pathe.fr/fr/films-evenements/train-version-tamoule-57152
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Merci d'être venu
-DTSTART:20261125T040000Z
-DTEND:20261125T040000Z
-UID:merci-d-etre-venu-52926@pathe.fr
-DESCRIPTION:Dernier épisode du journal filmé d'Alain Cavalier.
-URL:https://www.pathe.fr/fr/films-evenements/merci-d-etre-venu-52926
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Volcans : plongez au cœur du cratère
-DTSTART:20261007T040000Z
-DTEND:20261007T040000Z
-UID:volcans-plongez-au-coeur-du-cratere-54789@pathe.fr
-DESCRIPTION:Des cratères fumants d'Hawaï aux entrailles incandescentes d
- u volcan Marum au Vanuatu\, Volcans vous emmène là où presque personne 
- n'ose aller : au bord des plus grands volcans en activité de la planète.
-  Aux côtés de Carsten Peter\, photographe et explorateur\, vous descende
- z en rappel le long des parois d'un cratère\, à quelques mètres seuleme
- nt d'un lac de lave bouillonnante. Vous voyez la roche en fusion jaillir\,
-  les coulées de feu dévaler les pentes et la lave plonger dans l'océan 
- en soulevant d'immenses panaches de vapeur brûlante. Sur l'écran géant 
- à 180° de la Géode\, chaque éruption devient une expérience à couper
-  le souffle : la chaleur\, le grondement et la force du feu de la Terre re
- mplissent tout votre champ de vision.
-URL:https://www.pathe.fr/fr/films-evenements/volcans-plongez-au-coeur-du-c
- ratere-54789
+SUMMARY:Vaiana\, la légende du bout du monde
+DTSTART:20260708T040000Z
+DTEND:20260708T040000Z
+UID:vaiana-la-legende-du-bout-du-monde-35547@pathe.fr
+DESCRIPTION:Répondant à l’appel de l’océan\, Vaiana s’aventure po
+ ur la première fois par-delà le récif de son île de Motunui. Accompagn
+ ée du célèbre demi-dieu Maui\, elle embarque pour un voyage inoubliable
+  destiné à permettre à son peuple de retrouver sa prospérité…
+URL:https://www.pathe.fr/fr/films-evenements/vaiana-la-legende-du-bout-du-
+ monde-35547
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La maison de nos rêves
@@ -758,6 +775,25 @@ DESCRIPTION:Un jeune couple pense avoir enfin trouvé la solution miracle
  gné la dame va beaucoup mieux et va transformer leur rêve immobilier en 
  véritable cauchemar.
 URL:https://www.pathe.fr/fr/films-evenements/la-maison-de-nos-reves-51866
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La Bataille de Gaulle - Partie 1 : L’âge de fer
+DTSTART:20260306T040000Z
+DTEND:20260306T040000Z
+UID:la-bataille-de-gaulle-partie-1-l-age-de-fer-50854@pathe.fr
+DESCRIPTION:Juin 1940. La France s'effondre et signe l’armistice. Au mil
+ ieu du chaos\, un homme refuse de céder. Seul contre tous\, ce général 
+ inconnu s'échappe vers Londres pour sauver ce qu'il reste d'un rêve : la
+  liberté.<br/><br/>Sans armée\, sans appui\, sans espoir. Mais avec une 
+ folle conviction : la France\, sa France\, n'a pas déposé les armes. Il 
+ tente un ultime pari : convaincre le monde que la bataille de France n'est
+  ni terminée\, ni perdue.<br/><br/>La réalité est têtue\, et lui donne
+  tort. Mais peu à peu se lèvent autour de lui en Angleterre\, en France 
+ et en Afrique des résistants de l'ombre\, des lycéens révoltés\, des s
+ oldats déterminés. Leur foi\, leur audace\, leur rage de liberté défie
+ nt l'Histoire qui semblait pourtant écrite d’avance.
+URL:https://www.pathe.fr/fr/films-evenements/la-bataille-de-gaulle-partie-
+ 1-l-age-de-fer-50854
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Heart of the beast
@@ -788,62 +824,32 @@ DESCRIPTION:Jo et Raissa\, deux meilleures amies\, tombent par hasard sur
 URL:https://www.pathe.fr/fr/films-evenements/l-ile-des-souvenirs-48057
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Michael
-DTSTART:20260422T040000Z
-DTEND:20260422T040000Z
-UID:michael-37838@pathe.fr
-DESCRIPTION:Michael dresse le portrait cinématographique de la vie et de 
- l’héritage de l’un des artistes les plus influents de notre époque.<
- br/><br/>Le film raconte l’histoire de Michael Jackson au-delà de la mu
- sique\, depuis la découverte d’un talent hors du commun en tant que lea
- der des Jackson Five\, jusqu’à l’artiste visionnaire dont l’ambitio
- n créative a alimenté une quête incessante pour devenir le plus grand a
- rtiste au monde.<br/><br/>Mettant en lumière sa vie hors scène et ses pe
- rformances les plus emblématiques de ses débuts en solo\, le film offre 
- au public une place au premier rang pour découvrir Michael Jackson comme 
- jamais auparavant.<br/>C’est ici que son histoire commence.<br/><br/>Mic
- hael met en vedette Jaafar Jackson dans son premier rôle au cinéma\, Nia
-  Long (Empire\, The Best Man)\, Laura Harrier (BlacKkKlansman\, Spider-Man
- : Homecoming) et Juliano Krue Valdi (The Loud House\, Arco)\, aux côtés 
- de Miles Teller (Top Gun: Maverick\, Whiplash) et du double nommé aux Osc
- ars® Colman Domingo (Sing Sing\, Rustin).<br/><br/>Réalisé par Antoine 
- Fuqua\, cinéaste primé connu pour Training Day\, La Chute de la Maison B
- lanche et la franchise Equalizer\, sur un scénario du triple nommé aux O
- scars® John Logan (Gladiator\, Aviator)\, le film est produit par le laur
- éat d’un Oscar® Graham King (Les Infiltrés\, Bohemian Rhapsody)\, Joh
- n Branca (producteur exécutif de This Is It\, Thriller 40) et John McClai
- n (producteur exécutif de This Is It\, Michael Jackson Live at Wembley 16
-  juillet 1988).
-URL:https://www.pathe.fr/fr/films-evenements/michael-37838
+SUMMARY:Bohemian Rhapsody
+DTSTART:20181031T040000Z
+DTEND:20181031T040000Z
+UID:bohemian-rhapsody@pathe.fr
+DESCRIPTION:Bohemian Rhapsody retrace le destin extraordinaire du groupe Q
+ ueen et de leur chanteur emblématique Freddie Mercury\, qui a défié les
+  stéréotypes\, brisé les conventions et révolutionné la musique. Du s
+ uccès fulgurant de Freddie Mercury à ses excès\, risquant la quasi-impl
+ osion du groupe\, jusqu’à son retour triomphal sur scène lors du conce
+ rt Live Aid\, alors qu’il était frappé par la maladie\, découvrez la 
+ vie exceptionnelle d’un homme qui continue d’inspirer les outsiders\, 
+ les rêveurs et tous ceux qui aiment la musique.
+URL:https://www.pathe.fr/fr/films-evenements/bohemian-rhapsody
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:La Bataille de Gaulle - Partie 2 : J’écris ton nom
-DTSTART:20260626T040000Z
-DTEND:20260626T040000Z
-UID:la-bataille-de-gaulle-partie-2-j-ecris-ton-nom-50855@pathe.fr
-DESCRIPTION:Juin 1940. La France s'effondre et signe l’armistice. Au mil
- ieu du chaos\, un homme refuse de céder. Seul contre tous\, ce général 
- inconnu s'échappe vers Londres pour sauver ce qu'il reste d'un rêve : la
-  liberté.<br/><br/>Sans armée\, sans appui\, sans espoir. Mais avec une 
- folle conviction : la France\, sa France\, n'a pas déposé les armes. Il 
- tente un ultime pari : convaincre le monde que la bataille de France n'est
-  ni terminée\, ni perdue.<br/><br/>La réalité est têtue\, et lui donne
-  tort. Mais peu à peu se lèvent autour de lui en Angleterre\, en France 
- et en Afrique des résistants de l'ombre\, des lycéens révoltés\, des s
- oldats déterminés. Leur foi\, leur audace\, leur rage de liberté défie
- nt l'Histoire qui semblait pourtant écrite d’avance.
-URL:https://www.pathe.fr/fr/films-evenements/la-bataille-de-gaulle-partie-
- 2-j-ecris-ton-nom-50855
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Resident Evil
-DTSTART:20260916T040000Z
-DTEND:20260916T040000Z
-UID:resident-evil-48830@pathe.fr
-DESCRIPTION:Bryan\, coursier médical\, s’engage dans une course effrén
- ée pour survivre\, alors qu’autour de lui le monde s’enfonce dans un 
- chaos total.
-URL:https://www.pathe.fr/fr/films-evenements/resident-evil-48830
+SUMMARY:COUPEZ
+DTSTART:20220517T040000Z
+DTEND:20220517T040000Z
+UID:coupez@pathe.fr
+DESCRIPTION:Le film est présenté hors-compétition au Festival de Cannes
+  2022 et en fait l'ouverture.<br/><br/>Un tournage de film de zombies dans
+  un bâtiment désaffecté. Entre techniciens blasés et acteurs pas vraim
+ ent concernés\, seul le réalisateur semble investi de l’énergie néce
+ ssaire pour donner vie à un énième film d'horreur à petit budget. L’
+ irruption d’authentiques morts-vivants va perturber le tournage…
+URL:https://www.pathe.fr/fr/films-evenements/coupez
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Verity
@@ -877,63 +883,56 @@ DESCRIPTION:En 1993\, Ryu et Ken Masters\, deux Street Fighters autrefois
 URL:https://www.pathe.fr/fr/films-evenements/street-fighter-49553
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Le Noël d'Ernest et Célestine
-DTSTART:20261125T040000Z
-DTEND:20261125T040000Z
-UID:le-noel-d-ernest-et-celestine-51871@pathe.fr
-DESCRIPTION:La vie d’Ernest et Célestine est toujours pleine de surpris
- es et de fantaisie : cuisiner de délicieuses charabiettes au miel\, cherc
- her le cadeau parfait ou encore préparer un spectacle de patinage… les 
- deux complices ne s’ennuient jamais. Et au moment de préparer Noël\, t
- out devient encore plus palpitant ! Avec Ernest et Célestine\, Noël est 
- une célébration pleine de poésie\, de douceur et de tendresse !
-URL:https://www.pathe.fr/fr/films-evenements/le-noel-d-ernest-et-celestine
- -51871
+SUMMARY:Gabin
+DTSTART:20261118T040000Z
+DTEND:20261118T040000Z
+UID:gabin-52435@pathe.fr
+DESCRIPTION:Dans le nord de la France\, Gabin\, le petit dernier de la fam
+ ille Jourdel\, est destiné à reprendre la boucherie de son père. Tirail
+ lé entre loyauté familiale et envies d’échappées\, il a d’autres r
+ êves : dresser une vache de concours\, devenir éleveur canin\, sauver la
+  ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeu
+ ne garçon\, de ses 8 à ses 18 ans.
+URL:https://www.pathe.fr/fr/films-evenements/gabin-52435
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Le merveilleux hiver de Tom le chat
-DTSTART:20261111T040000Z
-DTEND:20261111T040000Z
-UID:le-merveilleux-hiver-de-tom-le-chat-50186@pathe.fr
-DESCRIPTION:Les enfants\, vous vous souvenez de Tom\, le petit chat roux\,
-  toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hive
- r\, ils vont découvrir la neige pour la première fois !<br/>Mais les deu
- x compères vont aussi faire la connaissance de leur nouveau voisin : un 
- énorme chien tout poilu\, qui se lance très vite à leur poursuite… Qu
- e la course en luge commence !
-URL:https://www.pathe.fr/fr/films-evenements/le-merveilleux-hiver-de-tom-l
- e-chat-50186
+SUMMARY:Les roches rouges
+DTSTART:20260923T040000Z
+DTEND:20260923T040000Z
+UID:les-roches-rouges-52759@pathe.fr
+DESCRIPTION:Sur la Côte d’Azur\, deux bandes d’enfants s’affrontent
+  à leur jeu favori : sauter des rochers rouges de la Méditerranée.<br/>
+ Géo\, 5 ans à peine\, découvre le temps d’un été un monde où l’a
+ mitié se mêle à la rivalité\, et où les premiers élans du cœur devi
+ ennent source de tensions.
+URL:https://www.pathe.fr/fr/films-evenements/les-roches-rouges-52759
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Gilles United
-DTSTART:20270113T040000Z
-DTEND:20270113T040000Z
-UID:gilles-united-56301@pathe.fr
-DESCRIPTION:Gilles Le Diben\, moniteur d’auto-école\, fan de football\,
-  a toujours rêvé d’une carrière professionnelle en Angleterre\, à la
-  manière de Cantona. Mais il se retrouve à superviser des démarrages en
-  côte sur les routes de Bretagne. Sa passion exaspère sa fille\, qui l
- ’évite\, et sa femme\, directrice de l’auto-école\, contrainte de le
-  licencier avant de le quitter. Mais Gilles ne compte pas se laisser abatt
- re. Pour regagner l’amour des siens et briller à nouveau à leurs yeux
- \, il décide de tout reprendre à zéro… et de devenir enfin le grand j
- oueur de football qu’il a toujours rêvé d’être. À 41 ans. Bientôt
-  42.
-URL:https://www.pathe.fr/fr/films-evenements/gilles-united-56301
+SUMMARY:Ramayana : L'avènement d'une légende (Tamoule)
+DTSTART:20261106T040000Z
+DTEND:20261106T040000Z
+UID:ramayana-l-avenement-d-une-legende-tamoule-57043@pathe.fr
+DESCRIPTION:Dans l’Inde antique\, le destin du jeune prince Rama bascule
+  lorsqu’il est contraint à l’exil\, peu après son mariage avec la pr
+ incesse Sita. Arrachés à leur royaume\, les deux époux entament un pér
+ iple légendaire qui les conduira à affronter les épreuves du destin et 
+ la menace du redoutable Ravana\, puissant roi des démons. Marquée par l
+ ’amour\, le devoir\, la trahison et les rivalités divines\, leur histoi
+ re donnera naissance à l’une des plus grandes épopées de tous les tem
+ ps.
+URL:https://www.pathe.fr/fr/films-evenements/ramayana-l-avenement-d-une-le
+ gende-tamoule-57043
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ben'imana
-DTSTART:20270203T040000Z
-DTEND:20270203T040000Z
-UID:ben-imana-52978@pathe.fr
-DESCRIPTION:Rwanda\, 2012. Après le génocide des Tutsis\, des tribunaux 
- populaires sont mis en place pour apporter justice et réconciliation.<br/
- >Vénéranda\, survivante\, est convaincue de la nécessité de ces procè
- s. Malgré les pressions\, elle organise des séances de discussion entre 
- victimes et familles de bourreaux.<br/>Mais lorsqu’elle apprend la gross
- esse inattendue de sa fille\, elle doit faire face à ses propres contradi
- ctions et aux parts sombres de son passé.
-URL:https://www.pathe.fr/fr/films-evenements/ben-imana-52978
+SUMMARY:En haut de la pile
+DTSTART:20270106T040000Z
+DTEND:20270106T040000Z
+UID:en-haut-de-la-pile-52122@pathe.fr
+DESCRIPTION:Arthur et Maxime rêvent d’être parents\, quitte à devenir
+  hors la loi. Leurs proches décident de s’en mêler\, chacun avec ses c
+ onvictions et ses idées.... Le problème\, c'est qu'elles ne sont pas tou
+ tes bonnes !
+URL:https://www.pathe.fr/fr/films-evenements/en-haut-de-la-pile-52122
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Carlo Acutis – Un saint pour notre temps
@@ -951,47 +950,87 @@ URL:https://www.pathe.fr/fr/films-evenements/carlo-acutis-un-saint-pour-no
  tre-temps-56184
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Aakasamlo Oka Tara (Version Télougou)
-DTSTART:20261125T040000Z
-DTEND:20261125T040000Z
-UID:aakasamlo-oka-tara-version-telougou-57095@pathe.fr
-DESCRIPTION:Une jeune fille originaire d'un village isolé rêve de deveni
- r astronaute et souhaite surmonter les obstacles et les doutes de son ento
- urage. Elle rencontre un homme issu de la classe moyenne qui l'accompagne 
- dans cette aventure en jouant un rôle déterminant.
-URL:https://www.pathe.fr/fr/films-evenements/aakasamlo-oka-tara-version-te
- lougou-57095
+SUMMARY:Deep Sky
+DTSTART:20250820T040000Z
+DTEND:20250820T040000Z
+UID:deep-sky-49114@pathe.fr
+DESCRIPTION:Découvrez l'aventure fascinante du télescope spatial James W
+ ebb et la remarquable coopération internationale qui a rendu cet observat
+ oire spatial possible. Revivez son lancement spectaculaire à bord de la f
+ usée Ariane 5 et embarquez pour un voyage à travers le cosmos et le temp
+ s.
+URL:https://www.pathe.fr/fr/films-evenements/deep-sky-49114
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Connaissance du Monde - Le Japon
-DTSTART:20261117T040000Z
-DTEND:20261117T040000Z
-UID:connaissance-du-monde-le-japon-54430@pathe.fr
-DESCRIPTION:Partons marcher les 1 200km du pèlerinage bouddhiste et circu
- laire des 88 temples de Shikoku\, le Compostelle nippon. Entre rizières e
- t montagnes sacrées recouvertes de jungles\, partons découvrir cette îl
- e aux multiples facettes et rencontrer ses habitants. Profitons-en pour al
- ler visiter la fascinante Kyoto\, ses temples séculaires et ses ruelles d
- u quartier de Gion... Rejoignons Nara : des parcs remplis de daims et un b
- ouddha immense avant de découvrir la vibrante Osaka\, qui accueil l'expos
- ition unviverselle.
-URL:https://www.pathe.fr/fr/films-evenements/connaissance-du-monde-le-japo
- n-54430
+SUMMARY:Eetha (Version Hindi)
+DTSTART:20261204T040000Z
+DTEND:20261204T040000Z
+UID:eetha-version-hindi-57144@pathe.fr
+DESCRIPTION:D'origine modeste\, Vithabai Narayangaonkar a bravé les conve
+ ntions pour devenir la reine du tamasha. Le destin d'une femme hors du com
+ mun\, devenue une légende de la scène marathi.
+URL:https://www.pathe.fr/fr/films-evenements/eetha-version-hindi-57144
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Gruffalo\, de père en fils
-DTSTART:20261125T040000Z
-DTEND:20261125T040000Z
-UID:gruffalo-de-pere-en-fils-52227@pathe.fr
-DESCRIPTION:Les monstres les plus attachants de la littérature jeunesse s
- ont de retour sur grand écran.<br/><br/>D’après les albums illustrés 
- de Julia Donaldson et Axel Scheffler.<br/>Avec la voix de Zabou Breitman.<
- br/><br/>Il n’est jamais très bon qu’un Gruffalo\, père ou fils\, se
-  montre dans le grand bois profond. Il pourrait être poursuivi par la Gra
- nde Méchante Souris. Mais entre un Gruffalo et une souris\, lequel des de
- ux est le plus effrayant ?
-URL:https://www.pathe.fr/fr/films-evenements/gruffalo-de-pere-en-fils-5222
- 7
+SUMMARY:Fini de rire !
+DTSTART:20260923T040000Z
+DTEND:20260923T040000Z
+UID:fini-de-rire-56929@pathe.fr
+DESCRIPTION:En France\, rire des puissants est devenu un sport à risque. 
+ En trente ans\, les humoristes les plus libres de la télévision et de la
+  radio ont été méthodiquement neutralisés\, marginalisés\, censurés
+ \, voire virés. Dans l'audiovisuel public comme dans les médias privés
+ \, le même mécanisme se répète : on tolère la satire tant qu'elle ne 
+ mord pas. Dès qu'elle touche au pouvoir\, on coupe le micro. Des plateaux
+  de Canal+ aux studios de France Inter en passant par les couloirs de Fran
+ ce Télévisions\, du règne de Nicolas Sarkozy à celui d'Emmanuel Macron
+ \, ce documentaire retrace la mécanique d'une mise au silence qui en dit 
+ long sur l'état réel de la liberté d'expression dans l'audiovisuel fran
+ çais.
+URL:https://www.pathe.fr/fr/films-evenements/fini-de-rire-56929
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Grave
+DTSTART:20170315T040000Z
+DTEND:20170315T040000Z
+UID:grave-52341@pathe.fr
+DESCRIPTION:Dans la famille de Justine\, 16 ans\, tout le monde est vété
+ rinaire et végétarien. Dès son premier jour à l'école vétérinaire\,
+  Justine dévie radicalement des principes familiaux et mange de la viande
+ . Les conséquences ne tardent pas et Justine révèle alors sa véritable
+  nature.
+URL:https://www.pathe.fr/fr/films-evenements/grave-52341
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Le cinquième plan de La Jetée
+DTSTART:20251105T040000Z
+DTEND:20251105T040000Z
+UID:le-cinquieme-plan-de-la-jetee-48373@pathe.fr
+DESCRIPTION:Le cousin de la réalisatrice\, Jean-Henri\, se reconnaît dan
+ s La Jetée de Chris Marker. Il est là de dos\, avec ses parents sur la t
+ errasse d’Orly dans le cinquième plan du film. Aucun doute\, il reconna
+ ît ses oreilles décollées. Et si c'est lui\, il est le héros du film\,
+  enfant... Dominique Cabrera est immédiatement happée par cette enquête
+  intime et historique \; quelle était la probabilité pour que Marker et 
+ les Cabrera choisissent ce même dimanche de 1962 pour se rendre sur la je
+ tée d'Orly ?
+URL:https://www.pathe.fr/fr/films-evenements/le-cinquieme-plan-de-la-jetee
+ -48373
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Le pape en France\, au coeur d'un voyage historique
+DTSTART:20261206T040000Z
+DTEND:20261206T040000Z
+UID:le-pape-en-france-au-coeur-d-un-voyage-historique-56186@pathe.fr
+DESCRIPTION:Le pape Léon XIV est venu pour la première fois en France : 
+ quatre jours exceptionnels au cœur d’un pays en pleine crise de repère
+ s. De Paris à Lourdes et Metz\, le film fait revivre de l’intérieur le
+ s rencontres qui ont marqué ce voyage : dirigeants\, jeunes\, malades\, c
+ royants ou non\, confrontés aux grandes fractures de notre époque. À tr
+ avers ces rencontres se dessine une France qui cherche retrouver la paix e
+ t l’espérance.
+URL:https://www.pathe.fr/fr/films-evenements/le-pape-en-france-au-coeur-d-
+ un-voyage-historique-56186
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le Royaume des Requins
@@ -1004,21 +1043,6 @@ DESCRIPTION:Le Royaume des Requins vous entraîne dans une grande aventure
  s requins\, ces créatures fascinantes\, et découvrez leurs secrets pour 
  mieux protéger l'avenir de nos océans.
 URL:https://www.pathe.fr/fr/films-evenements/le-royaume-des-requins-54423
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Les 39 Marches
-DTSTART:19390720T040000Z
-DTEND:19390720T040000Z
-UID:les-39-marches-55006@pathe.fr
-DESCRIPTION:Canadien installé à Londres\, Richard Hannay assiste à un s
- pectacle de music-hall lorsqu’un coup de feu provoque une panique géné
- rale. La jeune femme qui l’a déclenchée\, Annabella Smith\, le supplie
-  de l’héberger. Elle se dit espionne\, pourchassée par une mystérieus
- e organisation : les « 39 marches ». Au milieu de la nuit\, Annabella se
-  fait assassiner mais parvient à avertir de justesse Hannay de fuir cherc
- her la vérité en Écosse. Le jeune homme entreprend alors un voyage à l
- a recherche d’un homme à qui il manque une phalange…
-URL:https://www.pathe.fr/fr/films-evenements/les-39-marches-55006
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les Baleines Bleues : Le retour des Géants
@@ -1037,6 +1061,18 @@ URL:https://www.pathe.fr/fr/films-evenements/les-baleines-bleues-le-retour
  -des-geants-43510
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:L'Odyssée : Projection IMAX 70mm
+DTSTART:20260715T040000Z
+DTEND:20260715T040000Z
+UID:l-odyssee-projection-imax-70mm-54413@pathe.fr
+DESCRIPTION:L’Odyssée est une épopée mythique tournée à travers le 
+ monde qui suit le retour d'Ulysse vers Ithaque. Pour la première fois\, l
+ a saga fondatrice d'Homère est portée sur les écrans de manière specta
+ culaire avec la toute dernière technologie IMAX.
+URL:https://www.pathe.fr/fr/films-evenements/l-odyssee-projection-imax-70m
+ m-54413
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Marie-Antoinette
 DTSTART:20060524T040000Z
 DTEND:20060524T040000Z
@@ -1052,30 +1088,114 @@ DESCRIPTION:Au sortir de l'adolescence\, une jeune fille découvre un mond
 URL:https://www.pathe.fr/fr/films-evenements/marie-antoinette-50910
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:OM Chapter1 : Udhiram - The Blood Wood (Tamoule)
-DTSTART:20261120T040000Z
-DTEND:20261120T040000Z
-UID:om-chapter1-udhiram-the-blood-wood-tamoule-57011@pathe.fr
-DESCRIPTION:Inspiré de faits réels\, ce thriller haletant suit le combat
-  d’un homme prêt à tout pour sauver 20 bûcherons tamouls injustement 
- arrêtés en Inde. Face à un système impitoyable\, il risque sa vie pour
-  faire éclater la vérité.
-URL:https://www.pathe.fr/fr/films-evenements/om-chapter1-udhiram-the-blood
- -wood-tamoule-57011
+SUMMARY:Merci d'être venu
+DTSTART:20261125T040000Z
+DTEND:20261125T040000Z
+UID:merci-d-etre-venu-52926@pathe.fr
+DESCRIPTION:Dernier épisode du journal filmé d'Alain Cavalier.
+URL:https://www.pathe.fr/fr/films-evenements/merci-d-etre-venu-52926
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Serengeti : Voyage au cœur de l’Afrique
-DTSTART:20250702T040000Z
-DTEND:20250702T040000Z
-UID:serengeti-voyage-au-coeur-de-l-afrique-48591@pathe.fr
-DESCRIPTION:La vie dans le Serengeti n'a jamais été aussi intense. Il ab
- rite la plupart des animaux connus d'Afrique et l'un des plus grands évé
- nements naturels du monde : la migration annuelle des gnous. La nature a c
- réé un équilibre parfait où chaque espèce a un rôle bien précis à 
- jouer dans une histoire plus vaste : l'équilibre d'un écosystème entier
- .
-URL:https://www.pathe.fr/fr/films-evenements/serengeti-voyage-au-coeur-de-
- l-afrique-48591
+SUMMARY:MOONRISE KINGDOM
+DTSTART:20120516T040000Z
+DTEND:20120516T040000Z
+UID:moonrise-kingdom@pathe.fr
+DESCRIPTION:Sur une île au large de la Nouvelle-Angleterre\, au cœur de 
+ l’été 1965\, Suzy et Sam\, douze ans\, tombent amoureux\, concluent un
+  pacte secret et s’enfuient ensemble. Alors que chacun se mobilise pour 
+ les retrouver\, une violente tempête s’approche des côtes et va boulev
+ erser davantage encore la vie de la communauté.
+URL:https://www.pathe.fr/fr/films-evenements/moonrise-kingdom
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pride
+DTSTART:20140917T040000Z
+DTEND:20140917T040000Z
+UID:pride@pathe.fr
+DESCRIPTION:Eté 1984 - Alors que Margaret Thatcher est au pouvoir\, le Sy
+ ndicat National des Mineurs vote la grève. Lors de leur marche à Londres
+ \, un groupe d’activistes gay et lesbien décide de récolter de l’arg
+ ent pour venir en aide aux familles des mineurs. Mais l’Union Nationale
+  des Mineurs semble embarrassée de recevoir leur aide. Le groupe d’acti
+ vistes ne se décourage pas. Après avoir repéré un village minier au fi
+ n fond du pays de Galles\, ils embarquent à bord d'un minibus pour aller 
+ remettre l'argent aux ouvriers en mains propres. Ainsi débute l’histoi
+ re extraordinaire de deux communautés que tout oppose qui s’unissent po
+ ur défendre la même cause.
+URL:https://www.pathe.fr/fr/films-evenements/pride
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ROCKY
+DTSTART:19770330T040000Z
+DTEND:19770330T040000Z
+UID:rocky@pathe.fr
+DESCRIPTION:Dans les quartiers populaires de Philadelphie\, Rocky Balboa c
+ ollecte des dettes non payées pour Tony Gazzo\, un usurier\, et dispute d
+ e temps à autre\, pour quelques dizaines de dollars\, des combats de boxe
+  sous l'appellation de "l'étalon italien". Cependant\, Mickey\, son vieil
+  entraîneur\, le laisse tomber. Son ami Paulie\, qui travaille dans un en
+ trepôt frigorifique\, encourage Rocky à sortir avec sa soeur Adrian\, un
+ e jeune vendeuse réservée d'un magasin d'animaux domestiques.Pendant ce 
+ temps\, Apollo Creed\, le champion du monde de boxe catégorie poids lourd
+ \, recherche un nouvel adversaire pour remettre son titre en jeu. Son choi
+ x se portera sur Rocky.
+URL:https://www.pathe.fr/fr/films-evenements/rocky
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Séances Coup de coeur AFCAE
+DTSTART:20300101T040000Z
+DTEND:20300101T040000Z
+UID:seances-coup-de-coeur-afcae-35988@pathe.fr
+DESCRIPTION:UN NOUVEAU RENDEZ-VOUS MENSUEL ! <br/>Pathé Mâcon\, en colla
+ boration avec l'AFCAE (Cinémas Art & Essai)\, vous propose chaque début 
+ de mois un film surprise\, notre coup de cœur\, en avant-première. <br/>
+ Faites-nous confiance\, vous n'êtes pas au bout de vos surprises !
+URL:https://www.pathe.fr/fr/films-evenements/seances-coup-de-coeur-afcae-3
+ 5988
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vice Versa
+DTSTART:20150617T040000Z
+DTEND:20150617T040000Z
+UID:vice-versa@pathe.fr
+DESCRIPTION:Au Quartier Général\, le centre de contrôle situé dans la 
+ tête de la petite Riley\, 11 ans\, cinq Émotions sont au travail. À leu
+ r tête\, Joie\, débordante d’optimisme et de bonne humeur\, veille à 
+ ce que Riley soit heureuse. Peur se charge de la sécurité\,  Colère s
+ ’assure que la justice règne\, et Dégoût empêche Riley de se faire e
+ mpoisonner la vie – au sens propre comme au figuré. Quant à Tristesse
+ \, elle n’est pas très sûre de son rôle. Les autres non plus\, d’ai
+ lleurs… Lorsque la famille de Riley emménage dans une grande ville\, av
+ ec tout ce que cela peut avoir d’effrayant\, les Émotions ont fort à f
+ aire pour guider la jeune fille durant cette difficile transition. Mais qu
+ and Joie et Tristesse se perdent accidentellement dans les recoins les plu
+ s éloignés de l’esprit de Riley\, emportant avec elles certains souven
+ irs essentiels\, Peur\, Colère et Dégoût sont bien obligés de prendre 
+ le relais. Joie et Tristesse vont devoir s’aventurer dans des endroits t
+ rès inhabituels comme la Mémoire à long terme\, le Pays de l’Imaginat
+ ion\, la Pensée Abstraite\, ou la Production des Rêves\, pour tenter de 
+ retrouver le chemin du Quartier Général afin que Riley puisse passer ce 
+ cap et avancer dans la vie…
+URL:https://www.pathe.fr/fr/films-evenements/vice-versa
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Volcans : plongez au cœur du cratère
+DTSTART:20261007T040000Z
+DTEND:20261007T040000Z
+UID:volcans-plongez-au-coeur-du-cratere-54789@pathe.fr
+DESCRIPTION:Des cratères fumants d'Hawaï aux entrailles incandescentes d
+ u volcan Marum au Vanuatu\, Volcans vous emmène là où presque personne 
+ n'ose aller : au bord des plus grands volcans en activité de la planète.
+  Aux côtés de Carsten Peter\, photographe et explorateur\, vous descende
+ z en rappel le long des parois d'un cratère\, à quelques mètres seuleme
+ nt d'un lac de lave bouillonnante. Vous voyez la roche en fusion jaillir\,
+  les coulées de feu dévaler les pentes et la lave plonger dans l'océan 
+ en soulevant d'immenses panaches de vapeur brûlante. Sur l'écran géant 
+ à 180° de la Géode\, chaque éruption devient une expérience à couper
+  le souffle : la chaleur\, le grondement et la force du feu de la Terre re
+ mplissent tout votre champ de vision.
+URL:https://www.pathe.fr/fr/films-evenements/volcans-plongez-au-coeur-du-c
+ ratere-54789
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dune : Deuxième Partie
@@ -1118,16 +1238,6 @@ DESCRIPTION:James Bond a quitté les services secrets et coule des jours h
   se révèle bien plus dangereuse que prévu et Bond se retrouve aux trous
  ses d'un mystérieux ennemi détenant de redoutables armes technologiques.
 URL:https://www.pathe.fr/fr/films-evenements/mourir-peut-attendre
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Super Mario Galaxy\, Le Film
-DTSTART:20260401T040000Z
-DTEND:20260401T040000Z
-UID:super-mario-galaxy-le-film-49785@pathe.fr
-DESCRIPTION:Mario\, Luigi et la princesse Peach se lancent dans une aventu
- re à travers la galaxie.
-URL:https://www.pathe.fr/fr/films-evenements/super-mario-galaxy-le-film-49
- 785
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Avatar : de feu et de cendres
@@ -1244,33 +1354,6 @@ DESCRIPTION:Thibaut est un chef d’orchestre de renommée internationale
 URL:https://www.pathe.fr/fr/films-evenements/en-fanfare-38955
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Vaiana\, la légende du bout du monde
-DTSTART:20260708T040000Z
-DTEND:20260708T040000Z
-UID:vaiana-la-legende-du-bout-du-monde-35547@pathe.fr
-DESCRIPTION:Répondant à l’appel de l’océan\, Vaiana s’aventure po
- ur la première fois par-delà le récif de son île de Motunui. Accompagn
- ée du célèbre demi-dieu Maui\, elle embarque pour un voyage inoubliable
-  destiné à permettre à son peuple de retrouver sa prospérité…
-URL:https://www.pathe.fr/fr/films-evenements/vaiana-la-legende-du-bout-du-
- monde-35547
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ducobu et le fantôme de Saint-Potache
-DTSTART:20261007T040000Z
-DTEND:20261007T040000Z
-UID:ducobu-et-le-fantome-de-saint-potache-47832@pathe.fr
-DESCRIPTION:C’est Halloween\, et Ducobu revient pour une aventure pleine
-  de rires et de mystères ! Le professeur Latouche et Mademoiselle Rateau 
- emménagent dans une maison… hantée par le fantôme d’Anatole\, le pl
- us grand cancre de l’histoire de l’école Saint-Potache. Ce fantôme f
- arceur va entraîner Ducobu\, Léonie\, leurs parents et Kitrish dans une 
- série de péripéties aussi drôles qu’inattendues. Mais attention : à
-  Halloween\, tout peut arriver.
-URL:https://www.pathe.fr/fr/films-evenements/ducobu-et-le-fantome-de-saint
- -potache-47832
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:EFFACER L HISTORIQUE
 DTSTART:20200826T040000Z
 DTEND:20200826T040000Z
@@ -1323,35 +1406,33 @@ DESCRIPTION:Londres\, années 70\, en plein mouvement punk rock. Escroc pl
 URL:https://www.pathe.fr/fr/films-evenements/cruella
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:La Bataille de Gaulle - Partie 1 : L’âge de fer
-DTSTART:20260306T040000Z
-DTEND:20260306T040000Z
-UID:la-bataille-de-gaulle-partie-1-l-age-de-fer-50854@pathe.fr
-DESCRIPTION:Juin 1940. La France s'effondre et signe l’armistice. Au mil
- ieu du chaos\, un homme refuse de céder. Seul contre tous\, ce général 
- inconnu s'échappe vers Londres pour sauver ce qu'il reste d'un rêve : la
-  liberté.<br/><br/>Sans armée\, sans appui\, sans espoir. Mais avec une 
- folle conviction : la France\, sa France\, n'a pas déposé les armes. Il 
- tente un ultime pari : convaincre le monde que la bataille de France n'est
-  ni terminée\, ni perdue.<br/><br/>La réalité est têtue\, et lui donne
-  tort. Mais peu à peu se lèvent autour de lui en Angleterre\, en France 
- et en Afrique des résistants de l'ombre\, des lycéens révoltés\, des s
- oldats déterminés. Leur foi\, leur audace\, leur rage de liberté défie
- nt l'Histoire qui semblait pourtant écrite d’avance.
-URL:https://www.pathe.fr/fr/films-evenements/la-bataille-de-gaulle-partie-
- 1-l-age-de-fer-50854
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HORS NORMES
-DTSTART:20191023T040000Z
-DTEND:20191023T040000Z
-UID:hors-normes@pathe.fr
-DESCRIPTION:Bruno et Malik vivent depuis 20 ans dans un monde à part\, ce
- lui des enfants et adolescents autistes. Au sein de leurs deux association
- s respectives\, ils forment des jeunes issus des quartiers difficiles pour
-  encadrer ces cas qualifiés "d'hyper complexes". Une alliance hors du com
- mun pour des personnalités hors normes.
-URL:https://www.pathe.fr/fr/films-evenements/hors-normes
+SUMMARY:Michael
+DTSTART:20260422T040000Z
+DTEND:20260422T040000Z
+UID:michael-37838@pathe.fr
+DESCRIPTION:Michael dresse le portrait cinématographique de la vie et de 
+ l’héritage de l’un des artistes les plus influents de notre époque.<
+ br/><br/>Le film raconte l’histoire de Michael Jackson au-delà de la mu
+ sique\, depuis la découverte d’un talent hors du commun en tant que lea
+ der des Jackson Five\, jusqu’à l’artiste visionnaire dont l’ambitio
+ n créative a alimenté une quête incessante pour devenir le plus grand a
+ rtiste au monde.<br/><br/>Mettant en lumière sa vie hors scène et ses pe
+ rformances les plus emblématiques de ses débuts en solo\, le film offre 
+ au public une place au premier rang pour découvrir Michael Jackson comme 
+ jamais auparavant.<br/>C’est ici que son histoire commence.<br/><br/>Mic
+ hael met en vedette Jaafar Jackson dans son premier rôle au cinéma\, Nia
+  Long (Empire\, The Best Man)\, Laura Harrier (BlacKkKlansman\, Spider-Man
+ : Homecoming) et Juliano Krue Valdi (The Loud House\, Arco)\, aux côtés 
+ de Miles Teller (Top Gun: Maverick\, Whiplash) et du double nommé aux Osc
+ ars® Colman Domingo (Sing Sing\, Rustin).<br/><br/>Réalisé par Antoine 
+ Fuqua\, cinéaste primé connu pour Training Day\, La Chute de la Maison B
+ lanche et la franchise Equalizer\, sur un scénario du triple nommé aux O
+ scars® John Logan (Gladiator\, Aviator)\, le film est produit par le laur
+ éat d’un Oscar® Graham King (Les Infiltrés\, Bohemian Rhapsody)\, Joh
+ n Branca (producteur exécutif de This Is It\, Thriller 40) et John McClai
+ n (producteur exécutif de This Is It\, Michael Jackson Live at Wembley 16
+  juillet 1988).
+URL:https://www.pathe.fr/fr/films-evenements/michael-37838
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Vénus électrique
@@ -1371,21 +1452,6 @@ DESCRIPTION:Paris\, 1928.<br/>Antoine Balestro\, jeune peintre en vogue\,
 URL:https://www.pathe.fr/fr/films-evenements/la-venus-electrique-51966
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bohemian Rhapsody
-DTSTART:20181031T040000Z
-DTEND:20181031T040000Z
-UID:bohemian-rhapsody@pathe.fr
-DESCRIPTION:Bohemian Rhapsody retrace le destin extraordinaire du groupe Q
- ueen et de leur chanteur emblématique Freddie Mercury\, qui a défié les
-  stéréotypes\, brisé les conventions et révolutionné la musique. Du s
- uccès fulgurant de Freddie Mercury à ses excès\, risquant la quasi-impl
- osion du groupe\, jusqu’à son retour triomphal sur scène lors du conce
- rt Live Aid\, alors qu’il était frappé par la maladie\, découvrez la 
- vie exceptionnelle d’un homme qui continue d’inspirer les outsiders\, 
- les rêveurs et tous ceux qui aiment la musique.
-URL:https://www.pathe.fr/fr/films-evenements/bohemian-rhapsody
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Changer l'eau des fleurs
 DTSTART:20261209T040000Z
 DTEND:20261209T040000Z
@@ -1402,39 +1468,6 @@ DESCRIPTION:Violette\, la quarantaine\, est garde-cimetière dans une pet
  rices pour Violette.
 URL:https://www.pathe.fr/fr/films-evenements/changer-l-eau-des-fleurs-5160
  4
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:COUPEZ
-DTSTART:20220517T040000Z
-DTEND:20220517T040000Z
-UID:coupez@pathe.fr
-DESCRIPTION:Le film est présenté hors-compétition au Festival de Cannes
-  2022 et en fait l'ouverture.<br/><br/>Un tournage de film de zombies dans
-  un bâtiment désaffecté. Entre techniciens blasés et acteurs pas vraim
- ent concernés\, seul le réalisateur semble investi de l’énergie néce
- ssaire pour donner vie à un énième film d'horreur à petit budget. L’
- irruption d’authentiques morts-vivants va perturber le tournage…
-URL:https://www.pathe.fr/fr/films-evenements/coupez
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nope
-DTSTART:20220810T040000Z
-DTEND:20220810T040000Z
-UID:nope@pathe.fr
-DESCRIPTION:Le réalisateur Oscarisé® Jordan Peele\, connu pour avoir se
- coué et redéfini les codes modernes du film d’horreur avec GET OUT et 
- US\, nous propose avec NOPE une aventure cauchemardesque de taille pour ce
- t été.<br/><br/>À l’affiche du film\, on retrouve l’acteur Oscaris
- é® Daniel Kaluuya (GET OUT\, JUDA AND THE BLACK MESSIAH) aux côtés de 
- Keke Palmer (QUEENS\, ALICE) et l’acteur cité aux Oscars® Steven Yeun 
- (MINARI\, OKJA) qui interprètent les habitants d’une vallée perdue du 
- fin fond de la Californie\, témoins d’une découverte terrifiante à ca
- ractère surnaturel.<br/><br/>NOPE\, au générique duquel on retrouve ég
- alement Michael Wincott (HITCHCOCK\, Westworld) et Brandon Perea (The OA\,
-  AMERICAN INSURRECTION)\, est écrit et réalisé par Jordan Peele et prod
- uit par Ian Cooper (US\, CANDYMAN) et Jordan Peele pour Monkeypaw. Le film
-  sera distribué dans le monde entier par Universal Pictures.
-URL:https://www.pathe.fr/fr/films-evenements/nope
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Astérix et Obélix : Mission Cléopâtre
@@ -1457,17 +1490,16 @@ URL:https://www.pathe.fr/fr/films-evenements/asterix-et-obelix-mission-cle
  opatre-35301
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Anatomie d'une chute
-DTSTART:20230823T040000Z
-DTEND:20230823T040000Z
-UID:anatomie-d-une-chute-34978@pathe.fr
-DESCRIPTION:Sandra\, Samuel et leur fils malvoyant de 11 ans\, Daniel\, vi
- vent depuis un an loin de tout\, à la montagne.<br/>Un jour\, Samuel est 
- retrouvé mort au pied de leur maison. Une enquête pour mort suspecte est
-  ouverte. Sandra est bientôt inculpée malgré le doute : suicide ou homi
- cide ?<br/>Un an plus tard\, Daniel assiste au procès de sa mère\, véri
- table dissection du couple.
-URL:https://www.pathe.fr/fr/films-evenements/anatomie-d-une-chute-34978
+SUMMARY:Garance
+DTSTART:20260923T040000Z
+DTEND:20260923T040000Z
+UID:garance-52451@pathe.fr
+DESCRIPTION:Garance est une jeune actrice alcoolique. Huit ans d’un parc
+ ours fait de déménagements\, de travail\, de rencontres\, de fêtes et d
+ ’angoisses\, de joies et de coups durs… Mais aussi une révolution int
+ ime\, amicale et sexuelle\, un chaos aux allures de « grande récré » o
+ ù se mêlent autant d’amour que de destruction.
+URL:https://www.pathe.fr/fr/films-evenements/garance-52451
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Notre salut
@@ -1553,18 +1585,6 @@ DESCRIPTION:En 1949\, Clément Mathieu\, professeur de musique sans emploi
  amiliarisant les pensionnaires à la magie du chant\, Mathieu va transform
  er leur vie…
 URL:https://www.pathe.fr/fr/films-evenements/les-choristes-38406
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le Mystère Lucy Lost
-DTSTART:20261028T040000Z
-DTEND:20261028T040000Z
-UID:le-mystere-lucy-lost-52436@pathe.fr
-DESCRIPTION:Lucy vit avec sa famille dans un village sur une petite île i
- solée.<br/>Ses dons extraordinaires suscitent le rejet des habitants.<br/
- >Lorsqu'elle rencontre Milly - une petite fille qu'elle seule peut voir - 
- Lucy embarque dans une grande aventure pour percer le secret de ses mysté
- rieux pouvoirs.
-URL:https://www.pathe.fr/fr/films-evenements/le-mystere-lucy-lost-52436
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CATS
@@ -1771,6 +1791,18 @@ DESCRIPTION:Toute la famille de Ki-taek est au chômage\, et s’intéress
 URL:https://www.pathe.fr/fr/films-evenements/parasite
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:La Pampa
+DTSTART:20250205T040000Z
+DTEND:20250205T040000Z
+UID:la-pampa-40169@pathe.fr
+DESCRIPTION:Willy et Jojo\, deux ados inséparables\, passent leur temps 
+ à chasser l’ennui dans un petit village au cœur de la France. Ils se s
+ ont fait une promesse : ils partiront bientôt pour la ville. Mais Jojo ca
+ che un secret. Et quand tout le village le découvre\, les rêves et les f
+ amilles des deux amis volent en éclat.
+URL:https://www.pathe.fr/fr/films-evenements/la-pampa-40169
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La cité de la peur
 DTSTART:19940309T040000Z
 DTEND:19940309T040000Z
@@ -1797,6 +1829,17 @@ DESCRIPTION:Directrice d'un établissement pour personnes âgées\, Marie-
  ne amitié profonde\, les deux femmes vont faire de l’établissement un 
  symbole de résistance et d’humanité.
 URL:https://www.pathe.fr/fr/films-evenements/soudain-51967
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ENNIO
+DTSTART:20220706T040000Z
+DTEND:20220706T040000Z
+UID:ennio@pathe.fr
+DESCRIPTION:A l’âge de 8 ans\, Ennio Morricone rêve de devenir médeci
+ n. Mais son père décide qu’il sera trompettiste\, comme lui. Du conser
+ vatoire de musique à l’Oscar du meilleur compositeur\, l’itinéraire 
+ d’un des plus grands musiciens du 20ème siècle.
+URL:https://www.pathe.fr/fr/films-evenements/ennio
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Akira
@@ -1842,6 +1885,20 @@ DTEND:20241009T040000Z
 UID:terrifier-3-38623@pathe.fr
 DESCRIPTION:Un troisième volet de la franchise Terrifier.
 URL:https://www.pathe.fr/fr/films-evenements/terrifier-3-38623
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Le merveilleux hiver de Tom le chat
+DTSTART:20261111T040000Z
+DTEND:20261111T040000Z
+UID:le-merveilleux-hiver-de-tom-le-chat-50186@pathe.fr
+DESCRIPTION:Les enfants\, vous vous souvenez de Tom\, le petit chat roux\,
+  toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hive
+ r\, ils vont découvrir la neige pour la première fois !<br/>Mais les deu
+ x compères vont aussi faire la connaissance de leur nouveau voisin : un 
+ énorme chien tout poilu\, qui se lance très vite à leur poursuite… Qu
+ e la course en luge commence !
+URL:https://www.pathe.fr/fr/films-evenements/le-merveilleux-hiver-de-tom-l
+ e-chat-50186
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Au fil de l'eau
@@ -1918,18 +1975,16 @@ DESCRIPTION:Un programme de 3 courts-métrages d’animation : <br/>Ondo<b
 URL:https://www.pathe.fr/fr/films-evenements/le-cygne-et-l-enfant-55140
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ma toute petite école
-DTSTART:20261104T040000Z
-DTEND:20261104T040000Z
-UID:ma-toute-petite-ecole-52179@pathe.fr
-DESCRIPTION:Nichée à 1 600 mètres d’altitude dans le minuscule hameau
-  de La Gurraz (35 habitants)\, en Haute Tarentaise\, se trouve la plus pet
- ite école de France : huit élèves\, de la maternelle au CM2\, un seul l
- ieu de savoir et de vie. Le film s’invite au fil des saisons et de l’a
- nnée scolaire dans la vie de ces enfants\, de leur unique enseignante et 
- de leurs familles qui\, chaque année\, font face à la même question : f
- aute d’un nombre suffisant d’élèves\, l’école fermera-t-elle ?
-URL:https://www.pathe.fr/fr/films-evenements/ma-toute-petite-ecole-52179
+SUMMARY:LIZ ET L OISEAU BLEU
+DTSTART:20190417T040000Z
+DTEND:20190417T040000Z
+UID:liz-et-l-oiseau-bleu@pathe.fr
+DESCRIPTION:Une émouvante et délicate histoire d’amitié entre deu
+ x lycéennes\, Nozomi et Mizore\, toutes deux musiciennes\, aussi proche
+ s que différentes...Nozomi est une jeune femme extravertie et très po
+ pulaire auprès de ses camarades de classe\, doublée d’une talentueu
+ se flûtiste. Mizore\, plus discrète et timide\, joue du hautbois.
+URL:https://www.pathe.fr/fr/films-evenements/liz-et-l-oiseau-bleu
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Une année italienne
@@ -1944,18 +1999,6 @@ DESCRIPTION:Septembre 2007. Fred\, jeune Suédoise de dix-sept ans\, emmé
   doutes\, et soumettent leur amitié à rude épreuve. Cette année du bac
   les marquera pour toujours.
 URL:https://www.pathe.fr/fr/films-evenements/une-annee-italienne-49047
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Les roches rouges
-DTSTART:20260923T040000Z
-DTEND:20260923T040000Z
-UID:les-roches-rouges-52759@pathe.fr
-DESCRIPTION:Sur la Côte d’Azur\, deux bandes d’enfants s’affrontent
-  à leur jeu favori : sauter des rochers rouges de la Méditerranée.<br/>
- Géo\, 5 ans à peine\, découvre le temps d’un été un monde où l’a
- mitié se mêle à la rivalité\, et où les premiers élans du cœur devi
- ennent source de tensions.
-URL:https://www.pathe.fr/fr/films-evenements/les-roches-rouges-52759
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L ECOLE DU BOUT DU MONDE
@@ -2026,13 +2069,12 @@ SUMMARY:Parents malgré eux
 DTSTART:20270217T040000Z
 DTEND:20270217T040000Z
 UID:parents-malgre-eux-54740@pathe.fr
-DESCRIPTION:Flo et Seb\, un couple de trentenaires passionnés\, fêtards 
- et un peu égoïstes sur les bords\, voient leurs vies bouleversées par l
- e destin : ils n’ont jamais rêvé\, ni même envisagé d’être parent
- s\, et pourtant\, inexplicablement\, ils se réveillent un matin avec troi
- s enfants de 6\,10 et 13 ans qui les appellent papa et maman. Tout faire p
- our revenir à leur "heureuse" vie d'avant\, va devenir leur seul objectif
- .
+DESCRIPTION:Seb et Flo\, un couple de quarantenaires fêtards et égoïste
+ s\, n’ont jamais rêvé\, ni même envisagé\, de devenir parents. Un be
+ au matin\, ils voient leur vie totalement bouleversée quand trois enfants
+  de 6\, 10 et 13 ans surgissent mystérieusement dans leur vie en les appe
+ lant papa et maman. <br/>Tout faire pour revenir à leur "heureuse" vie d
+ ’avant va devenir leur seul objectif…
 URL:https://www.pathe.fr/fr/films-evenements/parents-malgre-eux-54740
 END:VEVENT
 BEGIN:VEVENT
@@ -2181,8 +2223,8 @@ URL:https://www.pathe.fr/fr/films-evenements/juste-une-mise-aux-points-569
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le Teckel
-DTSTART:20270127T040000Z
-DTEND:20270127T040000Z
+DTSTART:20270317T040000Z
+DTEND:20270317T040000Z
 UID:le-teckel-55376@pathe.fr
 DESCRIPTION:Guy Farkas\, alias Le Teckel\, est une légende vivante des ve
  ntes pharmaceutiques : lunettes Aviator\, gabardine impeccable\, il fait t
@@ -2329,6 +2371,23 @@ UID:elsinore-55208@pathe.fr
 DESCRIPTION:La vie de l’acteur écossais Ian Charleson (1949-1990)\, ré
  vélé par son interprétation d’Eric Liddell dans Les Chariots de feu.
 URL:https://www.pathe.fr/fr/films-evenements/elsinore-55208
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gilles United
+DTSTART:20270113T040000Z
+DTEND:20270113T040000Z
+UID:gilles-united-56301@pathe.fr
+DESCRIPTION:Gilles Le Diben\, moniteur d’auto-école\, fan de football\,
+  a toujours rêvé d’une carrière professionnelle en Angleterre\, à la
+  manière de Cantona. Mais il se retrouve à superviser des démarrages en
+  côte sur les routes de Bretagne. Sa passion exaspère sa fille\, qui l
+ ’évite\, et sa femme\, directrice de l’auto-école\, contrainte de le
+  licencier avant de le quitter. Mais Gilles ne compte pas se laisser abatt
+ re. Pour regagner l’amour des siens et briller à nouveau à leurs yeux
+ \, il décide de tout reprendre à zéro… et de devenir enfin le grand j
+ oueur de football qu’il a toujours rêvé d’être. À 41 ans. Bientôt
+  42.
+URL:https://www.pathe.fr/fr/films-evenements/gilles-united-56301
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le chat chapeauté
@@ -2704,6 +2763,36 @@ DESCRIPTION:New York\, fin des années 1980\, Jimmy George (Rami Malek)\,
 URL:https://www.pathe.fr/fr/films-evenements/the-man-i-love-52740
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Le lièvre
+DTSTART:20261202T040000Z
+DTEND:20261202T040000Z
+UID:le-lievre-56539@pathe.fr
+DESCRIPTION:Lièvre pour un champion de course de fond qui ne cesse de l
+ ’humilier\, Ian se lance dans une course clandestine où des centaines d
+ e participants courent jusqu’à l’épuisement. À la clé\, une somme 
+ qui pourrait changer la vie de sa famille. Dans un jeu où s’arrêter m
+ ène à la mort\, le passé qu’il tente de fuir semble le rattraper…
+URL:https://www.pathe.fr/fr/films-evenements/le-lievre-56539
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Everest: The Other Side
+DTSTART:20270113T040000Z
+DTEND:20270113T040000Z
+UID:everest-the-other-side-57198@pathe.fr
+DESCRIPTION:Les skieurs-alpinistes de haut niveau Jim Morrison et Hilaree 
+ Nelson sont tombés profondément amoureux alors qu’ils s’imposaient a
+ u sommet de leur discipline. Leur ambition s’est muée en un rêve commu
+ n : gravir la face nord de l’Everest puis la redescendre à ski. Il s’
+ agit de l’ascension la plus difficile et la plus dangereuse de la montag
+ ne\, ainsi qu’une des descentes à ski les plus convoitées au monde. De
+ s milliers de personnes ont atteint le sommet de l’Everest par l’arêt
+ e sud-est\, au Népal\, mais seules quelques-unes y sont parvenues par cet
+ te voie. Déjà connus pour leurs exploits extraordinaires en montagne et 
+ marqués par les épreuves et les pertes qui ont jalonné leur parcours\, 
+ Morrison et Nelson jouent tout sur ce défi hors norme.
+URL:https://www.pathe.fr/fr/films-evenements/everest-the-other-side-57198
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:You Can See Everything
 DTSTART:20261230T040000Z
 DTEND:20261230T040000Z
@@ -2730,6 +2819,20 @@ URL:https://www.pathe.fr/fr/films-evenements/angry-birds-la-grande-envolee
  -47876
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ben'imana
+DTSTART:20270203T040000Z
+DTEND:20270203T040000Z
+UID:ben-imana-52978@pathe.fr
+DESCRIPTION:Rwanda\, 2012. Après le génocide des Tutsis\, des tribunaux 
+ populaires sont mis en place pour apporter justice et réconciliation.<br/
+ >Vénéranda\, survivante\, est convaincue de la nécessité de ces procè
+ s. Malgré les pressions\, elle organise des séances de discussion entre 
+ victimes et familles de bourreaux.<br/>Mais lorsqu’elle apprend la gross
+ esse inattendue de sa fille\, elle doit faire face à ses propres contradi
+ ctions et aux parts sombres de son passé.
+URL:https://www.pathe.fr/fr/films-evenements/ben-imana-52978
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bunker
 DTSTART:20270127T040000Z
 DTEND:20270127T040000Z
@@ -2746,22 +2849,11 @@ URL:https://www.pathe.fr/fr/films-evenements/bunker-56174
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Démocratie maintenant
-DTSTART:20270303T040000Z
-DTEND:20270303T040000Z
+DTSTART:20270317T040000Z
+DTEND:20270317T040000Z
 UID:democratie-maintenant-55279@pathe.fr
 DESCRIPTION:None
 URL:https://www.pathe.fr/fr/films-evenements/democratie-maintenant-55279
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:En haut de la pile
-DTSTART:20270106T040000Z
-DTEND:20270106T040000Z
-UID:en-haut-de-la-pile-52122@pathe.fr
-DESCRIPTION:Arthur et Maxime rêvent d’être parents\, quitte à devenir
-  hors la loi. Leurs proches décident de s’en mêler\, chacun avec ses c
- onvictions et ses idées.... Le problème\, c'est qu'elles ne sont pas tou
- tes bonnes !
-URL:https://www.pathe.fr/fr/films-evenements/en-haut-de-la-pile-52122
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gibier
@@ -2852,6 +2944,20 @@ DESCRIPTION:Tsubasa et Gyotaro\, deux jeunes garçons de huit ans\, devien
  récit délicat et poignant d’une amitié dont l’écho traverse les an
  nées.
 URL:https://www.pathe.fr/fr/films-evenements/un-monde-entre-nous-52668
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La La Land
+DTSTART:20261209T040000Z
+DTEND:20261209T040000Z
+UID:la-la-land@pathe.fr
+DESCRIPTION:Au cœur de Los Angeles\, une actrice en devenir prénommée M
+ ia sert des cafés entre deux auditions. De son côté\, Sebastian\, pass
+ ionné de jazz\, joue du piano dans des clubs miteux pour assurer sa subsi
+ stance. Tous deux sont bien loin de la vie rêvée à laquelle ils aspire
+ nt…Le destin va réunir ces doux rêveurs\, mais leur coup de foudre ré
+ sistera-t-il aux tentations\, aux déceptions\, et à la vie trépidante d
+ ’Hollywood ?
+URL:https://www.pathe.fr/fr/films-evenements/la-la-land
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Léo\, le chant des océans
@@ -3090,12 +3196,12 @@ SUMMARY:Chercheurs
 DTSTART:20270113T040000Z
 DTEND:20270113T040000Z
 UID:chercheurs-55499@pathe.fr
-DESCRIPTION:Agathe\, 23 ans\, chimiste brillante et passionné\, rejoint u
- n prestigieux laboratoire parisien pour sa thèse. Son rêve de devenir un
- e grande chercheuse est en passe de devenir réalité\, mais elle va devoi
- r composer avec une directrice de thèse toxique et des collègues hostile
- s. Dont le flamboyant Charles\, qui ne compte pas lui rendre la vie facile
- …
+DESCRIPTION:Agathe\, 23 ans\, chimiste brillante et passionnée\, rejoint 
+ un prestigieux laboratoire parisien pour sa thèse. Son rêve de devenir u
+ ne grande chercheuse est en passe de devenir réalité mais elle va devoir
+  composer avec une directrice de thèse autoritaire et des collègues host
+ iles. Dont le flamboyant Charles qui ne compte pas lui rendre la vie facil
+ e…
 URL:https://www.pathe.fr/fr/films-evenements/chercheurs-55499
 END:VEVENT
 BEGIN:VEVENT
@@ -3177,6 +3283,17 @@ URL:https://www.pathe.fr/fr/films-evenements/plus-de-bruit-mano-negra-5616
  5
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Roma elastica
+DTSTART:20261223T040000Z
+DTEND:20261223T040000Z
+UID:roma-elastica-52820@pathe.fr
+DESCRIPTION:1982. Eddie est une actrice qui a eu son heure de gloire amér
+ icaine. Accompagnée de Valentina\, sa fidèle maquilleuse\, elle accepte 
+ le rôle principal d’un film de science-fiction tourné à Rome\, qui po
+ urrait bien être son ultime film…
+URL:https://www.pathe.fr/fr/films-evenements/roma-elastica-52820
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The last pickpocket in New York
 DTSTART:20261230T040000Z
 DTEND:20261230T040000Z
@@ -3204,6 +3321,97 @@ DESCRIPTION:À travers cinq portraits de ses proches\, autant de figures d
   pays marqué par la répression politique mais porté sans relâche par l
  e désir de liberté et l’espoir d’une révolution.
 URL:https://www.pathe.fr/fr/films-evenements/viendra-la-revolution-52915
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Witch on the Holy Night
+DTSTART:20270127T040000Z
+DTEND:20270127T040000Z
+UID:witch-on-the-holy-night-56050@pathe.fr
+DESCRIPTION:On raconte que deux sorcières vivaient dans un manoir sur la 
+ colline…
+URL:https://www.pathe.fr/fr/films-evenements/witch-on-the-holy-night-56050
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Le château d'Arioka
+DTSTART:20270127T040000Z
+DTEND:20270127T040000Z
+UID:le-chateau-d-arioka-52328@pathe.fr
+DESCRIPTION:Dans le Japon féodal\, le seigneur Murashige se retranche dan
+ s son château et y fait prisonnier son ennemi\, le stratège Kanbei\, qu
+ ’il décide d’épargner. Au fil des saisons\, des crimes inexpliqués 
+ viennent troubler l’ordre des lieux\; Murashige mène l’enquête\, mai
+ s se heurte chaque fois à une pièce manquante que seul Kanbei\, depuis s
+ a cellule\, semble capable de déchiffrer. Entre méfiance et emprise\, le
+ ur relation se transforme\, tandis que de nouveaux meurtres surviennent et
+  que Murashige perd peu à peu le contrôle de ce qui se joue dans son pro
+ pre château…
+URL:https://www.pathe.fr/fr/films-evenements/le-chateau-d-arioka-52328
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vesna
+DTSTART:20270120T040000Z
+DTEND:20270120T040000Z
+UID:vesna-55009@pathe.fr
+DESCRIPTION:En Ukraine occupée\, les Russes interdisent d’enterrer les 
+ civils ukrainiens exécutés. Andryï\, prêtre de 35 ans\, voit son égli
+ se transformée en morgue. Contraint d'y stocker les corps avant leur disp
+ arition en fosses communes\, il résiste en secret : il identifie les mort
+ s et les rend à leurs familles pour leur offrir une sépulture digne. Mai
+ s l'hiver gèle la terre et la menace grandit. Comment continuer à résis
+ ter ?
+URL:https://www.pathe.fr/fr/films-evenements/vesna-55009
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rédemptions
+DTSTART:20270106T040000Z
+DTEND:20270106T040000Z
+UID:redemptions-52230@pathe.fr
+DESCRIPTION:Lorsque Marcel est contraint d'accepter une dernière mission
+ \, il déclenche une chaine d’évènements qui bouleverse plusieurs vies
+ . De Montréal à Paris\, chacun devra trouver le courage d'aimer\, de par
+ donner et\, peut-être\, de se racheter.
+URL:https://www.pathe.fr/fr/films-evenements/redemptions-52230
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Une famille de Singapour
+DTSTART:20261223T040000Z
+DTEND:20261223T040000Z
+UID:une-famille-de-singapour-54395@pathe.fr
+DESCRIPTION:Singapour\, aujourd’hui.<br/>Junyang\, 21 ans\, est amoureux
+  d’une jeune fille timide et rêve sa vie sans accomplir grand-chose.<br
+ />Son père\, un veuf qui travaille dur pour les faire vivre\, courtise un
+ e femme exubérante.<br/>Ensemble\, les deux générations devront cohabit
+ er et réinventer une famille.
+URL:https://www.pathe.fr/fr/films-evenements/une-famille-de-singapour-5439
+ 5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La deuxième fille
+DTSTART:20270127T040000Z
+DTEND:20270127T040000Z
+UID:la-deuxieme-fille-54498@pathe.fr
+DESCRIPTION:Une jeune Chinoise grandit de ses 6 ans à ses 18 ans entre tr
+ ois familles\, qui lui donnent chacune un nouveau nom et une nouvelle vie.
+  En quête d'appartenance et d'amour\, elle doit affronter le poids de son
+  passé et l'incertitude de son avenir\, jusqu'à ce qu'elle trouve sa pro
+ pre voie.
+URL:https://www.pathe.fr/fr/films-evenements/la-deuxieme-fille-54498
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Le journal d'une femme de chambre
+DTSTART:20270120T040000Z
+DTEND:20270120T040000Z
+UID:le-journal-d-une-femme-de-chambre-52944@pathe.fr
+DESCRIPTION:Gianina\, jeune roumaine\, travaille comme employée de maison
+  dans une famille bourgeoise bordelaise. Elle répète le soir avec une tr
+ oupe de théâtre amateur le rôle d’une soubrette dans une adaptation d
+ u Journal d’une femme de chambre d’Octave Mirbeau. Au quotidien\, elle
+  s’occupe de Louen\, le fils de ses employeurs\, tandis que sa propre fi
+ lle grandit loin d’elle\, en Roumanie. L’absence maternelle se creuse 
+ en blessure mais à l’approche de Noël\, une promesse de retrouvailles 
+ émerge.
+URL:https://www.pathe.fr/fr/films-evenements/le-journal-d-une-femme-de-cha
+ mbre-52944
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:9 temples vers le ciel
@@ -3274,18 +3482,14 @@ URL:https://www.pathe.fr/fr/films-evenements/je-vois-des-immeubles-tomber-
  comme-la-foudre-52925
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:La La Land
-DTSTART:20261209T040000Z
-DTEND:20261209T040000Z
-UID:la-la-land@pathe.fr
-DESCRIPTION:Au cœur de Los Angeles\, une actrice en devenir prénommée M
- ia sert des cafés entre deux auditions. De son côté\, Sebastian\, pass
- ionné de jazz\, joue du piano dans des clubs miteux pour assurer sa subsi
- stance. Tous deux sont bien loin de la vie rêvée à laquelle ils aspire
- nt…Le destin va réunir ces doux rêveurs\, mais leur coup de foudre ré
- sistera-t-il aux tentations\, aux déceptions\, et à la vie trépidante d
- ’Hollywood ?
-URL:https://www.pathe.fr/fr/films-evenements/la-la-land
+SUMMARY:Le procès
+DTSTART:20261223T040000Z
+DTEND:20261223T040000Z
+UID:le-proces-55498@pathe.fr
+DESCRIPTION:Après 14 ans\, Hein revient dans son village insulaire\, mais
+  la communauté ne le reconnaît pas et exige un procès pour prouver son 
+ identité.
+URL:https://www.pathe.fr/fr/films-evenements/le-proces-55498
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Muyi\, la légende du village des femmes
@@ -3316,15 +3520,40 @@ DESCRIPTION:Yuri\, architecte divorcée\, rend visite à son ancienne bell
 URL:https://www.pathe.fr/fr/films-evenements/quelques-jours-a-nagi-52327
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Roma elastica
-DTSTART:20261223T040000Z
-DTEND:20261223T040000Z
-UID:roma-elastica-52820@pathe.fr
-DESCRIPTION:1982. Eddie est une actrice qui a eu son heure de gloire amér
- icaine. Accompagnée de Valentina\, sa fidèle maquilleuse\, elle accepte 
- le rôle principal d’un film de science-fiction tourné à Rome\, qui po
- urrait bien être son ultime film…
-URL:https://www.pathe.fr/fr/films-evenements/roma-elastica-52820
+SUMMARY:Un cœur fidèle
+DTSTART:20270106T040000Z
+DTEND:20270106T040000Z
+UID:un-coeur-fidele-54861@pathe.fr
+DESCRIPTION:Depuis qu’une ordonnance d’éloignement a été prononcée
+  contre son père\, Carmela ne peut le voir que dans un espace de rencontr
+ e\, sous surveillance. Lui qu’elle adore est accusé de violences contre
+  sa mère. Prise entre un conflit familial qui la dépasse et des adultes 
+ qui ne l’écoutent pas\, Carmela doit faire un choix qu’aucun enfant n
+ e devrait avoir à faire.
+URL:https://www.pathe.fr/fr/films-evenements/un-coeur-fidele-54861
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:A Family
+DTSTART:20270127T040000Z
+DTEND:20270127T040000Z
+UID:a-family-56540@pathe.fr
+DESCRIPTION:Pris dans les feux croisés du divorce de leurs parents\, Nina
+  et Eli se réfugient chacun dans leur propre monde\, déchirés entre loy
+ auté\, colère et désir d’être vus.
+URL:https://www.pathe.fr/fr/films-evenements/a-family-56540
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:L'invitée
+DTSTART:20270120T040000Z
+DTEND:20270120T040000Z
+UID:l-invitee-54863@pathe.fr
+DESCRIPTION:Karl et Emilie réunissent leurs proches dans un hôtel de lux
+ e sur la côte pour le baptême de leur nouveau-né. La veille de la cél
+ ébration\, Karl voit soudain débarquer Vibeke\, sa mère\, qui n’est p
+ as invitée et avec qui il a rompu tout contact depuis plusieurs années. 
+ Au fil du week-end\, la tension monte\, de vieilles blessures refont surfa
+ ce et vont venir troubler la fête.
+URL:https://www.pathe.fr/fr/films-evenements/l-invitee-54863
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blaise
@@ -3352,28 +3581,87 @@ DESCRIPTION:La vidéo virale d’une artiste bulgare de 8 ans\, prodige de
 URL:https://www.pathe.fr/fr/films-evenements/nina-roza-54504
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Rédemptions
-DTSTART:20270106T040000Z
-DTEND:20270106T040000Z
-UID:redemptions-52230@pathe.fr
-DESCRIPTION:Lorsque Marcel est contraint d'accepter une dernière mission
- \, il déclenche une chaine d’évènements qui bouleverse plusieurs vies
- . De Montréal à Paris\, chacun devra trouver le courage d'aimer\, de par
- donner et\, peut-être\, de se racheter.
-URL:https://www.pathe.fr/fr/films-evenements/redemptions-52230
+SUMMARY:Six mois dans la maison rose et bleue
+DTSTART:20261216T040000Z
+DTEND:20261216T040000Z
+UID:six-mois-dans-la-maison-rose-et-bleue-54487@pathe.fr
+DESCRIPTION:Mexico\, début des années 90. Bruno grandit dans une famille
+  joyeuse et insouciante. Le jour de ses onze ans\, il apprend que son pèr
+ e est malade\, mais tout le monde continue à chanter et danser pour conju
+ rer le sort\, comme dans une chanson de salsa.<br/>Trente ans plus tard\, 
+ Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose
+  et bleue de son enfance.
+URL:https://www.pathe.fr/fr/films-evenements/six-mois-dans-la-maison-rose-
+ et-bleue-54487
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Une famille de Singapour
-DTSTART:20261223T040000Z
-DTEND:20261223T040000Z
-UID:une-famille-de-singapour-54395@pathe.fr
-DESCRIPTION:Singapour\, aujourd’hui.<br/>Junyang\, 21 ans\, est amoureux
-  d’une jeune fille timide et rêve sa vie sans accomplir grand-chose.<br
- />Son père\, un veuf qui travaille dur pour les faire vivre\, courtise un
- e femme exubérante.<br/>Ensemble\, les deux générations devront cohabit
- er et réinventer une famille.
-URL:https://www.pathe.fr/fr/films-evenements/une-famille-de-singapour-5439
- 5
+SUMMARY:Autostop
+DTSTART:20270113T040000Z
+DTEND:20270113T040000Z
+UID:autostop-56429@pathe.fr
+DESCRIPTION:Pendant des années\, Floriane a enregistré ses conversations
+  avec les automobilistes qui l’ont prise en autostop. Aujourd’hui\, el
+ le rejoue ces situations avec deux comédiens\, qui reprennent mot pour mo
+ t les échanges à l’aide d’une oreillette. Entre situations cocasses
+ \, frissons d’inquiétude et éclats de grâce\, ils vont ensemble faire
+  émerger la poésie de ces instants éphémères\, interroger notre capac
+ ité à faire confiance à des inconnus\, et explorer le rapport entre fic
+ tion et documentaire.
+URL:https://www.pathe.fr/fr/films-evenements/autostop-56429
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fantasy
+DTSTART:20270113T040000Z
+DTEND:20270113T040000Z
+UID:fantasy-50817@pathe.fr
+DESCRIPTION:Slovénie. Mihrije\, Sina et Jasna sont trois amies inséparab
+ les d’une vingtaine d'années. Chacune à leur façon\, elles refusent d
+ e se conformer au système patriarcal dans lequel elles ont grandi. Lorsqu
+ 'elles rencontrent Fantasy\, une femme libre et transgenre\, leur monde va
+ cille et le trio ne sera plus jamais le même...
+URL:https://www.pathe.fr/fr/films-evenements/fantasy-50817
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Les amants de Pyongyang
+DTSTART:20270127T040000Z
+DTEND:20270127T040000Z
+UID:les-amants-de-pyongyang-52185@pathe.fr
+DESCRIPTION:Gwang-jang\, l’immense place au cœur de Pyongyang en Corée
+  du Nord\, est désertique en hiver. Seul Isak Borg y pédale à s’en br
+ ûler les poumons. Le diplomate a demandé à prolonger son mandat à l’
+ ambassade de Suède\, ignorant les mises en garde de son interprète\, Mye
+ ong-jun. Isak est amoureux et son but est de rester secrètement auprès d
+ e Bok-joo. Mais peu à peu\, cet amour interdit attire l’attention des a
+ utorités…
+URL:https://www.pathe.fr/fr/films-evenements/les-amants-de-pyongyang-52185
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Peleliu : Guerre au paradis
+DTSTART:20270120T040000Z
+DTEND:20270120T040000Z
+UID:peleliu-guerre-au-paradis-53406@pathe.fr
+DESCRIPTION:Japon\, 1944. <br/>10 000 soldats japonais débarquent sur l'
+ île de Peleliu.<br/>Tamaru\, un aspirant mangaka de 21 ans\, est enrôlé
+  malgré lui dans le conflit\, tout comme Yoshiki avec qui il va se lier d
+ 'amitié. Ensemble\, ils s'accrochent à la vie au coeur de cette guerre d
+ 'usure. Isolés en plein Pacifique\, les soldats japonais sont livrés à 
+ eux-mêmes tandis que le conflit mondial touche à sa fin.
+URL:https://www.pathe.fr/fr/films-evenements/peleliu-guerre-au-paradis-534
+ 06
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ceux qui tiennent la laisse
+DTSTART:20270120T040000Z
+DTEND:20270120T040000Z
+UID:ceux-qui-tiennent-la-laisse-52180@pathe.fr
+DESCRIPTION:Au soir de la présidence d’Emmanuel Macron\, CEUX QUI TIENN
+ ENT LA LAISSE dresse le bilan de la « Start-up Nation ». À travers l’
+ ascension de Xavier Niel\, Patrick Drahi et d’une nouvelle génération 
+ de milliardaires\, il enquête sur les liens entre argent\, politique et m
+ édias\, et dévoile les rouages d’un capitalisme qui prospère sur les 
+ crises qu’il contribue à produire.
+URL:https://www.pathe.fr/fr/films-evenements/ceux-qui-tiennent-la-laisse-5
+ 2180
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hot Spot
@@ -3387,27 +3675,19 @@ DESCRIPTION:Dans une société dominée par une IA\, un détective privé
 URL:https://www.pathe.fr/fr/films-evenements/hot-spot-53015
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Le procès
-DTSTART:20261223T040000Z
-DTEND:20261223T040000Z
-UID:le-proces-55498@pathe.fr
-DESCRIPTION:Après 14 ans\, Hein revient dans son village insulaire\, mais
-  la communauté ne le reconnaît pas et exige un procès pour prouver son 
- identité.
-URL:https://www.pathe.fr/fr/films-evenements/le-proces-55498
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Un cœur fidèle
-DTSTART:20270106T040000Z
-DTEND:20270106T040000Z
-UID:un-coeur-fidele-54861@pathe.fr
-DESCRIPTION:Depuis qu’une ordonnance d’éloignement a été prononcée
-  contre son père\, Carmela ne peut le voir que dans un espace de rencontr
- e\, sous surveillance. Lui qu’elle adore est accusé de violences contre
-  sa mère. Prise entre un conflit familial qui la dépasse et des adultes 
- qui ne l’écoutent pas\, Carmela doit faire un choix qu’aucun enfant n
- e devrait avoir à faire.
-URL:https://www.pathe.fr/fr/films-evenements/un-coeur-fidele-54861
+SUMMARY:Jean Cocteau
+DTSTART:20261007T040000Z
+DTEND:20261007T040000Z
+UID:jean-cocteau-55264@pathe.fr
+DESCRIPTION:Bien avant que la célébrité ne soit considérée comme une 
+ forme d’art\, le poète\, dramaturge\, artiste visuel et cinéaste aux m
+ ultiples facettes Jean Cocteau envisageait son destin artistique entre obs
+ curité et renommée. Tissant les écrits et témoignages enregistrés du 
+ légendaire Français avec de riches archives\, Lisa Immordino Vreeland li
+ vre avec "Jean Cocteau" le portrait sensible d’une vie guidée par l’
+ élan créatif\, et d’une oeuvre profondément liée à ses extases comm
+ e à ses tourments.
+URL:https://www.pathe.fr/fr/films-evenements/jean-cocteau-55264
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:007 SPECTRE
@@ -3521,16 +3801,6 @@ DESCRIPTION:Tom est un menteur compulsif\, condamné à trois ans ferme po
   ne s’entend plus. À sa sortie\, Tom est persuadé qu’il n’aura jam
  ais à honorer sa promesse. Mais rien ne va se passer comme prévu…
 URL:https://www.pathe.fr/fr/films-evenements/a-double-tour-54868
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A Family
-DTSTART:20270127T040000Z
-DTEND:20270127T040000Z
-UID:a-family-56540@pathe.fr
-DESCRIPTION:Pris dans les feux croisés du divorce de leurs parents\, Nina
-  et Eli se réfugient chacun dans leur propre monde\, déchirés entre loy
- auté\, colère et désir d’être vus.
-URL:https://www.pathe.fr/fr/films-evenements/a-family-56540
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Aïsha ne peut plus s’envoler
@@ -3765,39 +4035,6 @@ DESCRIPTION:Après avoir acheté par erreur deux chaussures du pied droit
   chaussure gauche manquante. Un voyage inattendu de courage\, d’amitié 
  et de découverte de soi.
 URL:https://www.pathe.fr/fr/films-evenements/atlas-de-l-univers-55063
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AUDITION
-DTSTART:20020306T040000Z
-DTEND:20020306T040000Z
-UID:audition@pathe.fr
-DESCRIPTION:Shigeharu Aoyama\, un producteur de films\, veuf depuis sept a
- ns\, accepte sur les conseils de son collègue Yoshikawa\, d’organiser u
- ne audition pour un film imaginaire afin de trouver une nouvelle épouse. 
- Il déniche la perle rare en la personne d’Asami Yamasa­ki\, une jeune 
- femme douce et intelligente. Il en tombe aussitôt amoureux et\, sans lui 
- révéler son subterfuge\, commence à entretenir une relation avec elle. 
- Lors d’une escapade au bord de l’océan\, Asami disparaît. L’enquê
- te d’Aoyama révèle un angoissant secret : la disparition et le meurtre
-  de plusieurs personnes. Alors qu’il commence à comprendre la véritabl
- e personnalité d’Asami\, celle-ci réapparaît et tout bascule dans le 
- cauchemar.
-URL:https://www.pathe.fr/fr/films-evenements/audition
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Autostop
-DTSTART:20270113T040000Z
-DTEND:20270113T040000Z
-UID:autostop-56429@pathe.fr
-DESCRIPTION:Pendant des années\, Floriane a enregistré ses conversations
-  avec les automobilistes qui l’ont prise en autostop. Aujourd’hui\, el
- le rejoue ces situations avec deux comédiens\, qui reprennent mot pour mo
- t les échanges à l’aide d’une oreillette. Entre situations cocasses
- \, frissons d’inquiétude et éclats de grâce\, ils vont ensemble faire
-  émerger la poésie de ces instants éphémères\, interroger notre capac
- ité à faire confiance à des inconnus\, et explorer le rapport entre fic
- tion et documentaire.
-URL:https://www.pathe.fr/fr/films-evenements/autostop-56429
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Avant/Après
@@ -4108,20 +4345,6 @@ URL:https://www.pathe.fr/fr/films-evenements/c-est-arrive-pres-de-chez-vou
  s
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ceux qui tiennent la laisse
-DTSTART:20270120T040000Z
-DTEND:20270120T040000Z
-UID:ceux-qui-tiennent-la-laisse-52180@pathe.fr
-DESCRIPTION:Au soir de la présidence d’Emmanuel Macron\, CEUX QUI TIENN
- ENT LA LAISSE dresse le bilan de la « Start-up Nation ». À travers l’
- ascension de Xavier Niel\, Patrick Drahi et d’une nouvelle génération 
- de milliardaires\, il enquête sur les liens entre argent\, politique et m
- édias\, et dévoile les rouages d’un capitalisme qui prospère sur les 
- crises qu’il contribue à produire.
-URL:https://www.pathe.fr/fr/films-evenements/ceux-qui-tiennent-la-laisse-5
- 2180
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Charlie et la chocolaterie (2005)
 DTSTART:20050713T040000Z
 DTEND:20050713T040000Z
@@ -4151,6 +4374,18 @@ DESCRIPTION:Charlotte Cardin nous ouvre les portes de Midnight\, mon amour
  ’album\, une semaine avant sa sortie\, exclusivement au cinéma.
 URL:https://www.pathe.fr/fr/films-evenements/charlotte-cardin-midnight-mon
  -amour-le-film-57177
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ciné-brunch du Pathé la Joliette
+DTSTART:20261203T040000Z
+DTEND:20261203T040000Z
+UID:cine-brunch-du-pathe-la-joliette-19890@pathe.fr
+DESCRIPTION:Le Pathé la Joliette vous donne rendez-vous pour un film surp
+ rise en avant-première en salle Cocoon suivi d'un brunch. Une place de ci
+ néma au tarif habituel + un brunch à 22 euros\, à réserver directement
+  sur notre site\, dans la limite de 50 places disponibles
+URL:https://www.pathe.fr/fr/films-evenements/cine-brunch-du-pathe-la-jolie
+ tte-19890
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ciné Hits : Le père Noël est une ordure
@@ -4340,6 +4575,22 @@ URL:https://www.pathe.fr/fr/films-evenements/connaissance-du-monde-coree-d
  u-sud-54886
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Connaissance du Monde - Le Japon
+DTSTART:20261117T040000Z
+DTEND:20261117T040000Z
+UID:connaissance-du-monde-le-japon-54430@pathe.fr
+DESCRIPTION:Partons marcher les 1 200km du pèlerinage bouddhiste et circu
+ laire des 88 temples de Shikoku\, le Compostelle nippon. Entre rizières e
+ t montagnes sacrées recouvertes de jungles\, partons découvrir cette îl
+ e aux multiples facettes et rencontrer ses habitants. Profitons-en pour al
+ ler visiter la fascinante Kyoto\, ses temples séculaires et ses ruelles d
+ u quartier de Gion... Rejoignons Nara : des parcs remplis de daims et un b
+ ouddha immense avant de découvrir la vibrante Osaka\, qui accueil l'expos
+ ition unviverselle.
+URL:https://www.pathe.fr/fr/films-evenements/connaissance-du-monde-le-japo
+ n-54430
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Connaissance du Monde - Les Îles Eoliennes
 DTSTART:20270121T040000Z
 DTEND:20270121T040000Z
@@ -4369,18 +4620,6 @@ DESCRIPTION:André vous entraîne dans la danse et les histoires de l'Arge
   dans les milongas clôt l'aventure.
 URL:https://www.pathe.fr/fr/films-evenements/connaissance-du-monde-viva-ar
  gentina-54626
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cosmic Samson (Version Malayalam)
-DTSTART:20261125T040000Z
-DTEND:20261125T040000Z
-UID:cosmic-samson-version-malayalam-57154@pathe.fr
-DESCRIPTION:Pour un simple livreur de pizzas\, la journée s'annonçait ba
- nale. Mais lorsque des forces mystérieuses l'entraînent dans un monde fa
- ntastique caché\, il se retrouve lancé dans une aventure épique qui dé
- passe tout ce qu'il aurait pu rêver.
-URL:https://www.pathe.fr/fr/films-evenements/cosmic-samson-version-malayal
- am-57154
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:COUP DE FOUDRE A NOTTING HILL
@@ -4683,28 +4922,6 @@ DESCRIPTION:Dans un futur proche\, des hordes d'extraterrestres ont livré
 URL:https://www.pathe.fr/fr/films-evenements/edge-of-tomorrow
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Edward aux mains d'argent
-DTSTART:19910410T040000Z
-DTEND:19910410T040000Z
-UID:edward-aux-mains-d-argent@pathe.fr
-DESCRIPTION:Edward Scissorhands n'est pas un garçon ordinaire. Création 
- d'un inventeur\, il a reçu un cœur pour aimer\, un cerveau pour comprend
- re. Mais son concepteur est mort avant d'avoir pu terminer son œuvre et E
- dward se retrouve avec des lames de métal et des instruments tranchants e
- n guise de doigts.
-URL:https://www.pathe.fr/fr/films-evenements/edward-aux-mains-d-argent
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Eetha (Version Hindi)
-DTSTART:20261204T040000Z
-DTEND:20261204T040000Z
-UID:eetha-version-hindi-57144@pathe.fr
-DESCRIPTION:D'origine modeste\, Vithabai Narayangaonkar a bravé les conve
- ntions pour devenir la reine du tamasha. Le destin d'une femme hors du com
- mun\, devenue une légende de la scène marathi.
-URL:https://www.pathe.fr/fr/films-evenements/eetha-version-hindi-57144
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Elégie pour les lilas
 DTSTART:20270303T040000Z
 DTEND:20270303T040000Z
@@ -4720,32 +4937,13 @@ DESCRIPTION:En octobre 2025\, la maternité des Lilas\, en Seine-Saint-Den
 URL:https://www.pathe.fr/fr/films-evenements/elegie-pour-les-lilas-56861
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ELLE ET LUI
-DTSTART:19571002T040000Z
-DTEND:19571002T040000Z
-UID:elle-et-lui@pathe.fr
-DESCRIPTION:Un playboy d’origine italienne et une ravissante chanteuse d
- e cabaret tombent éperdument amoureux au cours d’une traversée sur un 
- paquebot. Mais il est fiancé et elle doit se marier à un riche Texan. Po
- ur mettre à l'épreuve leur amour soudain\, ils décident de se séparer 
- et se donnent rendez-vous six mois plus tard au sommet de l'Empire State B
- uilding...
-URL:https://www.pathe.fr/fr/films-evenements/elle-et-lui
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Et au milieu coule une rivière
-DTSTART:19930120T040000Z
-DTEND:19930120T040000Z
-UID:et-au-milieu-coule-une-riviere-46827@pathe.fr
-DESCRIPTION:Une bourgade du Montana\, au début du siècle. Marqués par l
- ’éducation très stricte de leur père pasteur\, Norman et Paul vont su
- ivre des routes opposées. Norman\, l’aîné\, part à l’université e
- t se destine à une vie calme et rangée alors que Paul va rester au pays 
- et se laisser emporter par son goût de l’aventure. Pourtant\, la vie le
- s ramènera toujours à cette rivière\, emplie de leurs souvenirs et de l
- eur amour de la nature…
-URL:https://www.pathe.fr/fr/films-evenements/et-au-milieu-coule-une-rivier
- e-46827
+SUMMARY:Étienne Daho - Le concert au cinéma
+DTSTART:20270325T040000Z
+DTEND:20270325T040000Z
+UID:etienne-daho-le-concert-au-cinema-57227@pathe.fr
+DESCRIPTION:Plot unknown
+URL:https://www.pathe.fr/fr/films-evenements/etienne-daho-le-concert-au-ci
+ nema-57227
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:E.T. l 'extra-terrestre
@@ -4792,24 +4990,6 @@ URL:https://www.pathe.fr/fr/films-evenements/eugene-oneguine-opera-nationa
  l-de-paris-55311
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Everest: The Other Side
-DTSTART:20270113T040000Z
-DTEND:20270113T040000Z
-UID:everest-the-other-side-57198@pathe.fr
-DESCRIPTION:Les skieurs-alpinistes de haut niveau Jim Morrison et Hilaree 
- Nelson sont tombés profondément amoureux alors qu’ils s’imposaient a
- u sommet de leur discipline. Leur ambition s’est muée en un rêve commu
- n : gravir la face nord de l’Everest puis la redescendre à ski. Il s’
- agit de l’ascension la plus difficile et la plus dangereuse de la montag
- ne\, ainsi qu’une des descentes à ski les plus convoitées au monde. De
- s milliers de personnes ont atteint le sommet de l’Everest par l’arêt
- e sud-est\, au Népal\, mais seules quelques-unes y sont parvenues par cet
- te voie. Déjà connus pour leurs exploits extraordinaires en montagne et 
- marqués par les épreuves et les pertes qui ont jalonné leur parcours\, 
- Morrison et Nelson jouent tout sur ce défi hors norme.
-URL:https://www.pathe.fr/fr/films-evenements/everest-the-other-side-57198
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Evil Dead II
 DTSTART:19870708T040000Z
 DTEND:19870708T040000Z
@@ -4849,18 +5029,6 @@ URL:https://www.pathe.fr/fr/films-evenements/family-boy-version-tamoule-57
  211
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Fantasy
-DTSTART:20270113T040000Z
-DTEND:20270113T040000Z
-UID:fantasy-50817@pathe.fr
-DESCRIPTION:Slovénie. Mihrije\, Sina et Jasna sont trois amies inséparab
- les d’une vingtaine d'années. Chacune à leur façon\, elles refusent d
- e se conformer au système patriarcal dans lequel elles ont grandi. Lorsqu
- 'elles rencontrent Fantasy\, une femme libre et transgenre\, leur monde va
- cille et le trio ne sera plus jamais le même...
-URL:https://www.pathe.fr/fr/films-evenements/fantasy-50817
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Fief
 DTSTART:20270317T040000Z
 DTEND:20270317T040000Z
@@ -4871,24 +5039,6 @@ DESCRIPTION:À Nemours\, Jonas traîne avec ses potes\, Ixe\, Miskine et U
  sé\, sa réussite ravive de vieilles tensions et fragilise l'équilibre d
  u groupe\, forçant Jonas à faire un choix.
 URL:https://www.pathe.fr/fr/films-evenements/fief-56871
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fini de rire !
-DTSTART:20260923T040000Z
-DTEND:20260923T040000Z
-UID:fini-de-rire-56929@pathe.fr
-DESCRIPTION:En France\, rire des puissants est devenu un sport à risque. 
- En trente ans\, les humoristes les plus libres de la télévision et de la
-  radio ont été méthodiquement neutralisés\, marginalisés\, censurés
- \, voire virés. Dans l'audiovisuel public comme dans les médias privés
- \, le même mécanisme se répète : on tolère la satire tant qu'elle ne 
- mord pas. Dès qu'elle touche au pouvoir\, on coupe le micro. Des plateaux
-  de Canal+ aux studios de France Inter en passant par les couloirs de Fran
- ce Télévisions\, du règne de Nicolas Sarkozy à celui d'Emmanuel Macron
- \, ce documentaire retrace la mécanique d'une mise au silence qui en dit 
- long sur l'état réel de la liberté d'expression dans l'audiovisuel fran
- çais.
-URL:https://www.pathe.fr/fr/films-evenements/fini-de-rire-56929
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Flush
@@ -4966,6 +5116,25 @@ DESCRIPTION:Le général romain Maximus est le plus fidèle soutien de l'e
 URL:https://www.pathe.fr/fr/films-evenements/gladiator
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Godzilla Minus Zero / Minus Color
+DTSTART:20261210T040000Z
+DTEND:20261210T040000Z
+UID:godzilla-minus-zero-minus-color-57228@pathe.fr
+DESCRIPTION:GODZILLA MINUS ZERO/MINUS COLOR bénéficie d'une remasterisat
+ ion experte en noir et blanc\, réalisée à l'aide de techniques orthochr
+ omatiques et supervisée image par image par Takashi Yamazaki\, scénarist
+ e\, réalisateur et superviseur des effets visuels du film. Cette version 
+ est projetée exclusivement au cinéma les 11 et 13 décembre.<br/><br/>La
+  guerre a détruit le Japon. Godzilla a réduit ses ultimes espoirs à zé
+ ro. Deux ans ont passé. Depuis\, le pays se bat sans relâche pour se rel
+ ever et retrouver peu à peu une vie quotidienne. Alors que l’humanité 
+ commence enfin à renouer avec une paix difficilement acquise\, une nouvel
+ le menace surgit et anéantit tout espoir en un instant. Il n’y aura pas
+  de troisième fois. Tout s’achève ici.
+URL:https://www.pathe.fr/fr/films-evenements/godzilla-minus-zero-minus-col
+ or-57228
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Godzilla x Kong : Supernova
 DTSTART:20270324T040000Z
 DTEND:20270324T040000Z
@@ -4986,51 +5155,6 @@ DESCRIPTION:À l’occasion de son cinquième anniversaire de mariage\, Ni
  ortement amènent tout le monde à se poser la même question : a-t-il tu
  é sa femme ?
 URL:https://www.pathe.fr/fr/films-evenements/gone-girl
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Gran Torino
-DTSTART:20090225T040000Z
-DTEND:20090225T040000Z
-UID:gran-torino@pathe.fr
-DESCRIPTION:Walt Kowalski est un ancien de la guerre de Corée\, un homme 
- inflexible\, amer et pétri de préjugés surannés. Après des années de
-  travail à la chaîne\, il vit replié sur lui-même\, occupant ses journ
- ées à bricoler\, traînasser et siroter des bières. Avant de mourir\, s
- a femme exprima le voeu qu'il aille à confesse\, mais Walt n'a rien à av
- ouer\, ni personne à qui parler. Hormis sa chienne Daisy\, il ne fait con
- fiance qu'à son M-1\, toujours propre\, toujours prêt à l'usage...Ses a
- nciens voisins ont déménagé ou sont morts depuis longtemps. Son quartie
- r est aujourd'hui peuplé d'immigrants asiatiques qu'il méprise\, et Walt
-  ressasse ses haines\, innombrables - à l'encontre de ses voisins\, des a
- dos Hmong\, latinos et afro-américains "qui croient faire la loi"\, de se
- s propres enfants\, devenus pour lui des étrangers. Walt tue le temps com
- me il peut\, en attendant le grand départ\, jusqu'au jour où un ado Hmon
- g du quartier tente de lui voler sa précieuse Ford Gran Torino... Walt ti
- ent comme à la prunelle de ses yeux à cette voiture fétiche\, aussi bel
- le que le jour où il la vit sortir de la chaîne.Lorsque le jeune et timi
- de Thao tente de la lui voler sous la pression d'un gang\, Walt fait face 
- à la bande\, et devient malgré lui le héros du quartier. Sue\, la soeur
-  aînée de Thao\, insiste pour que ce dernier se rachète en travaillant 
- pour Walt. Surmontant ses réticences\, ce dernier confie au garçon des "
- travaux d'intérêt général" au profit du voisinage. C'est le début d'u
- ne amitié inattendue\, qui changera le cours de leur vie.Grâce à Thao e
- t sa gentille famille\, Walt va découvrir le vrai visage de ses voisins e
- t comprendre ce qui le lie à ces exilés\, contraints de fuir la violence
- ... comme lui\, qui croyait fermer la porte sur ses souvenirs aussi aisém
- ent qu'il enfermait au garage sa précieuse Gran Torino...
-URL:https://www.pathe.fr/fr/films-evenements/gran-torino
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Grave
-DTSTART:20170315T040000Z
-DTEND:20170315T040000Z
-UID:grave-52341@pathe.fr
-DESCRIPTION:Dans la famille de Justine\, 16 ans\, tout le monde est vété
- rinaire et végétarien. Dès son premier jour à l'école vétérinaire\,
-  Justine dévie radicalement des principes familiaux et mange de la viande
- . Les conséquences ne tardent pas et Justine révèle alors sa véritable
-  nature.
-URL:https://www.pathe.fr/fr/films-evenements/grave-52341
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Grease
@@ -5134,6 +5258,23 @@ DESCRIPTION:À Pondichéry\, un joueur rencontre une femme venue l’inter
  econdes chances.
 URL:https://www.pathe.fr/fr/films-evenements/hello-kadhal-version-tamoule-
  57181
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hidden Hills
+DTSTART:20270303T040000Z
+DTEND:20270303T040000Z
+UID:hidden-hills-57225@pathe.fr
+DESCRIPTION:Los Angeles. Laura vient de commencer à travailler comme tech
+ nicienne en lutte antiparasitaire\, avec Jason comme formateur. Elle n'aim
+ e pas ce travail\, mais elle en a besoin pour payer ses études de cosmét
+ ologie. Mira passe un week-end entre célibataires avec ses amies. Tout le
+  monde fait de son mieux pour que ce moment soit spécial et amusant\, mai
+ s le mariage à venir emplit Mira d'anxiété. Alex\, directeur d'une entr
+ eprise de pompes funèbres profondément dévoué son métier\, expérimen
+ te quelque chose de nouveau : une cérémonie où les participants assiste
+ nt à leurs propres funérailles\, conçue pour aider à guérir la dépre
+ ssion.
+URL:https://www.pathe.fr/fr/films-evenements/hidden-hills-57225
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Holy Motors
@@ -5398,20 +5539,6 @@ URL:https://www.pathe.fr/fr/films-evenements/indiana-jones-et-le-temple-ma
  udit
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Indigènes
-DTSTART:20060927T040000Z
-DTEND:20060927T040000Z
-UID:indigenes-56779@pathe.fr
-DESCRIPTION:En 1943\, alors que la France tente de se libérer de la domin
- ation nazie\, le parcours de quatre "indigènes"\, soldats oubliés de la 
- première armée française recrutée en Afrique.<br/><br/>Abdelkader\, Sa
- ïd\, Messaoud et Yassin\, réputés pour leur courage\, sont envoyés en 
- première ligne. Argent\, amour pour la France ou pour l'armée française
- \, foi en la liberté et l'égalité\, leurs motivations divergent pour un
-  même combat\, libérer la France\, les armes à la main.
-URL:https://www.pathe.fr/fr/films-evenements/indigenes-56779
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Intouchables
 DTSTART:20240731T040000Z
 DTEND:20240731T040000Z
@@ -5425,21 +5552,6 @@ DESCRIPTION:A la suite d'un accident de parapente\, Philippe\, riche arist
  ssi dingue\, drôle et forte qu'inattendue\, une relation unique qui fera 
  des étincelles et qui les rendra... Intouchables.
 URL:https://www.pathe.fr/fr/films-evenements/intouchables
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Jean Cocteau
-DTSTART:20261007T040000Z
-DTEND:20261007T040000Z
-UID:jean-cocteau-55264@pathe.fr
-DESCRIPTION:Bien avant que la célébrité ne soit considérée comme une 
- forme d’art\, le poète\, dramaturge\, artiste visuel et cinéaste aux m
- ultiples facettes Jean Cocteau envisageait son destin artistique entre obs
- curité et renommée. Tissant les écrits et témoignages enregistrés du 
- légendaire Français avec de riches archives\, Lisa Immordino Vreeland li
- vre avec "Jean Cocteau" le portrait sensible d’une vie guidée par l’
- élan créatif\, et d’une oeuvre profondément liée à ses extases comm
- e à ses tourments.
-URL:https://www.pathe.fr/fr/films-evenements/jean-cocteau-55264
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Je vis\, je ris\, je meurs
@@ -5469,6 +5581,19 @@ DESCRIPTION:Irène vit dans un petit village de montagne. Le jour\, elle e
  nore encore que cette passion va la conduire aux confins d’un monde fant
  astique et inquiétant.
 URL:https://www.pathe.fr/fr/films-evenements/j-oublierai-ton-nom-54400
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Julian et le grand carnaval
+DTSTART:20270331T040000Z
+DTEND:20270331T040000Z
+UID:julian-et-le-grand-carnaval-55205@pathe.fr
+DESCRIPTION:Les yeux grands ouverts sur le monde\, Julián va passer l'ét
+ é chez une grand-mère qu'il connaît à peine. Il découvre émerveillé
+  son appartement rempli de trésors\, son propre héritage caribéen et la
+  vibrante communauté de Brooklyn qui l'entoure. Mais plus surprenant enco
+ re\, Julián découvre qu'il est\, en réalité\, une sirène.
+URL:https://www.pathe.fr/fr/films-evenements/julian-et-le-grand-carnaval-5
+ 5205
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jurassic Park
@@ -5591,18 +5716,6 @@ DESCRIPTION:Après un parcours remarqué en festivals\, du Cinéma du rée
  ntimes\, La Conscience politique invite à découvrir l’une des voix les
   plus stimulantes de la pensée critique contemporaine.
 URL:https://www.pathe.fr/fr/films-evenements/la-conscience-politique-57051
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La deuxième fille
-DTSTART:20270127T040000Z
-DTEND:20270127T040000Z
-UID:la-deuxieme-fille-54498@pathe.fr
-DESCRIPTION:Une jeune Chinoise grandit de ses 6 ans à ses 18 ans entre tr
- ois familles\, qui lui donnent chacune un nouveau nom et une nouvelle vie.
-  En quête d'appartenance et d'amour\, elle doit affronter le poids de son
-  passé et l'incertitude de son avenir\, jusqu'à ce qu'elle trouve sa pro
- pre voie.
-URL:https://www.pathe.fr/fr/films-evenements/la-deuxieme-fille-54498
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:L'adoption
@@ -5752,22 +5865,6 @@ DESCRIPTION:Un prêcheur inquiétant poursuit dans l'Amérique rurale deux
 URL:https://www.pathe.fr/fr/films-evenements/la-nuit-du-chasseur
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:La Nuit du Trail
-DTSTART:20261207T040000Z
-DTEND:20261207T040000Z
-UID:la-nuit-du-trail-56813@pathe.fr
-DESCRIPTION:La Nuit du Trail\, c’est l’événement qui rassemble les
-  passionnés de sport et de trail\, au cinéma\, autour des plus beaux d
- ocumentaires de trail du moment.<br/><br/>4 films en avant-première. <br/
- ><br/>À travers les yeux d’athlètes tels que Mathieu Blanchard\, de Be
- n Dhiman\, ou d’athlètes amateurs\, découvre 4 histoires de sport et d
- ’aventure hors du temps.<br/><br/>Une expérience unique\, qui rassemble
- . Partagez une soirée riche en émotions avec vos proches et voyagez aux 
- quatre coins du monde pour découvrir des histoires de sport extraordinair
- es.
-URL:https://www.pathe.fr/fr/films-evenements/la-nuit-du-trail-56813
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:La petite classe
 DTSTART:20270313T040000Z
 DTEND:20270313T040000Z
@@ -5899,15 +5996,6 @@ URL:https://www.pathe.fr/fr/films-evenements/la-seance-cine-hits-spectre-1
  3531
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:La Soirée Stand-Up
-DTSTART:20260328T040000Z
-DTEND:20260328T040000Z
-UID:la-soiree-stand-up-37420@pathe.fr
-DESCRIPTION:Votre rendez-vous STAND UP !<br/>Profitez d’une soirée 100 
- % humour et 100 % bonne humeur !
-URL:https://www.pathe.fr/fr/films-evenements/la-soiree-stand-up-37420
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:La spirale
 DTSTART:20270331T040000Z
 DTEND:20270331T040000Z
@@ -5978,19 +6066,35 @@ URL:https://www.pathe.fr/fr/films-evenements/le-bonheur-est-dans-la-lutte-
  55016
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Le Bon\, la brute et le truand
+DTSTART:19680306T040000Z
+DTEND:19680306T040000Z
+UID:le-bon-la-brute-et-le-truand-4997@pathe.fr
+DESCRIPTION:Pendant la Guerre de Sécession\, trois hommes\, préférant s
+ 'intéresser à leur profit personnel\, se lancent à la recherche d'un co
+ ffre contenant 200 000 dollars en pièces d'or volés à l'armée sudiste.
+  Tuco sait que le trésor se trouve dans un cimetière\, tandis que Joe co
+ nnaît le nom inscrit sur la pierre tombale qui sert de cache. Chacun a be
+ soin de l'autre. Mais un troisième homme entre dans la course : Setenza\,
+  une brute qui n'hésite pas à massacrer femmes et enfants pour parvenir 
+ à ses fins.
+URL:https://www.pathe.fr/fr/films-evenements/le-bon-la-brute-et-le-truand-
+ 4997
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Le candidat
 DTSTART:20270217T040000Z
 DTEND:20270217T040000Z
 UID:le-candidat-57024@pathe.fr
-DESCRIPTION:À 44 ans\, Mathieu -collectionne les diplômes\, se passionne
-  pour l’IA et veut devenir maire de son village. Six ans après une cuis
- ante défaite\, il repart à la conquête de la mairie de Preuilly-sur-Cla
- ise.<br/>Sauf que cette fois\, c’est sans Guy\, son ancien colistier et 
- mentor dont il redoute les sorties de route\, et qui devient son plus sér
- ieux adversaire.<br/>Pour mettre toutes les chances de son côté\, Mathie
- u va alors faire équipe avec Galaad\, un néo-rural qui ne jure que par l
- a participation citoyenne.<br/>Et si\, au fond\, la démocratie avait enco
- re de beaux jours devant elle ?
+DESCRIPTION:À 44 ans\, Mathieu collectionne les diplômes\, se passionne 
+ pour l’IA et veut devenir maire de son village. Six ans après une cuisa
+ nte défaite\, il repart à la conquête de la mairie de Preuilly-sur-Clai
+ se.<br/>Sauf que cette fois\, c’est sans Guy\, son ancien colistier et m
+ entor dont il redoute les sorties de route\, et qui devient son plus séri
+ eux adversaire.<br/>Pour mettre toutes les chances de son côté\, Mathieu
+  va alors faire équipe avec Galaad\, un néo-rural qui ne jure que par la
+  participation citoyenne.<br/>Et si\, au fond\, la démocratie avait encor
+ e de beaux jours devant elle ?
 URL:https://www.pathe.fr/fr/films-evenements/le-candidat-57024
 END:VEVENT
 BEGIN:VEVENT
@@ -6005,22 +6109,6 @@ DESCRIPTION:Vianne et Isabelle\, deux soeurs fraîchement majeures\, voien
   juifs.
 URL:https://www.pathe.fr/fr/films-evenements/le-chant-du-rossignol-deux-so
  eurs-face-a-la-guer-14219
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le château d'Arioka
-DTSTART:20270120T040000Z
-DTEND:20270120T040000Z
-UID:le-chateau-d-arioka-52328@pathe.fr
-DESCRIPTION:Dans le Japon féodal\, le seigneur Murashige se retranche dan
- s son château et y fait prisonnier son ennemi\, le stratège Kanbei\, qu
- ’il décide d’épargner. Au fil des saisons\, des crimes inexpliqués 
- viennent troubler l’ordre des lieux\; Murashige mène l’enquête\, mai
- s se heurte chaque fois à une pièce manquante que seul Kanbei\, depuis s
- a cellule\, semble capable de déchiffrer. Entre méfiance et emprise\, le
- ur relation se transforme\, tandis que de nouveaux meurtres surviennent et
-  que Murashige perd peu à peu le contrôle de ce qui se joue dans son pro
- pre château…
-URL:https://www.pathe.fr/fr/films-evenements/le-chateau-d-arioka-52328
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le Cid (Comédie-Française)
@@ -6038,22 +6126,6 @@ DESCRIPTION:Chimène\, fille du comte Don Gomès\, et Rodrigue\, dit Le Ci
  nneur. Ce programme est un contenu Pathé Live.
 URL:https://www.pathe.fr/fr/films-evenements/le-cid-comedie-francaise-5020
  6
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le cinquième plan de La Jetée
-DTSTART:20251105T040000Z
-DTEND:20251105T040000Z
-UID:le-cinquieme-plan-de-la-jetee-48373@pathe.fr
-DESCRIPTION:Le cousin de la réalisatrice\, Jean-Henri\, se reconnaît dan
- s La Jetée de Chris Marker. Il est là de dos\, avec ses parents sur la t
- errasse d’Orly dans le cinquième plan du film. Aucun doute\, il reconna
- ît ses oreilles décollées. Et si c'est lui\, il est le héros du film\,
-  enfant... Dominique Cabrera est immédiatement happée par cette enquête
-  intime et historique \; quelle était la probabilité pour que Marker et 
- les Cabrera choisissent ce même dimanche de 1962 pour se rendre sur la je
- tée d'Orly ?
-URL:https://www.pathe.fr/fr/films-evenements/le-cinquieme-plan-de-la-jetee
- -48373
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le cuirassé Potemkine
@@ -6234,22 +6306,6 @@ DESCRIPTION:Un champion de kung-fu particulièrement intègre est assassin
 URL:https://www.pathe.fr/fr/films-evenements/le-jeu-de-la-mort-44343
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Le journal d'une femme de chambre
-DTSTART:20270120T040000Z
-DTEND:20270120T040000Z
-UID:le-journal-d-une-femme-de-chambre-52944@pathe.fr
-DESCRIPTION:Gianina\, jeune roumaine\, travaille comme employée de maison
-  dans une famille bourgeoise bordelaise. Elle répète le soir avec une tr
- oupe de théâtre amateur le rôle d’une soubrette dans une adaptation d
- u Journal d’une femme de chambre d’Octave Mirbeau. Au quotidien\, elle
-  s’occupe de Louen\, le fils de ses employeurs\, tandis que sa propre fi
- lle grandit loin d’elle\, en Roumanie. L’absence maternelle se creuse 
- en blessure mais à l’approche de Noël\, une promesse de retrouvailles 
- émerge.
-URL:https://www.pathe.fr/fr/films-evenements/le-journal-d-une-femme-de-cha
- mbre-52944
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Le Lac des Cygnes (Opéra National de Paris)
 DTSTART:20261213T040000Z
 DTEND:20261213T040000Z
@@ -6269,18 +6325,6 @@ DESCRIPTION:Le prince Siegfried est sommé par ses parents de choisir une
  tenu Pathé Live.
 URL:https://www.pathe.fr/fr/films-evenements/le-lac-des-cygnes-opera-natio
  nal-de-paris-52803
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le lièvre
-DTSTART:20261202T040000Z
-DTEND:20261202T040000Z
-UID:le-lievre-56539@pathe.fr
-DESCRIPTION:Lièvre pour un champion de course de fond qui ne cesse de l
- ’humilier\, Ian se lance dans une course clandestine où des centaines d
- e participants courent jusqu’à l’épuisement. À la clé\, une somme 
- qui pourrait changer la vie de sa famille. Dans un jeu où s’arrêter m
- ène à la mort\, le passé qu’il tente de fuir semble le rattraper…
-URL:https://www.pathe.fr/fr/films-evenements/le-lievre-56539
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le mal est fait
@@ -6325,19 +6369,16 @@ DESCRIPTION:En 1941\, la concession internationale de Shanghaï semble ign
 URL:https://www.pathe.fr/fr/films-evenements/l-empire-du-soleil-35147
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Le pape en France\, au coeur d'un voyage historique
-DTSTART:20261206T040000Z
-DTEND:20261206T040000Z
-UID:le-pape-en-france-au-coeur-d-un-voyage-historique-56186@pathe.fr
-DESCRIPTION:Le pape Léon XIV est venu pour la première fois en France : 
- quatre jours exceptionnels au cœur d’un pays en pleine crise de repère
- s. De Paris à Lourdes et Metz\, le film fait revivre de l’intérieur le
- s rencontres qui ont marqué ce voyage : dirigeants\, jeunes\, malades\, c
- royants ou non\, confrontés aux grandes fractures de notre époque. À tr
- avers ces rencontres se dessine une France qui cherche retrouver la paix e
- t l’espérance.
-URL:https://www.pathe.fr/fr/films-evenements/le-pape-en-france-au-coeur-d-
- un-voyage-historique-56186
+SUMMARY:Le Parrain
+DTSTART:19721018T040000Z
+DTEND:19721018T040000Z
+UID:le-parrain@pathe.fr
+DESCRIPTION:En 1945\, à New York\, les Corleone sont une des cinq famille
+ s de la mafia. Don Vito Corleone\, "parrain" de cette famille\, marie sa f
+ ille à un bookmaker. Sollozzo\, " parrain " de la famille Tattaglia\, pro
+ pose à Don Vito une association dans le trafic de drogue\, mais celui-ci 
+ refuse. Sonny\, un de ses fils\, y est quant à lui favorable.
+URL:https://www.pathe.fr/fr/films-evenements/le-parrain
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le père Noël est une ordure
@@ -6377,52 +6418,45 @@ DESCRIPTION:Vincent\, la quarantaine triomphante\, va être père pour la
 URL:https://www.pathe.fr/fr/films-evenements/le-prenom
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:LE PROFESSIONNEL
+DTSTART:19811021T040000Z
+DTEND:19811021T040000Z
+UID:le-professionnel@pathe.fr
+DESCRIPTION:Issu de l'élite de l'armée française\, Joss Beaumont est ch
+ argé d'exécuter le président de la Malagawi. Un contre-ordre tombe\, la
+  cible est devenue un ami de l'Etat. Pour l'empêcher de nuire\, Beaumont 
+ est incarcéré\, mais ne tarde pas à s'évader\, décidé à mener à bi
+ en l'opération malgré l'opposition de sa hiérarchie.
+URL:https://www.pathe.fr/fr/films-evenements/le-professionnel
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Le Projet Blair Witch
 DTSTART:20270414T040000Z
 DTEND:20270414T040000Z
 UID:le-projet-blair-witch-56161@pathe.fr
-DESCRIPTION:Le 21 octobre 1994\, trois jeunes cinéastes : Heather Donahue
- \, Joshua Leonard et Michael Williams disparaissent en randonnée dans la 
- Forêt de Black Hills au cours d’un reportage sur la sorcellerie intitul
- é Le projet Blair Witch. Un an plus tard\, on a retrouvé le film de leur
-  enquête. Le projet Blair Witch constitue leur testament. Il suit leur it
- inéraire à travers la Forêt de Black Hills et rend compte des évèneme
- nts terrifiants qui s’y sont déroulés. A ce jour\, les trois cinéaste
- s sont toujours portés disparus.
+DESCRIPTION:Le 21 octobre 1994\, trois étudiants en cinéma disparaissent
+  en randonnée dans la Forêt de Black Hills au cours d’un reportage sur
+  la sorcellerie intitulé Le projet Blair Witch. Un an plus tard\, on a re
+ trouvé le film de leur enquête. Le projet Blair Witch constitue leur tes
+ tament. Il suit leur itinéraire à travers la Forêt de Black Hills et re
+ nd compte des évènements terrifiants qui s’y sont déroulés. A ce jou
+ r\, les trois étudiants sont toujours portés disparus.
 URL:https://www.pathe.fr/fr/films-evenements/le-projet-blair-witch-56161
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Les amants de Pyongyang
-DTSTART:20270120T040000Z
-DTEND:20270120T040000Z
-UID:les-amants-de-pyongyang-52185@pathe.fr
-DESCRIPTION:Gwang-jang\, l’immense place au cœur de Pyongyang en Corée
-  du Nord\, est désertique en hiver. Seul Isak Borg y pédale à s’en br
- ûler les poumons. Le diplomate a demandé à prolonger son mandat à l’
- ambassade de Suède\, ignorant les mises en garde de son interprète\, Mye
- ong-jun. Isak est amoureux et son but est de rester secrètement auprès d
- e Bok-joo. Mais peu à peu\, cet amour interdit attire l’attention des a
- utorités…
-URL:https://www.pathe.fr/fr/films-evenements/les-amants-de-pyongyang-52185
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Les Autres
-DTSTART:20011226T040000Z
-DTEND:20011226T040000Z
-UID:les-autres-35761@pathe.fr
-DESCRIPTION:En 1945\, dans une immense demeure victorienne isolée sur l'
- île de Jersey située au large de la Normandie\, vit Grace\, une jeune fe
- mme pieuse\, et ses deux enfants\, Anne et Nicholas. Les journées sont lo
- ngues pour cette mère de famille qui passe tout son temps à éduquer ses
-  enfants en leur inculquant ses principes religieux. Atteints d'un mal ét
- range\, Anne et Nicholas ne doivent en aucun cas être exposés à la lumi
- ère du jour. Ils vivent donc reclus dans ce manoir obscur\, tous rideaux 
- tirés.<br/>Un jour d'épais brouillard\, trois personnes frappent à la p
- orte du manoir isolé\, en quête d’un travail. Grace\, qui a justement 
- besoin d'aide pour l'entretien du parc ainsi que d’une nouvelle nounou p
- our ses enfants\, les engage. Dès lors\, des événements étranges survi
- ennent dans la demeure...
-URL:https://www.pathe.fr/fr/films-evenements/les-autres-35761
+SUMMARY:Le Rendez-vous Ciné Escape : Avengers Doomsday
+DTSTART:20260806T040000Z
+DTEND:20260806T040000Z
+UID:le-rendez-vous-cine-escape-avengers-doomsday-54760@pathe.fr
+DESCRIPTION:Vivez le film avant même que la séance ne commence !<br/>Pro
+ fitez d’une heure d'animations immersives : balades aux énigmes\, quiz 
+ géant\, surprises\, goodies et cadeaux à gagner\, dans une ambiance insp
+ irée de l'univers du film. (L'heure indiquée sur votre billet correspond
+  au début des animations.). Puis\, installez-vous pour la projection sur 
+ grand écran et partagez ce moment avec d'autres passionnés.<br/>Le Rende
+ z-vous Ciné Escape\, une expérience unique à vivre au Pathé Massy.
+URL:https://www.pathe.fr/fr/films-evenements/le-rendez-vous-cine-escape-av
+ engers-doomsday-54760
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les Aventuriers de l'arche perdue
@@ -6624,6 +6658,19 @@ DESCRIPTION:Hasna et Meriem quittent pour la première fois leur pays\, le
 URL:https://www.pathe.fr/fr/films-evenements/les-fraises-52972
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Les Funérailles des Roses
+DTSTART:20260624T040000Z
+DTEND:20260624T040000Z
+UID:les-funerailles-des-roses-52897@pathe.fr
+DESCRIPTION:Tokyo\, fin des années 1960. Eddie\, jeune drag-queen\, est l
+ a favorite de Gonda\, propriétaire du bar Genet où elle travaille. Cette
+  relation provoque la jalousie de la maîtresse de Gonda\, Leda\, drag-que
+ en plus âgée et matrone du bar. Eddie et Gonda se demandent alors commen
+ t se débarrasser de cette dernière...
+URL:https://www.pathe.fr/fr/films-evenements/les-funerailles-des-roses-528
+ 97
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Le silence des agneaux
 DTSTART:20201007T040000Z
 DTEND:20201007T040000Z
@@ -6764,8 +6811,8 @@ URL:https://www.pathe.fr/fr/films-evenements/le-tresor-54859
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le voyage d'Ousman Umar
-DTSTART:20270117T040000Z
-DTEND:20270117T040000Z
+DTSTART:20270217T040000Z
+DTEND:20270217T040000Z
 UID:le-voyage-d-ousman-umar-56433@pathe.fr
 DESCRIPTION:À 13 ans\, Ousman Umar quitte son village du Ghana avec un r
  êve : découvrir le monde et voyager au pays des blancs. Commence alors u
@@ -6797,27 +6844,6 @@ DESCRIPTION:None
 URL:https://www.pathe.fr/fr/films-evenements/ligne-de-feu-57139
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:L'invitée
-DTSTART:20270120T040000Z
-DTEND:20270120T040000Z
-UID:l-invitee-54863@pathe.fr
-DESCRIPTION:Karl et Emilie réunissent leurs proches dans un hôtel de lux
- e sur la côte pour le baptême de leur nouveau-né. La veille de la cél
- ébration\, Karl voit soudain débarquer Vibeke\, sa mère\, qui n’est p
- as invitée et avec qui il a rompu tout contact depuis plusieurs années. 
- Au fil du week-end\, la tension monte\, de vieilles blessures refont surfa
- ce et vont venir troubler la fête.
-URL:https://www.pathe.fr/fr/films-evenements/l-invitee-54863
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LOCATION DE SALLE
-DTSTART:19000101T040000Z
-DTEND:19000101T040000Z
-UID:location-de-salle@pathe.fr
-DESCRIPTION:None
-URL:https://www.pathe.fr/fr/films-evenements/location-de-salle
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:L'Oeil du Caravage
 DTSTART:20261230T040000Z
 DTEND:20261230T040000Z
@@ -6841,30 +6867,6 @@ DESCRIPTION:L'amour est partout\, imprévisible\, inexplicable\, insurmont
  ser\, se frôler et se confronter\, prouvant avec jubilation que la plus b
  elle des choses peut engendrer les pires situations...
 URL:https://www.pathe.fr/fr/films-evenements/love-actually-37204
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Luna\, petit chat courageux
-DTSTART:20270331T040000Z
-DTEND:20270331T040000Z
-UID:luna-petit-chat-courageux-55204@pathe.fr
-DESCRIPTION:Kona\, une chatte des bois\, part retrouver sa mère\, enlevé
- e par des chiens au service des humains. Bientôt rejointe par Colin\, un 
- chiot\, et Bernard\, un ours en fuite\, la bande recherche des familles pe
- rdues. D'abord très différents\, ils luttent et apprennent à se faire c
- onfiance au fil d'un voyage qui les changera à jamais.
-URL:https://www.pathe.fr/fr/films-evenements/luna-petit-chat-courageux-552
- 04
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Maatrubhumi (Version Hindi)
-DTSTART:20261204T040000Z
-DTEND:20261204T040000Z
-UID:maatrubhumi-version-hindi-57143@pathe.fr
-DESCRIPTION:Vallée de Galwan\, 15 juin 2020. Face à 1 200 soldats chinoi
- s\, 200 soldats indiens refusent de reculer. L'histoire vraie d'un affront
- ement héroïque au cœur de l'Himalaya.
-URL:https://www.pathe.fr/fr/films-evenements/maatrubhumi-version-hindi-571
- 43
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mad Max
@@ -6908,17 +6910,6 @@ DESCRIPTION:"Ma Mini-séance"\, le rendez-vous pensé pour le bien-être d
  élébration pleine de poésie\, de douceur et de tendresse !
 URL:https://www.pathe.fr/fr/films-evenements/ma-mini-seance-le-noel-d-erne
  st-et-celestine-56040
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ma mini-séance : Peppa fête Noël
-DTSTART:20261104T040000Z
-DTEND:20261104T040000Z
-UID:ma-mini-seance-peppa-fete-noel-55742@pathe.fr
-DESCRIPTION:"Ma Mini-séance"\, le rendez-vous pensé pour le bien-être d
- es tout-petits : films courts\, son optimisé\, lumière tamisée...<br/><
- br/>Découvrez une séance spéciale "Peppa fête Noël!"
-URL:https://www.pathe.fr/fr/films-evenements/ma-mini-seance-peppa-fete-noe
- l-55742
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MAMMA MIA LE FILM
@@ -7016,15 +7007,19 @@ DESCRIPTION:Programmeur anonyme dans un service administratif le jour\, Th
 URL:https://www.pathe.fr/fr/films-evenements/matrix
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mayan - Chapter 1 (Version Malayalam)
-DTSTART:20261125T040000Z
-DTEND:20261125T040000Z
-UID:mayan-chapter-1-version-malayalam-57153@pathe.fr
-DESCRIPTION:Des rituels secrets. Des pratiques occultes vieilles de plusie
- urs siècles. Un officier de police plonge dans une enquête qui le mène 
- du Kerala au reste du monde.
-URL:https://www.pathe.fr/fr/films-evenements/mayan-chapter-1-version-malay
- alam-57153
+SUMMARY:Metropolis (2001)
+DTSTART:20251224T040000Z
+DTEND:20251224T040000Z
+UID:metropolis-2001-50738@pathe.fr
+DESCRIPTION:A Metropolis\, une cité futuriste\, les humains cohabitent av
+ ec les robots. Le gigantesque gratte-ciel Ziggurat abrite les élites de l
+ a société\, tandis que les pauvres et les robots sont condamnés à une 
+ vie souterraine.<br/><br/>Le détective Shunsaku Ban et son neveu Kenichi 
+ enquêtent sur un trafic d'organes humains et font la rencontre du docteur
+  Laughton\, un scientifique rebelle. Ce dernier a conçu Tima\, une mervei
+ lleuse fillette qui est aussi un androïde d'un nouveau genre. Celle-ci es
+ t destinée à trôner au sommet de Ziggurat.
+URL:https://www.pathe.fr/fr/films-evenements/metropolis-2001-50738
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MIAMI VICE (2006)
@@ -7107,18 +7102,6 @@ DESCRIPTION:Vers 1800\, un petit garçon -Georg- s'enfuit à travers les A
  un Saint-Bernard)\, c'est celui qui deviendra le célèbre BARRY.
 URL:https://www.pathe.fr/fr/films-evenements/mon-ami-barry-une-belle-avent
  ure-56303
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MOONRISE KINGDOM
-DTSTART:20120516T040000Z
-DTEND:20120516T040000Z
-UID:moonrise-kingdom@pathe.fr
-DESCRIPTION:Sur une île au large de la Nouvelle-Angleterre\, au cœur de 
- l’été 1965\, Suzy et Sam\, douze ans\, tombent amoureux\, concluent un
-  pacte secret et s’enfuient ensemble. Alors que chacun se mobilise pour 
- les retrouver\, une violente tempête s’approche des côtes et va boulev
- erser davantage encore la vie de la communauté.
-URL:https://www.pathe.fr/fr/films-evenements/moonrise-kingdom
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mr. Bhaarath (Version Tamoule)
@@ -7422,20 +7405,6 @@ URL:https://www.pathe.fr/fr/films-evenements/patouille-et-momo-les-contes-
  de-la-foret-51968
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Peleliu : Guerre au paradis
-DTSTART:20270120T040000Z
-DTEND:20270120T040000Z
-UID:peleliu-guerre-au-paradis-53406@pathe.fr
-DESCRIPTION:Japon\, 1944. <br/>10 000 soldats japonais débarquent sur l'
- île de Peleliu.<br/>Tamaru\, un aspirant mangaka de 21 ans\, est enrôlé
-  malgré lui dans le conflit\, tout comme Yoshiki avec qui il va se lier d
- 'amitié. Ensemble\, ils s'accrochent à la vie au coeur de cette guerre d
- 'usure. Isolés en plein Pacifique\, les soldats japonais sont livrés à 
- eux-mêmes tandis que le conflit mondial touche à sa fin.
-URL:https://www.pathe.fr/fr/films-evenements/peleliu-guerre-au-paradis-534
- 06
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:PONYO SUR LA FALAISE
 DTSTART:20090408T040000Z
 DTEND:20090408T040000Z
@@ -7526,23 +7495,6 @@ DESCRIPTION:Edward Lewis\, homme d'affaires performant\, rencontre par has
 URL:https://www.pathe.fr/fr/films-evenements/pretty-woman
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pride
-DTSTART:20140917T040000Z
-DTEND:20140917T040000Z
-UID:pride@pathe.fr
-DESCRIPTION:Eté 1984 - Alors que Margaret Thatcher est au pouvoir\, le Sy
- ndicat National des Mineurs vote la grève. Lors de leur marche à Londres
- \, un groupe d’activistes gay et lesbien décide de récolter de l’arg
- ent pour venir en aide aux familles des mineurs. Mais l’Union Nationale
-  des Mineurs semble embarrassée de recevoir leur aide. Le groupe d’acti
- vistes ne se décourage pas. Après avoir repéré un village minier au fi
- n fond du pays de Galles\, ils embarquent à bord d'un minibus pour aller 
- remettre l'argent aux ouvriers en mains propres. Ainsi débute l’histoi
- re extraordinaire de deux communautés que tout oppose qui s’unissent po
- ur défendre la même cause.
-URL:https://www.pathe.fr/fr/films-evenements/pride
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Prima della guerra
 DTSTART:20270224T040000Z
 DTEND:20270224T040000Z
@@ -7571,20 +7523,6 @@ DESCRIPTION:Dans la banlieue de Boston\, deux fillettes de 6 ans\, Anna et
  … Les jours passent et les chances de retrouver les fillettes s’amenui
  sent…
 URL:https://www.pathe.fr/fr/films-evenements/prisoners
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Puella Magi Madoka Magica\, le film - La nuit de Walpurgis : Ressu
- scitée
-DTSTART:20261207T040000Z
-DTEND:20261207T040000Z
-UID:puella-magi-madoka-magica-le-film-la-nuit-de-walpurgis-ressuscitee-560
- 59@pathe.fr
-DESCRIPTION:Devil Homura a réécrit la réalité\, redonnant ainsi à Mad
- oka et ses amies une vie normale. Mais une série d'anomalies commence à 
- perturber leur nouveau monde. Deux filles magiques apparaissent et la sorc
- ière Walpurgisnacht fait son retour.
-URL:https://www.pathe.fr/fr/films-evenements/puella-magi-madoka-magica-le-
- film-la-nuit-de-walpurgis-ressuscitee-56059
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Quantic
@@ -7689,23 +7627,6 @@ DESCRIPTION:Jean-Marc\, 58 ans\, mécanicien le jour et sosie de Johnny Ha
 URL:https://www.pathe.fr/fr/films-evenements/rockeur-56173
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ROCKY
-DTSTART:19770330T040000Z
-DTEND:19770330T040000Z
-UID:rocky@pathe.fr
-DESCRIPTION:Dans les quartiers populaires de Philadelphie\, Rocky Balboa c
- ollecte des dettes non payées pour Tony Gazzo\, un usurier\, et dispute d
- e temps à autre\, pour quelques dizaines de dollars\, des combats de boxe
-  sous l'appellation de "l'étalon italien". Cependant\, Mickey\, son vieil
-  entraîneur\, le laisse tomber. Son ami Paulie\, qui travaille dans un en
- trepôt frigorifique\, encourage Rocky à sortir avec sa soeur Adrian\, un
- e jeune vendeuse réservée d'un magasin d'animaux domestiques.Pendant ce 
- temps\, Apollo Creed\, le champion du monde de boxe catégorie poids lourd
- \, recherche un nouvel adversaire pour remettre son titre en jeu. Son choi
- x se portera sur Rocky.
-URL:https://www.pathe.fr/fr/films-evenements/rocky
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Route algéricaine
 DTSTART:20261216T040000Z
 DTEND:20261216T040000Z
@@ -7748,10 +7669,10 @@ URL:https://www.pathe.fr/fr/films-evenements/rozz-williams-romeo-s-distres
  s-57205
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ruy Blas (Comédie-Française)
-DTSTART:20261203T040000Z
-DTEND:20261203T040000Z
-UID:ruy-blas-comedie-francaise-54411@pathe.fr
+SUMMARY:RUY BLAS – La Comédie-Française au cinéma
+DTSTART:20270128T040000Z
+DTEND:20270128T040000Z
+UID:ruy-blas-la-comedie-francaise-au-cinema-54411@pathe.fr
 DESCRIPTION:Disgracié par la reine d’Espagne\, Don Salluste veut se ven
  ger. Pour cela\, il force son valet Ruy Blas à se faire passer pour un no
  ble afin d’approcher la jeune reine. Secrètement amoureux d’elle\, Ru
@@ -7762,10 +7683,10 @@ DESCRIPTION:Disgracié par la reine d’Espagne\, Don Salluste veut se ven
  onnée depuis vingt-cinq ans. Elle est mise en scène par Julie Duclos\, q
  ui souhaite tout embrasser de ce chef-d’œuvre du romantisme : passer du
   drame au comique\, du concret au lyrique\, sans jamais perdre de vue que 
- c’est la vie d’un homme qui est en jeu.  <br/><br/>Durée 3h05 avec 1 
- entracte
-URL:https://www.pathe.fr/fr/films-evenements/ruy-blas-comedie-francaise-54
- 411
+ c’est la vie d’un homme qui est en jeu. Ce programme est un contenu Pa
+ thé Live.
+URL:https://www.pathe.fr/fr/films-evenements/ruy-blas-la-comedie-francaise
+ -au-cinema-54411
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Samson et Dalila (MET)
@@ -7818,24 +7739,18 @@ DESCRIPTION:Casey Becker\, une belle adolescente\, est seule dans la maiso
 URL:https://www.pathe.fr/fr/films-evenements/scream-1997-10676
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Séances Coup de coeur AFCAE
-DTSTART:20300101T040000Z
-DTEND:20300101T040000Z
-UID:seances-coup-de-coeur-afcae-35988@pathe.fr
-DESCRIPTION:UN NOUVEAU RENDEZ-VOUS MENSUEL ! <br/>Pathé Mâcon\, en colla
- boration avec l'AFCAE (Cinémas Art & Essai)\, vous propose chaque début 
- de mois un film surprise\, notre coup de cœur\, en avant-première. <br/>
- Faites-nous confiance\, vous n'êtes pas au bout de vos surprises !
-URL:https://www.pathe.fr/fr/films-evenements/seances-coup-de-coeur-afcae-3
- 5988
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Secondes chances
-DTSTART:20270317T040000Z
-DTEND:20270317T040000Z
-UID:secondes-chances-54381@pathe.fr
-DESCRIPTION:Plot unknown
-URL:https://www.pathe.fr/fr/films-evenements/secondes-chances-54381
+SUMMARY:Serengeti : Voyage au cœur de l’Afrique
+DTSTART:20250702T040000Z
+DTEND:20250702T040000Z
+UID:serengeti-voyage-au-coeur-de-l-afrique-48591@pathe.fr
+DESCRIPTION:La vie dans le Serengeti n'a jamais été aussi intense. Il ab
+ rite la plupart des animaux connus d'Afrique et l'un des plus grands évé
+ nements naturels du monde : la migration annuelle des gnous. La nature a c
+ réé un équilibre parfait où chaque espèce a un rôle bien précis à 
+ jouer dans une histoire plus vaste : l'équilibre d'un écosystème entier
+ .
+URL:https://www.pathe.fr/fr/films-evenements/serengeti-voyage-au-coeur-de-
+ l-afrique-48591
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Seven
@@ -7889,18 +7804,12 @@ DESCRIPTION:Noël 1914\, sur le front de la Première Guerre mondiale. Des
 URL:https://www.pathe.fr/fr/films-evenements/silent-night-met-52024
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Six mois dans la maison rose et bleue
-DTSTART:20261216T040000Z
-DTEND:20261216T040000Z
-UID:six-mois-dans-la-maison-rose-et-bleue-54487@pathe.fr
-DESCRIPTION:Mexico\, début des années 90. Bruno grandit dans une famille
-  joyeuse et insouciante. Le jour de ses onze ans\, il apprend que son pèr
- e est malade\, mais tout le monde continue à chanter et danser pour conju
- rer le sort\, comme dans une chanson de salsa.<br/>Trente ans plus tard\, 
- Bruno filme. Il cherche à se souvenir de ces six mois dans la maison rose
-  et bleue de son enfance.
-URL:https://www.pathe.fr/fr/films-evenements/six-mois-dans-la-maison-rose-
- et-bleue-54487
+SUMMARY:Simon au cinéma
+DTSTART:20270203T040000Z
+DTEND:20270203T040000Z
+UID:simon-au-cinema-57223@pathe.fr
+DESCRIPTION:None
+URL:https://www.pathe.fr/fr/films-evenements/simon-au-cinema-57223
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Skyfall
@@ -7939,23 +7848,6 @@ DESCRIPTION:Peter\, Raymond et Egon effectuent des recherches sur la parap
  s. Le succès frappe tant et si bien à leur porte qu'ils en sont bientôt
   à travailler à la chaîne...
 URL:https://www.pathe.fr/fr/films-evenements/s-o-s-fantomes-35475
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Star Trek Into Darkness
-DTSTART:20130612T040000Z
-DTEND:20130612T040000Z
-UID:star-trek-into-darkness-5284@pathe.fr
-DESCRIPTION:Alors qu’il rentre à sa base\, l’équipage de l’Enterpr
- ise doit faire face à des forces terroristes implacables au sein même de
-  son organisation. L’ennemi a fait exploser la flotte et tout ce qu’el
- le représentait\, plongeant notre monde dans le chaos…Dans un monde en 
- guerre\, le Capitaine Kirk\, animé par la vengeance\, se lance dans une v
- éritable chasse à l’homme\, pour neutraliser celui qui représente à 
- lui seul une arme de destruction massive.Nos héros entrent dans un jeu d
- ’échecs mortel. L’amour sera menacé\, des amitiés seront brisées e
- t des sacrifices devront être faits dans la seule famille qu’il reste 
- à Kirk : son équipe.
-URL:https://www.pathe.fr/fr/films-evenements/star-trek-into-darkness-5284
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SUICIDE SQUAD
@@ -8290,19 +8182,6 @@ DESCRIPTION:Au cœur de la folie pop de la fin des années 80 et de l’é
 URL:https://www.pathe.fr/fr/films-evenements/tout-sur-mon-pere-56230
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Train (Version Tamoule)
-DTSTART:20261204T040000Z
-DTEND:20261204T040000Z
-UID:train-version-tamoule-57152@pathe.fr
-DESCRIPTION:À bord d’un train en mouvement\, un voyage ordinaire bascul
- e dans le chaos lorsque des hommes armés prennent des passagers en otage.
-  Un homme se retrouve au cœur de la situation et tente de sauver les pers
- onnes retenues\, tandis que les motivations des différents protagonistes 
- et les dangers qui se cachent dans les wagons se dévoilent. Un thriller d
- ’action sous haute tension\, où chaque instant compte.
-URL:https://www.pathe.fr/fr/films-evenements/train-version-tamoule-57152
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Tu me diras
 DTSTART:20270324T040000Z
 DTEND:20270324T040000Z
@@ -8312,23 +8191,6 @@ DESCRIPTION:15 août 2021. Les Talibans rentrent dans Kaboul. Michael Le G
   France décide le tout pour le tout afin de sauver une fillette afghane d
  ont les parents ont été assassinés.
 URL:https://www.pathe.fr/fr/films-evenements/tu-me-diras-50441
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tu ne jugeras point
-DTSTART:20261118T040000Z
-DTEND:20261118T040000Z
-UID:tu-ne-jugeras-point-56347@pathe.fr
-DESCRIPTION:Tu ne jugeras point  traite d'un sujet actuel et peu traité\,
-  les violences sexuelles envers les enfants et la prévention qu'elles req
- uièrent. Chaque année 160000 enfants sont victimes d'abus sexuels. Face 
- à ce chiffre dramatique et au manque de prévention\, une femme décide d
- 'ouvrir un lieu d'accueil destiné aux hommes sexuellement attirés par de
- s enfants. Avec son mari avocat et une amie psychologue\, elle accompagne 
- six hommes volontaires. Cette prise en charge préventive encore très peu
-  connue\, bouscule les mentalités et provoque la controverse. Dans une so
- ciété où la principale réponse demeure la punition\, Tu ne jugeras poi
- nt interroge la prévention : comment empêcher le passage à l'acte.
-URL:https://www.pathe.fr/fr/films-evenements/tu-ne-jugeras-point-56347
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Une nuit en enfer
@@ -8370,6 +8232,19 @@ DESCRIPTION:À la recherche d'une vie meilleure\, Lucila part du Mexique a
 URL:https://www.pathe.fr/fr/films-evenements/un-gout-de-cendres-56870
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Un taxi pour l'espagne
+DTSTART:20270203T040000Z
+DTEND:20270203T040000Z
+UID:un-taxi-pour-l-espagne-57226@pathe.fr
+DESCRIPTION:Jeanne et Mia\, deux demi-sœurs que la vie a séparées\, von
+ t passer une dernière soirée avec leur mère\, Alexandra\, dépressive\,
+  qui a décidé de se faire euthanasier le lendemain matin. S’il ne deva
+ it rester que quelques heures\, que choisirait-on de se dire et de garder 
+ ? Les deux filles parviendront-elles à faire leur deuil en une soirée et
+  à laisser partir leur mère ?
+URL:https://www.pathe.fr/fr/films-evenements/un-taxi-pour-l-espagne-57226
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:USUAL SUSPECTS
 DTSTART:19950719T040000Z
 DTEND:19950719T040000Z
@@ -8379,45 +8254,6 @@ DESCRIPTION:Suite à une mystérieuse dénonciation\, cinq criminels se re
  u crime Keyser Söze\, les cinq hommes sont pris au piège d’une diaboli
  que machination…
 URL:https://www.pathe.fr/fr/films-evenements/usual-suspects-2408
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Vesna
-DTSTART:20270120T040000Z
-DTEND:20270120T040000Z
-UID:vesna-55009@pathe.fr
-DESCRIPTION:En Ukraine occupée\, les Russes interdisent d’enterrer les 
- civils ukrainiens exécutés. Andryï\, prêtre de 35 ans\, voit son égli
- se transformée en morgue. Contraint d'y stocker les corps avant leur disp
- arition en fosses communes\, il résiste en secret : il identifie les mort
- s et les rend à leurs familles pour leur offrir une sépulture digne. Mai
- s l'hiver gèle la terre et la menace grandit. Comment continuer à résis
- ter ?
-URL:https://www.pathe.fr/fr/films-evenements/vesna-55009
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Vice Versa
-DTSTART:20150617T040000Z
-DTEND:20150617T040000Z
-UID:vice-versa@pathe.fr
-DESCRIPTION:Au Quartier Général\, le centre de contrôle situé dans la 
- tête de la petite Riley\, 11 ans\, cinq Émotions sont au travail. À leu
- r tête\, Joie\, débordante d’optimisme et de bonne humeur\, veille à 
- ce que Riley soit heureuse. Peur se charge de la sécurité\,  Colère s
- ’assure que la justice règne\, et Dégoût empêche Riley de se faire e
- mpoisonner la vie – au sens propre comme au figuré. Quant à Tristesse
- \, elle n’est pas très sûre de son rôle. Les autres non plus\, d’ai
- lleurs… Lorsque la famille de Riley emménage dans une grande ville\, av
- ec tout ce que cela peut avoir d’effrayant\, les Émotions ont fort à f
- aire pour guider la jeune fille durant cette difficile transition. Mais qu
- and Joie et Tristesse se perdent accidentellement dans les recoins les plu
- s éloignés de l’esprit de Riley\, emportant avec elles certains souven
- irs essentiels\, Peur\, Colère et Dégoût sont bien obligés de prendre 
- le relais. Joie et Tristesse vont devoir s’aventurer dans des endroits t
- rès inhabituels comme la Mémoire à long terme\, le Pays de l’Imaginat
- ion\, la Pensée Abstraite\, ou la Production des Rêves\, pour tenter de 
- retrouver le chemin du Quartier Général afin que Riley puisse passer ce 
- cap et avancer dans la vie…
-URL:https://www.pathe.fr/fr/films-evenements/vice-versa
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Victoria (2015)
@@ -8516,40 +8352,6 @@ DESCRIPTION:Décembre 1981.<br/>Arrivée à Varsovie pour y donner une con
  le visiteuse bloquée derrière le Rideau de fer. Elle est devenue une cib
  le.
 URL:https://www.pathe.fr/fr/films-evenements/winter-of-the-crow-52040
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Witch on the Holy Night
-DTSTART:20270127T040000Z
-DTEND:20270127T040000Z
-UID:witch-on-the-holy-night-56050@pathe.fr
-DESCRIPTION:On raconte que deux sorcières vivaient dans un manoir sur la 
- colline…
-URL:https://www.pathe.fr/fr/films-evenements/witch-on-the-holy-night-56050
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Xplore Film Tour
-DTSTART:20261028T040000Z
-DTEND:20261028T040000Z
-UID:xplore-film-tour-56962@pathe.fr
-DESCRIPTION:Le Xplore Film Tour revient avec deux des meilleurs films du X
- plore Film Festival : Rémi Camus\, l'Odyssée de l'Invisible\, et The Onl
- y Way\, dernière aventure de Kilian Bron. En présence de Kilian Bron et 
- Rémi Camus.<br/>Après l’Australie\, le Mékong et la Méditerranée\, 
- Rémi Camus\, explorateur contemporain\, descend le Rhône\, des glaciers 
- suisses à la mer. Son but ? Enquêter sur les PFAS\, ces « polluants ét
- ernels » qui contaminent durablement nos eaux.<br/>Entre exploration scie
- ntifique et récit intime\, le film retrace la transformation d’un homme
-  qui découvre que la seule réponse possible est collective.<br/><br/>Wad
- i Rum\, Jordanie. Ici\, certains sommets ne se laissent pas approcher en V
- TT. La seule façon d’y monter\, c’est d’escalader\, le vélo sur le
-  dos. The Only Way raconte ce concept inédit : l’escalade comme unique 
- accès à des descentes hors normes.<br/>En duo avec Antoine Mesnage en es
- calade\, Kilian Bron s’engage ensuite sur des lignes exposées\, à sa m
- anière\, entre falaises rouges et canyons infinis\, avec quelques incursi
- ons en highline au-dessus du vide. Un film immersif\, porté par la beaut
- é brute du désert et la rencontre d’une culture ancrée dans des paysa
- ges hors du temps.
-URL:https://www.pathe.fr/fr/films-evenements/xplore-film-tour-56962
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Yakari\, cœur de brave
